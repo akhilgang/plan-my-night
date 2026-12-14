@@ -1,0 +1,1115 @@
+{
+ "query": "dark chocolate",
+ "nextOffset": "1",
+ "products": [
+  {
+   "displayName": "Amul Dark Chocolate",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "AVLL5N1NT5",
+     "skuId": "O0WCFGS519",
+     "quantityDescription": "150 g x 2",
+     "displayName": "Amul Dark Chocolate",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 360,
+      "offerPrice": 356,
+      "unitLevelPrice": "11.9/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "26.4k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 6,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "SPO1G7KSCD",
+     "skuId": "63OVQA1UMC",
+     "quantityDescription": "150 g",
+     "displayName": "Amul Dark Chocolate",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 180,
+      "offerPrice": 180,
+      "unitLevelPrice": "12/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "26.4k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 13,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "E3OVXUUB8Y",
+   "parentProductId": "YKYLKIZ54I",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Cadbury Bournville Rich Cocoa 70% Dark Chocolate Bar",
+   "brand": "Cadbury",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "VCMUFOKPJU",
+     "skuId": "780Q0K4PL3",
+     "quantityDescription": "75 g x 2",
+     "displayName": "Cadbury Bournville Rich Cocoa 70% Dark Chocolate Bar",
+     "brandName": "Cadbury",
+     "price": {
+      "mrp": 300,
+      "offerPrice": 270,
+      "unitLevelPrice": "18/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "42.3k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "6NM02D6CF7",
+     "skuId": "TNSBVIX9O2",
+     "quantityDescription": "75 g",
+     "displayName": "Cadbury Bournville Rich Cocoa 70% Dark Chocolate Bar",
+     "brandName": "Cadbury",
+     "price": {
+      "mrp": 150,
+      "offerPrice": 140,
+      "unitLevelPrice": "18.7/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "42.3k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 21,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "6JX4JARW47",
+   "parentProductId": "1WCHRF8DEP",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Cadbury Bournville Rich Cocoa 50% Dark Chocolate Bar",
+   "brand": "Cadbury",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "8F5NW18IDG",
+     "skuId": "J0YJ0RTL4R",
+     "quantityDescription": "30 g x 3",
+     "displayName": "Cadbury Bournville Rich Cocoa 50% Dark Chocolate Bar",
+     "brandName": "Cadbury",
+     "price": {
+      "mrp": 165,
+      "offerPrice": 162,
+      "unitLevelPrice": "18/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "33.9k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "6YFW25RIYO",
+     "skuId": "4SF57RTYGN",
+     "quantityDescription": "30 g x 2",
+     "displayName": "Cadbury Bournville Rich Cocoa 50% Dark Chocolate Bar",
+     "brandName": "Cadbury",
+     "price": {
+      "mrp": 110,
+      "offerPrice": 109,
+      "unitLevelPrice": "18.2/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "33.9k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 5,
+     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "5HU1UY71SL",
+     "skuId": "NZW12R4MZR",
+     "quantityDescription": "30 g",
+     "displayName": "Cadbury Bournville Rich Cocoa 50% Dark Chocolate Bar",
+     "brandName": "Cadbury",
+     "price": {
+      "mrp": 55,
+      "offerPrice": 55,
+      "unitLevelPrice": "18.3/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "33.9k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 10,
+     "maxQuantityMessage": "Only 10 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "OEL5RA4K0L",
+   "parentProductId": "352GLOCHJF",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Cadbury Bournville Cranberry 50% Dark Chocolate Bar",
+   "brand": "Cadbury",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "VGC0ANSCD8",
+     "skuId": "A04XLAJPPO",
+     "quantityDescription": "78 g x 2",
+     "displayName": "Cadbury Bournville Cranberry 50% Dark Chocolate Bar",
+     "brandName": "Cadbury",
+     "price": {
+      "mrp": 270,
+      "offerPrice": 242,
+      "unitLevelPrice": "15.5/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "16k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "8OJJC7J1UT",
+     "skuId": "Q6PT6QUHTR",
+     "quantityDescription": "78 g",
+     "displayName": "Cadbury Bournville Cranberry 50% Dark Chocolate Bar",
+     "brandName": "Cadbury",
+     "price": {
+      "mrp": 135,
+      "offerPrice": 126,
+      "unitLevelPrice": "16.2/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "16k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 4,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "B82MKVJGBT",
+   "parentProductId": "ZCR1OJFSCK",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "NOICE Dark Chocolate | 55% Cocoa (Made With Cocoa Butter, No Palm Oil)",
+   "brand": "NOICE",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "8LOR3W1JS1",
+     "skuId": "ZHT6UZW59A",
+     "quantityDescription": "30 g",
+     "displayName": "NOICE Dark Chocolate | 55% Cocoa (Made With Cocoa Butter, No Palm Oil)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 109,
+      "offerPrice": 70,
+      "unitLevelPrice": "23.3/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "322"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 6,
+     "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "IM37ZOG169",
+   "parentProductId": "P21MV1ETG3",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_INSTA_UPGRADE",
+     "text": "Switch",
+     "backgroundColor": "#002E99"
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Fruit Nut 55% Dark Chocolate",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "M2UM08N0OP",
+     "skuId": "J0ZF7SZIB3",
+     "quantityDescription": "150 g x 2",
+     "displayName": "Amul Fruit Nut 55% Dark Chocolate",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 360,
+      "offerPrice": 356,
+      "unitLevelPrice": "11.9/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.7",
+      "count": "14.8k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 4,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "GZXRKAY68L",
+     "skuId": "Y9KPM6RXWA",
+     "quantityDescription": "150 g",
+     "displayName": "Amul Fruit Nut 55% Dark Chocolate",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 180,
+      "offerPrice": 180,
+      "unitLevelPrice": "12/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.7",
+      "count": "14.8k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 8,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "UKMLPIDSZF",
+   "parentProductId": "5XU2XQIZLA",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Amul 99% Cacao",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "9YXIQL7RJM",
+     "skuId": "PQOGF69CHB",
+     "quantityDescription": "125 g",
+     "displayName": "Amul 99% Cacao",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 180,
+      "offerPrice": 180,
+      "unitLevelPrice": "14.4/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "7.1k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 9,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "T607SM18W4",
+   "parentProductId": "D6Q7Y2YHVK",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Amul Dark Chocolate",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "AVLL5N1NT5",
+     "skuId": "O0WCFGS519",
+     "quantityDescription": "150 g x 2",
+     "displayName": "Amul Dark Chocolate",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 360,
+      "offerPrice": 356,
+      "unitLevelPrice": "11.9/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "26.4k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 6,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "SPO1G7KSCD",
+     "skuId": "63OVQA1UMC",
+     "quantityDescription": "150 g",
+     "displayName": "Amul Dark Chocolate",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 180,
+      "offerPrice": 180,
+      "unitLevelPrice": "12/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "26.4k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 13,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "E3OVXUUB8Y",
+   "parentProductId": "YKYLKIZ54I",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Sugar Free Dark Chocolate",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "5J76ZABZ9S",
+     "skuId": "DLYWN4QHIC",
+     "quantityDescription": "150 g x 2",
+     "displayName": "Amul Sugar Free Dark Chocolate",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 360,
+      "offerPrice": 356,
+      "unitLevelPrice": "11.9/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.7",
+      "count": "13.7k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 6,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "LDOJK3ZDBV",
+     "skuId": "FK6XY4K47M",
+     "quantityDescription": "150 g",
+     "displayName": "Amul Sugar Free Dark Chocolate",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 180,
+      "offerPrice": 180,
+      "unitLevelPrice": "12/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.7",
+      "count": "13.7k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 13,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "97HL3F035T",
+   "parentProductId": "N54WNR6LA4",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Didier and Frank Chocolate Almond Dark",
+   "brand": "Didier & Frank Chocolate",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "SP7P3891O8",
+     "skuId": "2R5A6L8BJ5",
+     "quantityDescription": "40 g",
+     "displayName": "Didier and Frank Chocolate Almond Dark",
+     "brandName": "Didier & Frank Chocolate",
+     "price": {
+      "mrp": 149,
+      "offerPrice": 125,
+      "unitLevelPrice": "31.3/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "2ITXM4MYIQ",
+   "parentProductId": "SCH2KSCL9C",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Hershey's Dark Chocolate Bar",
+   "brand": "Hershey's",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "SYNQIUXFGV",
+     "skuId": "GUPG49AFR0",
+     "quantityDescription": "38 g x 3",
+     "displayName": "Hershey's Dark Chocolate Bar",
+     "brandName": "Hershey's",
+     "price": {
+      "mrp": 210,
+      "offerPrice": 200,
+      "unitLevelPrice": "17.5/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "4.4k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "STR4T9O8PY",
+     "skuId": "IIQ0IL1QQB",
+     "quantityDescription": "90 g",
+     "displayName": "Hershey's Dark Chocolate Bar",
+     "brandName": "Hershey's",
+     "price": {
+      "mrp": 165,
+      "offerPrice": 157,
+      "unitLevelPrice": "17.4/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "4.4k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 4,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "FULDNOM3L8",
+     "skuId": "VOK1RPT7BG",
+     "quantityDescription": "38 g",
+     "displayName": "Hershey's Dark Chocolate Bar",
+     "brandName": "Hershey's",
+     "price": {
+      "mrp": 70,
+      "offerPrice": 68,
+      "unitLevelPrice": "17.9/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "4.4k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 5,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "SLOLY8WT4U",
+   "parentProductId": "CQQSKR8BAF",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Didier and Frank Chocolate Hazelnut Dark",
+   "brand": "Didier & Frank Chocolate",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "PRHBOJK49M",
+     "skuId": "T7UZVBFY42",
+     "quantityDescription": "80 g",
+     "displayName": "Didier and Frank Chocolate Hazelnut Dark",
+     "brandName": "Didier & Frank Chocolate",
+     "price": {
+      "mrp": 299,
+      "offerPrice": 248,
+      "unitLevelPrice": "31/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "338"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "LFANNPJVX1",
+   "parentProductId": "3H3405AT9Y",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "NOICE Dark Chocolate | 55% Cocoa (Made With Cocoa Butter, No Palm Oil)",
+   "brand": "NOICE",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "QF8WQ45FX8",
+     "skuId": "VBLQFR0FHP",
+     "quantityDescription": "95 g",
+     "displayName": "NOICE Dark Chocolate | 55% Cocoa (Made With Cocoa Butter, No Palm Oil)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 199,
+      "offerPrice": 149,
+      "unitLevelPrice": "15.7/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "169"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 6,
+     "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "4FM6YS6XQM",
+   "parentProductId": "P21MV1ETG3",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_INSTA_UPGRADE",
+     "text": "Switch",
+     "backgroundColor": "#002E99"
+    }
+   ]
+  },
+  {
+   "displayName": "Didier and Frank Chocolate Hazelnut Dark",
+   "brand": "Didier & Frank Chocolate",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "GRODND6NZX",
+     "skuId": "YIP9QRLD1Z",
+     "quantityDescription": "40 g",
+     "displayName": "Didier and Frank Chocolate Hazelnut Dark",
+     "brandName": "Didier & Frank Chocolate",
+     "price": {
+      "mrp": 149,
+      "offerPrice": 125,
+      "unitLevelPrice": "31.3/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.0",
+      "count": "72"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "2A4HZWV8S9",
+   "parentProductId": "3H3405AT9Y",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Didier and Frank Chocolate 85% Wicked Dark",
+   "brand": "Didier & Frank Chocolate",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "QL5ML6SSKJ",
+     "skuId": "ZBJ0UQIKX8",
+     "quantityDescription": "40 g",
+     "displayName": "Didier and Frank Chocolate 85% Wicked Dark",
+     "brandName": "Didier & Frank Chocolate",
+     "price": {
+      "mrp": 149,
+      "offerPrice": 125,
+      "unitLevelPrice": "31.3/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.0",
+      "count": "124"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "67OD6SFBSO",
+   "parentProductId": "FD4CPD00VD",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Cadbury Bournville Rich Cocoa 50% Dark Chocolate Bar",
+   "brand": "Cadbury",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "XWRHBAIPGD",
+     "skuId": "YNTQVBFQYR",
+     "quantityDescription": "75 g",
+     "displayName": "Cadbury Bournville Rich Cocoa 50% Dark Chocolate Bar",
+     "brandName": "Cadbury",
+     "price": {
+      "mrp": 134,
+      "offerPrice": 125,
+      "unitLevelPrice": "16.7/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.7",
+      "count": "13k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "RTNX2H29SK",
+     "skuId": "TGPVSPJLTI",
+     "quantityDescription": "75 g x 2",
+     "displayName": "Cadbury Bournville Rich Cocoa 50% Dark Chocolate Bar",
+     "brandName": "Cadbury",
+     "price": {
+      "mrp": 268,
+      "offerPrice": 240,
+      "unitLevelPrice": "16/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.7",
+      "count": "13k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    }
+   ],
+   "productId": "SP3GBE0CZT",
+   "parentProductId": "5L5BNUXVNC",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Bitter 90% Chocolate",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "MCJJ0LMZNN",
+     "skuId": "HCZG29H4IQ",
+     "quantityDescription": "150 g",
+     "displayName": "Amul Bitter 90% Chocolate",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 180,
+      "offerPrice": 180,
+      "unitLevelPrice": "12/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "6k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "6C69NYI7MZ",
+   "parentProductId": "GNLT7HYFTM",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Didier and Frank Chocolate Assorted Dark Filled with Nuts",
+   "brand": "Didier & Frank Chocolate",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "ONTILVJL84",
+     "skuId": "95LGFWA4FB",
+     "quantityDescription": "160 g",
+     "displayName": "Didier and Frank Chocolate Assorted Dark Filled with Nuts",
+     "brandName": "Didier & Frank Chocolate",
+     "price": {
+      "mrp": 596,
+      "offerPrice": 469,
+      "unitLevelPrice": "29.3/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "3.7",
+      "count": "86"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "B0YHJOBN8Y",
+   "parentProductId": "ZJY0KJ1AZV",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Cadbury Bournville Fruit Nut 50% Dark Chocolate Bar",
+   "brand": "Cadbury",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "LSYX8YFR9F",
+     "skuId": "Q76TAJXC3C",
+     "quantityDescription": "75 g x 2",
+     "displayName": "Cadbury Bournville Fruit Nut 50% Dark Chocolate Bar",
+     "brandName": "Cadbury",
+     "price": {
+      "mrp": 270,
+      "offerPrice": 242,
+      "unitLevelPrice": "16.1/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "17.2k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 5,
+     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "CV3CWZS8EH",
+     "skuId": "2SJA0FAM3O",
+     "quantityDescription": "75 g",
+     "displayName": "Cadbury Bournville Fruit Nut 50% Dark Chocolate Bar",
+     "brandName": "Cadbury",
+     "price": {
+      "mrp": 135,
+      "offerPrice": 126,
+      "unitLevelPrice": "16.8/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "17.2k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 10,
+     "maxQuantityMessage": "Only 10 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "WJB3U0BY8E",
+   "parentProductId": "D2BRIJRLN5",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Wedel Classic 64% Cocoa Dark Chocolate Bar",
+   "brand": "Wedel",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "BCAFTBCL11",
+     "skuId": "VZA7H3N34D",
+     "quantityDescription": "90 g",
+     "displayName": "Wedel Classic 64% Cocoa Dark Chocolate Bar",
+     "brandName": "Wedel",
+     "price": {
+      "mrp": 699,
+      "offerPrice": 199,
+      "unitLevelPrice": "22.1/10 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "696"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "34RY7V8P5A",
+   "parentProductId": "PUY6CZRXWU",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  }
+ ],
+ "widgetFlags": {
+  "chatgptPlatformOverrides": true
+ },
+ "renderId": "decf8803-f087-4752-bcba-c3d7ecef5b04"
+}

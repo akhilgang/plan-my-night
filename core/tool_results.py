@@ -22,7 +22,25 @@ def _failed(payload: Any) -> bool:
     return isinstance(payload, dict) and payload.get("success") is False and payload.get("error") is not None
 
 
+# _meta keys that are protocol/widget plumbing, never payload
+_META_SKIP = {"ui", "progressToken", "openai/outputTemplate"}
+
+
+def _with_meta(data: Any, result: Any) -> Any:
+    """Live quirk (2026-12): Dineout get_available_slots documents `data.slots` but returns the
+    slots in the result's `_meta`. Merge `_meta` payload keys in; real data always wins."""
+    meta = getattr(result, "meta", None)
+    if not isinstance(meta, dict) or not isinstance(data, dict):
+        return data
+    extra = {k: v for k, v in meta.items() if k not in _META_SKIP and k not in data}
+    return {**data, **extra} if extra else data
+
+
 def read_tool_data(result: Any) -> Any:
+    return _with_meta(_read(result), result)
+
+
+def _read(result: Any) -> Any:
     structured = getattr(result, "structuredContent", None)
     text = next(
         (b.text for b in (getattr(result, "content", None) or []) if getattr(b, "type", None) == "text"),

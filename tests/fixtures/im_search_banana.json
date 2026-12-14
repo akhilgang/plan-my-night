@@ -1,0 +1,1255 @@
+{
+ "query": "banana",
+ "nextOffset": "1",
+ "products": [
+  {
+   "displayName": "Yelakki Banana (Kela)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "TGC03SSFWN",
+     "skuId": "TF1KNCZH11",
+     "quantityDescription": "7 Pieces x 2",
+     "shortDescription": "Very Sweet & Honeyed. Small, thin-skinned, with a rich, elaichi like flavor.",
+     "displayName": "Yelakki Banana (Kela)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 110,
+      "offerPrice": 78,
+      "unitLevelPrice": "5.6/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 5,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "P0JKXZXISY",
+     "skuId": "CGNC36SNT4",
+     "quantityDescription": "7 Pieces",
+     "shortDescription": "Very Sweet & Honeyed. Small, thin-skinned, with a rich, elaichi like flavor.",
+     "displayName": "Yelakki Banana (Kela)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 55,
+      "offerPrice": 40,
+      "unitLevelPrice": "5.7/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 5,
+     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "D6R498H232",
+   "parentProductId": "UJVDQ8EQLM",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Daily Apple",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "OICDKIHLD6",
+     "skuId": "0F6LLIPDZO",
+     "quantityDescription": "2 Pieces x 2",
+     "shortDescription": "Everyday sweet, crisp, and juicy with a balanced flavor",
+     "displayName": "Daily Apple",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 196,
+      "offerPrice": 150,
+      "unitLevelPrice": "37.5/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "SPTUC142PW",
+     "skuId": "YYMF5XDL4C",
+     "quantityDescription": "2 Pieces",
+     "shortDescription": "Everyday sweet, crisp, and juicy with a balanced flavor",
+     "displayName": "Daily Apple",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 98,
+      "offerPrice": 76,
+      "unitLevelPrice": "38/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 4,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "VPVUBXX6J2",
+   "parentProductId": "7G13ZD4R5G",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Robusta Banana (Kola)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "SM49O0BFUJ",
+     "skuId": "ON5K503N8A",
+     "quantityDescription": "4 Pieces x 2",
+     "shortDescription": "Mildly Sweet & Creamy. The standard, familiar banana flavor.",
+     "displayName": "Robusta Banana (Kola)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 98,
+      "offerPrice": 70,
+      "unitLevelPrice": "8.8/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "AODY6XZFVF",
+     "skuId": "QODJM064XQ",
+     "quantityDescription": "4 Pieces",
+     "shortDescription": "Mildly Sweet & Creamy. The standard, familiar banana flavor.",
+     "displayName": "Robusta Banana (Kola)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 49,
+      "offerPrice": 36,
+      "unitLevelPrice": "9/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 5,
+     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "HFIDROW4TG",
+   "parentProductId": "OTAGCJT8AG",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Crunchy Shimla Apple Large",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "BYM8C5167H",
+     "skuId": "89AW5SACIB",
+     "quantityDescription": "2 Pieces",
+     "shortDescription": "Crisp & light with a mild sweet-tart bite",
+     "displayName": "Crunchy Shimla Apple Large",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 116,
+      "offerPrice": 90,
+      "unitLevelPrice": "45/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 5,
+     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "XC3J58DTKQ",
+   "parentProductId": "TMJAMLS52X",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Raw Banana (Kaccha Kela)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "70SIZR00WM",
+     "skuId": "KKA22Z84A8",
+     "quantityDescription": "2 Pieces x 2",
+     "shortDescription": "Energy-rich & best for curries or kofta",
+     "displayName": "Raw Banana (Kaccha Kela)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 32,
+      "unitLevelPrice": "8/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "QY9S401RHA",
+     "skuId": "UTQTVO38V8",
+     "quantityDescription": "2 Pieces",
+     "shortDescription": "Energy-rich & best for curries or kofta",
+     "displayName": "Raw Banana (Kaccha Kela)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 25,
+      "offerPrice": 17,
+      "unitLevelPrice": "8.5/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 4,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "472LWN102M",
+   "parentProductId": "SPETLEK00P",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Indian Snacky Apple",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "D8QGUYIT62",
+     "skuId": "1AKNVISTSZ",
+     "quantityDescription": "4 Pieces",
+     "shortDescription": "Small-sized, crisp & perfect for snacking",
+     "displayName": "Indian Snacky Apple",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 153,
+      "offerPrice": 119,
+      "unitLevelPrice": "29.8/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 5,
+     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "XU3WG7463P",
+   "parentProductId": "5ND792UN4Y",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Organically Grown Raw Banana",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "87NIOH9VOD",
+     "skuId": "ZN2SXYTS88",
+     "quantityDescription": "2 Pieces",
+     "shortDescription": "High in fiber, perfect for curries",
+     "displayName": "Organically Grown Raw Banana",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 36,
+      "offerPrice": 27,
+      "unitLevelPrice": "13.5/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "SENTHXTGGZ",
+   "parentProductId": "UHOD36DAP2",
+   "isPromoted": false
+  }
+ ],
+ "similarProducts": [
+  {
+   "displayName": "Onion (Pyaz)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "JLO0J9XUU5",
+     "skuId": "0RH8DHPTNS",
+     "quantityDescription": "1 kg x 3",
+     "shortDescription": "Zero Sprouting, Zero Smut",
+     "displayName": "Onion (Pyaz)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 228,
+      "offerPrice": 168,
+      "unitLevelPrice": "5.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "FG8WDTXSUN",
+     "skuId": "TPWZLTCVQT",
+     "quantityDescription": "1 kg",
+     "shortDescription": "Zero Sprouting, Zero Smut",
+     "displayName": "Onion (Pyaz)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 76,
+      "offerPrice": 57,
+      "unitLevelPrice": "5.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 5,
+     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "4M2JLMBEXY",
+   "parentProductId": "TXX0TEK4FU",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Nagpur Orange (Santra)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "81IPPGQMG9",
+     "skuId": "78LK8LAR34",
+     "quantityDescription": "500 g",
+     "shortDescription": "Sharp and tangy with mild sourness, loose peel, and tender, fibrous pulp.",
+     "displayName": "Nagpur Orange (Santra)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 74,
+      "offerPrice": 54,
+      "unitLevelPrice": "10.8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "83V60OMYK2",
+   "parentProductId": "0Z0JTCKL5D",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Royal Gala Apple",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "4XSIQK02QR",
+     "skuId": "SQ713V1I2X",
+     "quantityDescription": "2 Pieces x 2",
+     "shortDescription": "Bright red, crisp, and sweet with a smooth texture",
+     "displayName": "Royal Gala Apple",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 262,
+      "offerPrice": 204,
+      "unitLevelPrice": "51/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "6ZO1QRS8O3",
+     "skuId": "KRQ1PT3TOG",
+     "quantityDescription": "2 Pieces",
+     "shortDescription": "Bright red, crisp, and sweet with a smooth texture",
+     "displayName": "Royal Gala Apple",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 131,
+      "offerPrice": 103,
+      "unitLevelPrice": "51.5/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 5,
+     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "X7L4VSY9CN",
+   "parentProductId": "PYP0REILK8",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Mandarin Orange (Santra)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "1HWOLRUYB5",
+     "skuId": "2XACVW39LB",
+     "quantityDescription": "3 Pieces",
+     "shortDescription": "Tender intensely sweet with mildly tangy, juicy flesh, thin zippery skin and floral aroma.",
+     "displayName": "Mandarin Orange (Santra)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 136,
+      "offerPrice": 107,
+      "unitLevelPrice": "35.7/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 5,
+     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "GBXEGC8581",
+   "parentProductId": "0X84G319MA",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Daily Pomegranate (Anar)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "NPB9UBNV2X",
+     "skuId": "93AT4XVPJG",
+     "quantityDescription": "3 Pieces x 2",
+     "shortDescription": "Bright red, juicy seeds; antioxidant-packed",
+     "displayName": "Daily Pomegranate (Anar)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 340,
+      "offerPrice": 260,
+      "unitLevelPrice": "43.3/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "6WAHZKAS6D",
+     "skuId": "IIO8DS7LBA",
+     "quantityDescription": "3 Pieces",
+     "shortDescription": "Bright red, juicy seeds; antioxidant-packed",
+     "displayName": "Daily Pomegranate (Anar)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 170,
+      "offerPrice": 131,
+      "unitLevelPrice": "43.7/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "P45DGM8MTR",
+   "parentProductId": "1ZWJPD24NA",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Tender Coconut (Nariyal)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "ZZ6FZR67BB",
+     "skuId": "D677WT0R5K",
+     "quantityDescription": "1 Piece x 3",
+     "shortDescription": "Rich in potassium, naturally sweet hydration to beat the summer heat",
+     "displayName": "Tender Coconut (Nariyal)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 282,
+      "offerPrice": 213,
+      "unitLevelPrice": "71/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "97VIJRXBA7",
+     "skuId": "CAQ7CPMHH6",
+     "quantityDescription": "1 Piece",
+     "shortDescription": "Rich in potassium, naturally sweet hydration to beat the summer heat",
+     "displayName": "Tender Coconut (Nariyal)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 94,
+      "offerPrice": 73,
+      "unitLevelPrice": "73/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 5,
+     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "4RL2JFCWQG",
+   "parentProductId": "NYZ1G84L5G",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Guava Indian (Peyara)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "T7Q5SLDT4M",
+     "skuId": "7NAHSSD60X",
+     "quantityDescription": "500 g",
+     "shortDescription": "Crispy, edible seeds with moderate juiciness, pair with salt and chilli powder.",
+     "displayName": "Guava Indian (Peyara)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 83,
+      "offerPrice": 62,
+      "unitLevelPrice": "12.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 4,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "NIRO6Q3U17",
+   "parentProductId": "B82HO2MNEF",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Premium Kinnow Orange (Santra)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "HDY4Z8J9TN",
+     "skuId": "87BPF9QR2C",
+     "quantityDescription": "3 Pieces",
+     "shortDescription": "Rich sweet-tangy flavour; extra-juicy with smooth bright skin",
+     "displayName": "Premium Kinnow Orange (Santra)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 70,
+      "offerPrice": 52,
+      "unitLevelPrice": "17.3/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 5,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "77P2ZN6N2O",
+   "parentProductId": "J6V7ULAMGV",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_TRENDING",
+     "text": "Trending",
+     "backgroundColor": "#238BF4"
+    }
+   ]
+  },
+  {
+   "displayName": "Banana Stem (Thor)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "L0T1R132B4",
+     "skuId": "BNPKXBIRN5",
+     "quantityDescription": "1 Piece",
+     "shortDescription": "Fiber-rich, refreshing & great in poriyal, curries or kootu.",
+     "displayName": "Banana Stem (Thor)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 31,
+      "offerPrice": 22,
+      "unitLevelPrice": "22/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "GZ2MA1M978",
+   "parentProductId": "66K2MS0R5C",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Lady Red Papaya (Family Size)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "BHSD7Y07I5",
+     "skuId": "NB1L95J6NG",
+     "quantityDescription": "1 Large",
+     "shortDescription": "Ripens in 1-2 days",
+     "displayName": "Lady Red Papaya (Family Size)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 153,
+      "offerPrice": 119
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "CGNMT6PLI2",
+     "skuId": "CHJM30RDQX",
+     "quantityDescription": "1 Medium",
+     "shortDescription": "Ripens in 1-2 days",
+     "displayName": "Lady Red Papaya (Family Size)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 131,
+      "offerPrice": 103
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    }
+   ],
+   "productId": "X6SSJHKVRS",
+   "parentProductId": "2SNUC5UB30",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Small Tender Coconut (Nariyal)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "HXPJB6AZDF",
+     "skuId": "F5JG1ZQOPZ",
+     "quantityDescription": "1 Piece",
+     "shortDescription": "Compact size, The perfect dose of minerals to accelerate deep body hydration",
+     "displayName": "Small Tender Coconut (Nariyal)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 95,
+      "offerPrice": 69,
+      "unitLevelPrice": "69/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "CFWWOV263Z",
+   "parentProductId": "NYZ1G84L5G",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Nagpur Orange Mini Pack (Santra)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "XJG91Z2J1V",
+     "skuId": "UBPT033XXZ",
+     "quantityDescription": "200 g",
+     "shortDescription": "Trial Pack - Juicy pulp with sweet-tangy flavour",
+     "displayName": "Nagpur Orange Mini Pack (Santra)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 44,
+      "offerPrice": 35
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "9YG6720EBF",
+   "parentProductId": "0Z0JTCKL5D",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Semi ripe Chikoo (Sofeda)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "870FD4TH6C",
+     "skuId": "7BARP4LU5M",
+     "quantityDescription": "500 g",
+     "shortDescription": "Brown Skin, grainy texture, rich malty caramel taste",
+     "displayName": "Semi ripe Chikoo (Sofeda)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 170,
+      "offerPrice": 133,
+      "unitLevelPrice": "26.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "QM6TKWBHJ9",
+   "parentProductId": "AN87IO6JC4",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Muskmelon (Kharbuja)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "PC7T7WC9K1",
+     "skuId": "GSZFSQ03RC",
+     "quantityDescription": "1 Piece",
+     "shortDescription": "Musky aroma, thick vibrant orange flesh and melt in mouth refreshing bite",
+     "displayName": "Muskmelon (Kharbuja)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 131,
+      "offerPrice": 103,
+      "unitLevelPrice": "103/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "IBGAYN9L2N",
+     "skuId": "K0TTHD2CLB",
+     "quantityDescription": "1 Piece x 2",
+     "shortDescription": "Musky aroma, thick vibrant orange flesh and melt in mouth refreshing bite",
+     "displayName": "Muskmelon (Kharbuja)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 262,
+      "offerPrice": 204,
+      "unitLevelPrice": "102/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    }
+   ],
+   "productId": "I0UKZ781P5",
+   "parentProductId": "LT3G5592SV",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Banana Leaves (Kola Patta)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "XDVNZSZD1D",
+     "skuId": "SG3ZG7BPAJ",
+     "quantityDescription": "3 Pieces",
+     "shortDescription": "Natural Serving Leaf",
+     "displayName": "Banana Leaves (Kola Patta)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 53,
+      "offerPrice": 40,
+      "unitLevelPrice": "13.3/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "3ZYL4VEGLW",
+   "parentProductId": "64VKJ157R5",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Colocasia (Kochu)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "SMWFDHYJB9",
+     "skuId": "0TRLPCVQZQ",
+     "quantityDescription": "250 g x 2",
+     "shortDescription": "Small, firm colocasia roots for crispy dishes",
+     "displayName": "Colocasia (Kochu)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 42,
+      "offerPrice": 26,
+      "unitLevelPrice": "5.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "TXG09KP0XF",
+     "skuId": "WZLUJIVL28",
+     "quantityDescription": "250 g",
+     "shortDescription": "Small, firm colocasia roots for crispy dishes",
+     "displayName": "Colocasia (Kochu)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 21,
+      "offerPrice": 14,
+      "unitLevelPrice": "5.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 5,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "MBIE278M1O",
+   "parentProductId": "C3VQAWWM1D",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Coconut, Betel & Banana",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "61MB9W36HY",
+     "skuId": "RUXRRPGJO1",
+     "quantityDescription": "1 Combo",
+     "shortDescription": "Ritual essentials symbolizing prosperity",
+     "displayName": "Coconut, Betel & Banana",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 136,
+      "offerPrice": 97
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "U2M3KYZQ3C",
+   "parentProductId": "5KSN2L0PMP",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Slurrp Farm No Maida Banana Chocochip Millet Pancake Mix Eggless Instant Healthy Breakfast",
+   "brand": "Slurrp Farm",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "GVP4B0CQ5S",
+     "skuId": "16UJQWOAYQ",
+     "quantityDescription": "150 g",
+     "displayName": "Slurrp Farm No Maida Banana Chocochip Millet Pancake Mix Eggless Instant Healthy Breakfast",
+     "brandName": "Slurrp Farm",
+     "price": {
+      "mrp": 199,
+      "offerPrice": 175,
+      "unitLevelPrice": "116.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "1.7k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "9DYA6AFS37",
+     "skuId": "0BKFM6Y0US",
+     "quantityDescription": "150 g x 3",
+     "displayName": "Slurrp Farm No Maida Banana Chocochip Millet Pancake Mix Eggless Instant Healthy Breakfast",
+     "brandName": "Slurrp Farm",
+     "price": {
+      "mrp": 597,
+      "offerPrice": 513,
+      "unitLevelPrice": "114/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.6",
+      "count": "1.7k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    },
+    {
+     "spinId": "94XLIUCHJ0",
+     "skuId": "2QSY2MAT9P",
+     "quantityDescription": "150 g x 2",
+     "displayName": "Slurrp Farm No Maida Banana Chocochip Millet Pancake Mix Eggless Instant Healthy Breakfast",
+     "brandName": "Slurrp Farm",
+     "price": {
+      "mrp": 398,
+      "offerPrice": 346,
+      "unitLevelPrice": "115.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.6",
+      "count": "1.7k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    }
+   ],
+   "productId": "KEHJZVLT5J",
+   "parentProductId": "R9M9U0192A",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_BEST_SELLER",
+     "text": "Bestseller",
+     "backgroundColor": "#238BF4"
+    }
+   ]
+  },
+  {
+   "displayName": "Chheda's Peri Banana Chips",
+   "brand": "Chheda's",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "6EDH0MCU4Q",
+     "skuId": "5A6P44HH63",
+     "quantityDescription": "40 g",
+     "displayName": "Chheda's Peri Banana Chips",
+     "brandName": "Chheda's",
+     "price": {
+      "mrp": 20,
+      "offerPrice": 13,
+      "unitLevelPrice": "32.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "19.5k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 6,
+     "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "L9OQMGL98J",
+   "parentProductId": "QFGZC3NPA7",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_BEST_SELLER",
+     "text": "Bestseller",
+     "backgroundColor": "#238BF4"
+    }
+   ]
+  },
+  {
+   "displayName": "Awsum Better Bakes Banana Walnuts Cake Eggless",
+   "brand": "Awsum",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "AI2WOHSXA4",
+     "skuId": "DOZJOY6J2R",
+     "quantityDescription": "60 g",
+     "displayName": "Awsum Better Bakes Banana Walnuts Cake Eggless",
+     "brandName": "Awsum",
+     "price": {
+      "mrp": 100,
+      "offerPrice": 35,
+      "unitLevelPrice": "58.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "3k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "ORBEBGZ485",
+   "parentProductId": "NNF18ECZ2U",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_INSTA_UPGRADE",
+     "text": "Switch",
+     "backgroundColor": "#002E99"
+    }
+   ]
+  }
+ ],
+ "widgetFlags": {
+  "chatgptPlatformOverrides": true
+ },
+ "renderId": "88b8093c-f8ba-4a94-977f-97ffaa9b17fd"
+}

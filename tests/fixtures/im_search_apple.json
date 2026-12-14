@@ -1,0 +1,1402 @@
+{
+ "query": "apple",
+ "nextOffset": "1",
+ "products": [
+  {
+   "displayName": "Crunchy Shimla Apple Large",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "BYM8C5167H",
+     "skuId": "89AW5SACIB",
+     "quantityDescription": "2 Pieces",
+     "shortDescription": "Crisp & light with a mild sweet-tart bite",
+     "displayName": "Crunchy Shimla Apple Large",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 116,
+      "offerPrice": 90,
+      "unitLevelPrice": "45/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 5,
+     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "XC3J58DTKQ",
+   "parentProductId": "TMJAMLS52X",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Indian Snacky Apple",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "D8QGUYIT62",
+     "skuId": "1AKNVISTSZ",
+     "quantityDescription": "4 Pieces",
+     "shortDescription": "Small-sized, crisp & perfect for snacking",
+     "displayName": "Indian Snacky Apple",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 153,
+      "offerPrice": 119,
+      "unitLevelPrice": "29.8/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 5,
+     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "XU3WG7463P",
+   "parentProductId": "5ND792UN4Y",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Daily Apple",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "OICDKIHLD6",
+     "skuId": "0F6LLIPDZO",
+     "quantityDescription": "2 Pieces x 2",
+     "shortDescription": "Everyday sweet, crisp, and juicy with a balanced flavor",
+     "displayName": "Daily Apple",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 196,
+      "offerPrice": 150,
+      "unitLevelPrice": "37.5/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "SPTUC142PW",
+     "skuId": "YYMF5XDL4C",
+     "quantityDescription": "2 Pieces",
+     "shortDescription": "Everyday sweet, crisp, and juicy with a balanced flavor",
+     "displayName": "Daily Apple",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 98,
+      "offerPrice": 76,
+      "unitLevelPrice": "38/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 4,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "VPVUBXX6J2",
+   "parentProductId": "7G13ZD4R5G",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Royal Gala Apple",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "4XSIQK02QR",
+     "skuId": "SQ713V1I2X",
+     "quantityDescription": "2 Pieces x 2",
+     "shortDescription": "Bright red, crisp, and sweet with a smooth texture",
+     "displayName": "Royal Gala Apple",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 262,
+      "offerPrice": 204,
+      "unitLevelPrice": "51/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "6ZO1QRS8O3",
+     "skuId": "KRQ1PT3TOG",
+     "quantityDescription": "2 Pieces",
+     "shortDescription": "Bright red, crisp, and sweet with a smooth texture",
+     "displayName": "Royal Gala Apple",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 131,
+      "offerPrice": 103,
+      "unitLevelPrice": "51.5/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 5,
+     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "X7L4VSY9CN",
+   "parentProductId": "PYP0REILK8",
+   "isPromoted": false
+  }
+ ],
+ "similarProducts": [
+  {
+   "displayName": "Daily Pomegranate (Anar)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "NPB9UBNV2X",
+     "skuId": "93AT4XVPJG",
+     "quantityDescription": "3 Pieces x 2",
+     "shortDescription": "Bright red, juicy seeds; antioxidant-packed",
+     "displayName": "Daily Pomegranate (Anar)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 340,
+      "offerPrice": 260,
+      "unitLevelPrice": "43.3/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "6WAHZKAS6D",
+     "skuId": "IIO8DS7LBA",
+     "quantityDescription": "3 Pieces",
+     "shortDescription": "Bright red, juicy seeds; antioxidant-packed",
+     "displayName": "Daily Pomegranate (Anar)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 170,
+      "offerPrice": 131,
+      "unitLevelPrice": "43.7/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "P45DGM8MTR",
+   "parentProductId": "1ZWJPD24NA",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Persimmon",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "H087CYAIO1",
+     "skuId": "OPHRKL5527",
+     "quantityDescription": "2 Pieces",
+     "shortDescription": "Rich, velvety texture with natural honeyed taste",
+     "displayName": "Persimmon",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 181,
+      "offerPrice": 142,
+      "unitLevelPrice": "71/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 5,
+     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "E1I7154VT4",
+   "parentProductId": "1SWJGVOCLH",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Lady Red Papaya (Family Size)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "BHSD7Y07I5",
+     "skuId": "NB1L95J6NG",
+     "quantityDescription": "1 Large",
+     "shortDescription": "Ripens in 1-2 days",
+     "displayName": "Lady Red Papaya (Family Size)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 153,
+      "offerPrice": 119
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "CGNMT6PLI2",
+     "skuId": "CHJM30RDQX",
+     "quantityDescription": "1 Medium",
+     "shortDescription": "Ripens in 1-2 days",
+     "displayName": "Lady Red Papaya (Family Size)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 131,
+      "offerPrice": 103
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    }
+   ],
+   "productId": "X6SSJHKVRS",
+   "parentProductId": "2SNUC5UB30",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Real Activ Apple",
+   "brand": "Real Activ",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "NZMAMAPGCL",
+     "skuId": "2IZRPOULQK",
+     "quantityDescription": "330 ml",
+     "displayName": "Real Activ Apple",
+     "brandName": "Real Activ",
+     "price": {
+      "mrp": 60,
+      "offerPrice": 60,
+      "unitLevelPrice": "181.8/ltr"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "55"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "NDVKDPBW26",
+   "parentProductId": "JPMM4LN2HQ",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Apple iPhone 18 Pro | 256 GB Storage | Silver | Up to 34 hours video playback | 48 MP Pro Fusion Camera | 6.3\" Display",
+   "brand": "Apple",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "8P5ZFERKU0",
+     "skuId": "YNV880VOB4",
+     "quantityDescription": "1 Unit",
+     "displayName": "Apple iPhone 18 Pro | 256 GB Storage | Silver | Up to 34 hours video playback | 48 MP Pro Fusion Camera | 6.3\" Display",
+     "brandName": "Apple",
+     "price": {
+      "mrp": 164900,
+      "offerPrice": 159449
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "24",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "OWU2JAXD8M",
+   "parentProductId": "6Q359RGW69",
+   "isPromoted": false
+  },
+  {
+   "displayName": "WINGO Zero Sugar Green Apple Sparkling Water",
+   "brand": "WINGO",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "JXNEJU03D1",
+     "skuId": "LM11NNAZCO",
+     "quantityDescription": "250 ml",
+     "displayName": "WINGO Zero Sugar Green Apple Sparkling Water",
+     "brandName": "WINGO",
+     "price": {
+      "mrp": 75,
+      "offerPrice": 75,
+      "unitLevelPrice": "30/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "85YO1PIOTK",
+   "parentProductId": "AZL090YV82",
+   "isPromoted": false
+  },
+  {
+   "displayName": "WINGO Fizzy Prebiotic Green Apple & Kiwi",
+   "brand": "WINGO",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "ZPDDZH7U55",
+     "skuId": "3JP59AAOUP",
+     "quantityDescription": "250 ml",
+     "displayName": "WINGO Fizzy Prebiotic Green Apple & Kiwi",
+     "brandName": "WINGO",
+     "price": {
+      "mrp": 75,
+      "offerPrice": 75,
+      "unitLevelPrice": "30/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "XM1JLB33ND",
+   "parentProductId": "DDL7R5KQ85",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Apple iPhone 18 Pro Max | 256 GB Storage | Black | Up to 43 hours video playback | 48 MP Pro Fusion Camera | 6.9\" Display",
+   "brand": "Apple",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "U4KII3Q03J",
+     "skuId": "GMXL5UVOLX",
+     "quantityDescription": "1 Unit",
+     "displayName": "Apple iPhone 18 Pro Max | 256 GB Storage | Black | Up to 43 hours video playback | 48 MP Pro Fusion Camera | 6.9\" Display",
+     "brandName": "Apple",
+     "price": {
+      "mrp": 179900,
+      "offerPrice": 173949
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "DHK20XBE6D",
+   "parentProductId": "X21QY4KWAB",
+   "isPromoted": false
+  },
+  {
+   "displayName": "NOICE Fresh Apple Juice (Cold-Pressed)",
+   "brand": "NOICE",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "LON0LKB3HZ",
+     "skuId": "OWYHDIYHCD",
+     "quantityDescription": "150 ml x 4",
+     "displayName": "NOICE Fresh Apple Juice (Cold-Pressed)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 440,
+      "offerPrice": 431,
+      "unitLevelPrice": "718.3/ltr"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "1.2k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "0PQVLLLND3",
+     "skuId": "SQR6G5O5C9",
+     "quantityDescription": "150 ml x 2",
+     "displayName": "NOICE Fresh Apple Juice (Cold-Pressed)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 220,
+      "offerPrice": 220,
+      "unitLevelPrice": "733.3/ltr"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "1.2k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "TOD00MN6M8",
+     "skuId": "XSAYPSPCYJ",
+     "quantityDescription": "150 ml",
+     "displayName": "NOICE Fresh Apple Juice (Cold-Pressed)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 110,
+      "offerPrice": 110,
+      "unitLevelPrice": "733.3/ltr"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "1.2k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 5,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "H64AIGVRUX",
+     "skuId": "MVQAWJ1WJ7",
+     "quantityDescription": "150 ml x 6",
+     "displayName": "NOICE Fresh Apple Juice (Cold-Pressed)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 660,
+      "offerPrice": 640,
+      "unitLevelPrice": "711.1/ltr"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.2",
+      "count": "1.2k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    }
+   ],
+   "productId": "BYTAZCXHKE",
+   "parentProductId": "TIBZ71VPXP",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_INSTA_UPGRADE",
+     "text": "Switch",
+     "backgroundColor": "#002E99"
+    }
+   ]
+  },
+  {
+   "displayName": "Jimmy's Zero Sugar Smoked Apple Cinnamon Sparkling Water",
+   "brand": "Jimmy's",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "QYHJ6L0DCR",
+     "skuId": "J3OP8FK6JI",
+     "quantityDescription": "600 ml x 4",
+     "displayName": "Jimmy's Zero Sugar Smoked Apple Cinnamon Sparkling Water",
+     "brandName": "Jimmy's",
+     "price": {
+      "mrp": 240,
+      "offerPrice": 229,
+      "unitLevelPrice": "9.5/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.1",
+      "count": "708"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "PQWNA9WUNR",
+     "skuId": "3VV0R8JQUR",
+     "quantityDescription": "600 ml x 3",
+     "displayName": "Jimmy's Zero Sugar Smoked Apple Cinnamon Sparkling Water",
+     "brandName": "Jimmy's",
+     "price": {
+      "mrp": 180,
+      "offerPrice": 173,
+      "unitLevelPrice": "9.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.1",
+      "count": "708"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "NENNPN9FVC",
+     "skuId": "Y1O5YPF46N",
+     "quantityDescription": "600 ml x 2",
+     "displayName": "Jimmy's Zero Sugar Smoked Apple Cinnamon Sparkling Water",
+     "brandName": "Jimmy's",
+     "price": {
+      "mrp": 120,
+      "offerPrice": 117,
+      "unitLevelPrice": "9.8/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.1",
+      "count": "708"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "5GL3KUT9NQ",
+     "skuId": "XMW1SZWVH1",
+     "quantityDescription": "600 ml",
+     "displayName": "Jimmy's Zero Sugar Smoked Apple Cinnamon Sparkling Water",
+     "brandName": "Jimmy's",
+     "price": {
+      "mrp": 60,
+      "offerPrice": 59,
+      "unitLevelPrice": "9.8/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.1",
+      "count": "708"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 6,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "CF97XMWNN9",
+   "parentProductId": "2AKOYU1BPQ",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Coco Mama Juicy Apple Flavoured Coconut Water",
+   "brand": "Coco Mama",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "AKAV6UVEIH",
+     "skuId": "Q4BV60F7M3",
+     "quantityDescription": "200 ml",
+     "displayName": "Coco Mama Juicy Apple Flavoured Coconut Water",
+     "brandName": "Coco Mama",
+     "price": {
+      "mrp": 30,
+      "offerPrice": 28,
+      "unitLevelPrice": "140/ltr"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 6,
+     "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "7VDH0J0F7O",
+   "parentProductId": "CRZFCNY7HY",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_INSTA_UPGRADE",
+     "text": "Switch",
+     "backgroundColor": "#002E99"
+    }
+   ]
+  },
+  {
+   "displayName": "Paper Boat Zero Sugar Green Apple Sparkling Water, Sugar Free Cold Drink",
+   "brand": "Paper Boat",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "2DYB2MC89O",
+     "skuId": "C0VR8DRM35",
+     "quantityDescription": "600 ml x 4",
+     "displayName": "Paper Boat Zero Sugar Green Apple Sparkling Water, Sugar Free Cold Drink",
+     "brandName": "Paper Boat",
+     "price": {
+      "mrp": 240,
+      "offerPrice": 233,
+      "unitLevelPrice": "9.7/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "3.8k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "ZG23UQYTZT",
+     "skuId": "UQ1IYY4MLH",
+     "quantityDescription": "600 ml x 3",
+     "displayName": "Paper Boat Zero Sugar Green Apple Sparkling Water, Sugar Free Cold Drink",
+     "brandName": "Paper Boat",
+     "price": {
+      "mrp": 180,
+      "offerPrice": 176,
+      "unitLevelPrice": "9.8/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "3.8k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "ZVP2BM03A1",
+     "skuId": "C2L3ZDYQV4",
+     "quantityDescription": "600 ml x 2",
+     "displayName": "Paper Boat Zero Sugar Green Apple Sparkling Water, Sugar Free Cold Drink",
+     "brandName": "Paper Boat",
+     "price": {
+      "mrp": 120,
+      "offerPrice": 119,
+      "unitLevelPrice": "9.9/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "3.8k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "1PYHJ1F6NQ",
+     "skuId": "IZW33UR03K",
+     "quantityDescription": "600 ml",
+     "displayName": "Paper Boat Zero Sugar Green Apple Sparkling Water, Sugar Free Cold Drink",
+     "brandName": "Paper Boat",
+     "price": {
+      "mrp": 60,
+      "offerPrice": 60,
+      "unitLevelPrice": "10/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "3.8k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 6,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "MK5RZL3ODI",
+   "parentProductId": "98C7XF86TP",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Rorosaur Fruit Purees for Babies, Sweetpotato Apple & Muskmelon Mango, Ready to Eat Pouches, 6+ months,",
+   "brand": "Rorosaur",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "VVILP2ZLH6",
+     "skuId": "VMP982VQN0",
+     "quantityDescription": "200 g",
+     "displayName": "Rorosaur Fruit Purees for Babies, Sweetpotato Apple & Muskmelon Mango, Ready to Eat Pouches, 6+ months,",
+     "brandName": "Rorosaur",
+     "price": {
+      "mrp": 280,
+      "offerPrice": 280,
+      "unitLevelPrice": "140/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.1",
+      "count": "60"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "NQJ1W1KF0E",
+   "parentProductId": "VCFQS8MAAU",
+   "isPromoted": false
+  },
+  {
+   "displayName": "BOBA KINGS Apple Flavour Drink",
+   "brand": "BOBA KINGS",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "8AB343QI3W",
+     "skuId": "7DXZOR6XPC",
+     "quantityDescription": "320 ml",
+     "displayName": "BOBA KINGS Apple Flavour Drink",
+     "brandName": "BOBA KINGS",
+     "price": {
+      "mrp": 229,
+      "offerPrice": 229,
+      "unitLevelPrice": "715.6/ltr"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "SV3BTBSKM8",
+   "parentProductId": "LQ4E095IG2",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Prolyte Ors Apple Tetra",
+   "brand": "Prolyte",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "ZS1A2PR6OA",
+     "skuId": "ICR9KUGI1S",
+     "quantityDescription": "200 ml",
+     "displayName": "Prolyte Ors Apple Tetra",
+     "brandName": "Prolyte",
+     "price": {
+      "mrp": 32,
+      "offerPrice": 32
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "9.5k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "0MV5LWAU7S",
+     "skuId": "2YIQYUXAGZ",
+     "quantityDescription": "200 ml x 10",
+     "displayName": "Prolyte Ors Apple Tetra",
+     "brandName": "Prolyte",
+     "price": {
+      "mrp": 322,
+      "offerPrice": 322
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.6",
+      "count": "9.5k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    },
+    {
+     "spinId": "0XV1VP59K4",
+     "skuId": "DAPDXAT5IH",
+     "quantityDescription": "200 ml x 6",
+     "displayName": "Prolyte Ors Apple Tetra",
+     "brandName": "Prolyte",
+     "price": {
+      "mrp": 193,
+      "offerPrice": 193
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.6",
+      "count": "9.5k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    },
+    {
+     "spinId": "OJZL1VB723",
+     "skuId": "9X64H1Z916",
+     "quantityDescription": "200 ml x 3",
+     "displayName": "Prolyte Ors Apple Tetra",
+     "brandName": "Prolyte",
+     "price": {
+      "mrp": 96,
+      "offerPrice": 96
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.6",
+      "count": "9.5k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    }
+   ],
+   "productId": "ENPFVLTZST",
+   "parentProductId": "RLIEJI54TH",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_TRENDING",
+     "text": "Trending",
+     "backgroundColor": "#238BF4"
+    }
+   ]
+  },
+  {
+   "displayName": "Misfits Apple Caffeinated Prebiotic Soda (No Added Sugar)",
+   "brand": "Misfits",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "RTDVWOJ9TS",
+     "skuId": "CNHLYZH4G6",
+     "quantityDescription": "250 ml",
+     "displayName": "Misfits Apple Caffeinated Prebiotic Soda (No Added Sugar)",
+     "brandName": "Misfits",
+     "price": {
+      "mrp": 90,
+      "offerPrice": 90,
+      "unitLevelPrice": "36/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.1",
+      "count": "341"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "R998XKRYC6",
+   "parentProductId": "OZYFQVY5JF",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_INSTA_UPGRADE",
+     "text": "Switch",
+     "backgroundColor": "#002E99"
+    }
+   ]
+  },
+  {
+   "displayName": "NOICE Apple Pineapple Jam (80% fruit & No Preservatives)",
+   "brand": "NOICE",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "D69A0P1EBA",
+     "skuId": "151BR6RN82",
+     "quantityDescription": "125 g x 2",
+     "displayName": "NOICE Apple Pineapple Jam (80% fruit & No Preservatives)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 250,
+      "offerPrice": 200,
+      "unitLevelPrice": "80/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "2.7k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "2CL6FLHUYY",
+     "skuId": "L2V2BKVRD9",
+     "quantityDescription": "125 g",
+     "displayName": "NOICE Apple Pineapple Jam (80% fruit & No Preservatives)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 125,
+      "offerPrice": 100,
+      "unitLevelPrice": "80/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "2.7k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 6,
+     "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "DFF2HZ02MX",
+   "parentProductId": "Y9T1UH86ML",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_INSTA_UPGRADE",
+     "text": "Switch",
+     "backgroundColor": "#002E99"
+    }
+   ]
+  },
+  {
+   "displayName": "Appy Fizz Apple Juice (Bottle)",
+   "brand": "Appy",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "QH2GJ7T2UL",
+     "skuId": "JJW89TW05P",
+     "quantityDescription": "600 ml x 6",
+     "displayName": "Appy Fizz Apple Juice (Bottle)",
+     "brandName": "Appy",
+     "price": {
+      "mrp": 240,
+      "offerPrice": 221,
+      "unitLevelPrice": "6.1/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "42.1k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "Q1TPKRWODH",
+     "skuId": "0Y90OOA0RY",
+     "quantityDescription": "600 ml x 4",
+     "displayName": "Appy Fizz Apple Juice (Bottle)",
+     "brandName": "Appy",
+     "price": {
+      "mrp": 160,
+      "offerPrice": 149,
+      "unitLevelPrice": "6.2/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "42.1k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "4FGCZYPM0U",
+     "skuId": "9T28GMGRI8",
+     "quantityDescription": "600 ml x 2",
+     "displayName": "Appy Fizz Apple Juice (Bottle)",
+     "brandName": "Appy",
+     "price": {
+      "mrp": 80,
+      "offerPrice": 75,
+      "unitLevelPrice": "6.3/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "42.1k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "8Y6ZTLZUNZ",
+     "skuId": "PQ1SJVI1A6",
+     "quantityDescription": "600 ml",
+     "displayName": "Appy Fizz Apple Juice (Bottle)",
+     "brandName": "Appy",
+     "price": {
+      "mrp": 40,
+      "offerPrice": 38,
+      "unitLevelPrice": "6.3/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "42.1k"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 6,
+     "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "VFG8V8CM66",
+   "parentProductId": "OD0929TT6X",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_BEST_SELLER",
+     "text": "Bestseller",
+     "backgroundColor": "#238BF4"
+    }
+   ]
+  },
+  {
+   "displayName": "Yu High Protein Berry Apple Cinnamon Oats (Zero Sugar Added)",
+   "brand": "Yu",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "ZBAU3YWSFU",
+     "skuId": "0DBXZP0SL6",
+     "quantityDescription": "50 g",
+     "displayName": "Yu High Protein Berry Apple Cinnamon Oats (Zero Sugar Added)",
+     "brandName": "Yu",
+     "price": {
+      "mrp": 69,
+      "offerPrice": 39,
+      "unitLevelPrice": "78/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "259"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "20AHCSOTTW",
+   "parentProductId": "ELBS6A9BSL",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_INSTA_UPGRADE",
+     "text": "Switch",
+     "backgroundColor": "#002E99"
+    }
+   ]
+  },
+  {
+   "displayName": "OZiva Apple Cider Vinegar with Moringa | Fat Metabolism & Craving Control | Lemon Masala Flavour",
+   "brand": "OZiva",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "SDSJSTGYGM",
+     "skuId": "UIKUCKQO4G",
+     "quantityDescription": "15 pieces x 2",
+     "displayName": "OZiva Apple Cider Vinegar with Moringa | Fat Metabolism & Craving Control | Lemon Masala Flavour",
+     "brandName": "OZiva",
+     "price": {
+      "mrp": 858,
+      "offerPrice": 498
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "716"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "LGO7SGEVUJ",
+     "skuId": "ZYUN7KDQDA",
+     "quantityDescription": "15 pieces",
+     "displayName": "OZiva Apple Cider Vinegar with Moringa | Fat Metabolism & Craving Control | Lemon Masala Flavour",
+     "brandName": "OZiva",
+     "price": {
+      "mrp": 429,
+      "offerPrice": 249
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "716"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "DZESCHNEXQ",
+     "skuId": "DMJNS3TBM0",
+     "quantityDescription": "15 pieces x 4",
+     "displayName": "OZiva Apple Cider Vinegar with Moringa | Fat Metabolism & Craving Control | Lemon Masala Flavour",
+     "brandName": "OZiva",
+     "price": {
+      "mrp": 1716,
+      "offerPrice": 950
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.6",
+      "count": "716"
+     },
+     "sla": {
+      "value": "12",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    }
+   ],
+   "productId": "IRSSYJIDA0",
+   "parentProductId": "QJ5F7CAVMB",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_BEST_SELLER",
+     "text": "Bestseller",
+     "backgroundColor": "#238BF4"
+    }
+   ]
+  }
+ ],
+ "widgetFlags": {
+  "chatgptPlatformOverrides": true
+ },
+ "renderId": "f245e10e-ed32-4c9b-924e-f56d2335aa5e"
+}

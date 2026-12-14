@@ -1,0 +1,764 @@
+{
+ "eventShowListing": {
+  "dateSummary": [
+   {
+    "date": {
+     "year": 2026,
+     "month": 12,
+     "day": 6
+    },
+    "totalAvailableInventory": 0,
+    "status": "ENTITIES_DISCOVERY_STATE_COMING_SOON"
+   },
+   {
+    "date": {
+     "year": 2026,
+     "month": 12,
+     "day": 20
+    },
+    "totalAvailableInventory": 1000,
+    "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+   },
+   {
+    "date": {
+     "year": 2026,
+     "month": 12,
+     "day": 27
+    },
+    "totalAvailableInventory": 1000,
+    "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+   }
+  ],
+  "venueDetails": [
+   {
+    "id": "1060010",
+    "name": "Jollygunj",
+    "location": {
+     "latLng": {
+      "latitude": 12.96688529,
+      "longitude": 77.74921635
+     },
+     "cityId": 1,
+     "zoneId": 0,
+     "poiIds": []
+    },
+    "address": "Plot No. 167, Varthur Kodi, Whitefield, Bangalore, Karnataka",
+    "type": "VENUE_TYPE_RX",
+    "auditoriums": [],
+    "distance": 11717.748828394235,
+    "cityDisplayName": "Bangalore",
+    "localityDisplayName": "Whitefield"
+   },
+   {
+    "id": "1074219",
+    "name": "Jollygunj",
+    "location": {
+     "latLng": {
+      "latitude": 13.0946786,
+      "longitude": 77.5947227
+     },
+     "cityId": 1,
+     "zoneId": 0,
+     "poiIds": []
+    },
+    "address": "Plot No. 3Fb, 3rd Floor, Ambedkar Colony, Yelahanka, Bengaluru, Karnataka",
+    "type": "VENUE_TYPE_RX",
+    "auditoriums": [],
+    "distance": 14551.190384986812,
+    "cityDisplayName": "Bangalore",
+    "localityDisplayName": "Yelahanka"
+   }
+  ],
+  "dateGroupedEventShow": [
+   {
+    "date": {
+     "year": 2026,
+     "month": 12,
+     "day": 20
+    },
+    "eventShow": [
+     {
+      "id": "100616488",
+      "name": "2026-12-20 07:00:00-2026-12-20 10:30:00",
+      "timeRange": {
+       "startTime": "2026-12-20T07:00:00Z",
+       "endTime": "2026-12-20T10:30:00Z"
+      },
+      "eventId": "100116232",
+      "venue": {
+       "type": "VENUE_TYPE_RX",
+       "venueId": "1060010",
+       "name": "",
+       "status": "STATE_INVALID",
+       "locality": ""
+      },
+      "auditoriumId": "",
+      "gatePreopenedAt": null,
+      "maxAvailableInventory": 500,
+      "tickets": [
+       {
+        "id": "1492072",
+        "name": "Kids Pass (5–12 Years)",
+        "availableInventory": 100,
+        "price": {
+         "price": {
+          "currencyCode": "INR",
+          "units": "499",
+          "nanos": 0
+         },
+         "discountedPrice": {
+          "currencyCode": "INR",
+          "units": "499",
+          "nanos": 0
+         },
+         "coverCharge": {
+          "currencyCode": "INR",
+          "units": "0",
+          "nanos": 0
+         }
+        },
+        "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+       },
+       {
+        "id": "1492073",
+        "name": "Unlimited Food & Mocktails Pass",
+        "availableInventory": 100,
+        "price": {
+         "price": {
+          "currencyCode": "INR",
+          "units": "999",
+          "nanos": 0
+         },
+         "discountedPrice": {
+          "currencyCode": "INR",
+          "units": "999",
+          "nanos": 0
+         },
+         "coverCharge": {
+          "currencyCode": "INR",
+          "units": "0",
+          "nanos": 0
+         }
+        },
+        "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+       },
+       {
+        "id": "1492074",
+        "name": "Unlimited Food And Cocktails Pass",
+        "availableInventory": 100,
+        "price": {
+         "price": {
+          "currencyCode": "INR",
+          "units": "1499",
+          "nanos": 0
+         },
+         "discountedPrice": {
+          "currencyCode": "INR",
+          "units": "1499",
+          "nanos": 0
+         },
+         "coverCharge": {
+          "currencyCode": "INR",
+          "units": "0",
+          "nanos": 0
+         }
+        },
+        "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+       },
+       {
+        "id": "1492071",
+        "name": "Food + Mocktails Pass (6 Guests)",
+        "availableInventory": 100,
+        "price": {
+         "price": {
+          "currencyCode": "INR",
+          "units": "4999",
+          "nanos": 0
+         },
+         "discountedPrice": {
+          "currencyCode": "INR",
+          "units": "4999",
+          "nanos": 0
+         },
+         "coverCharge": {
+          "currencyCode": "INR",
+          "units": "0",
+          "nanos": 0
+         }
+        },
+        "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+       },
+       {
+        "id": "1492070",
+        "name": "Food + Cocktails Pass (6 Guests)",
+        "availableInventory": 100,
+        "price": {
+         "price": {
+          "currencyCode": "INR",
+          "units": "7499",
+          "nanos": 0
+         },
+         "discountedPrice": {
+          "currencyCode": "INR",
+          "units": "7499",
+          "nanos": 0
+         },
+         "coverCharge": {
+          "currencyCode": "INR",
+          "units": "0",
+          "nanos": 0
+         }
+        },
+        "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+       }
+      ],
+      "purchaseRules": {
+       "allowedCovers": {
+        "min": 1,
+        "max": 10
+       },
+       "allowedType": "TICKET_PURCHASE_ALLOWED_MULTIPLE_VARIANTS"
+      },
+      "status": "ENTITIES_DISCOVERY_STATE_ON_SALE",
+      "show_time_unix": 1797750000,
+      "show_time_ist": "Sun, 20 Dec, 12:30 pm"
+     },
+     {
+      "id": "100616491",
+      "name": "2026-12-20 07:00:00-2026-12-20 10:30:00",
+      "timeRange": {
+       "startTime": "2026-12-20T07:00:00Z",
+       "endTime": "2026-12-20T10:30:00Z"
+      },
+      "eventId": "100116232",
+      "venue": {
+       "type": "VENUE_TYPE_RX",
+       "venueId": "1074219",
+       "name": "",
+       "status": "STATE_INVALID",
+       "locality": ""
+      },
+      "auditoriumId": "",
+      "gatePreopenedAt": null,
+      "maxAvailableInventory": 500,
+      "tickets": [
+       {
+        "id": "1492088",
+        "name": "Kids Pass (5–12 Years)",
+        "availableInventory": 100,
+        "price": {
+         "price": {
+          "currencyCode": "INR",
+          "units": "499",
+          "nanos": 0
+         },
+         "discountedPrice": {
+          "currencyCode": "INR",
+          "units": "499",
+          "nanos": 0
+         },
+         "coverCharge": {
+          "currencyCode": "INR",
+          "units": "0",
+          "nanos": 0
+         }
+        },
+        "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+       },
+       {
+        "id": "1492089",
+        "name": "Unlimited Food & Mocktails Pass",
+        "availableInventory": 100,
+        "price": {
+         "price": {
+          "currencyCode": "INR",
+          "units": "999",
+          "nanos": 0
+         },
+         "discountedPrice": {
+          "currencyCode": "INR",
+          "units": "999",
+          "nanos": 0
+         },
+         "coverCharge": {
+          "currencyCode": "INR",
+          "units": "0",
+          "nanos": 0
+         }
+        },
+        "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+       },
+       {
+        "id": "1492090",
+        "name": "Unlimited Food And Cocktails Pass",
+        "availableInventory": 100,
+        "price": {
+         "price": {
+          "currencyCode": "INR",
+          "units": "1499",
+          "nanos": 0
+         },
+         "discountedPrice": {
+          "currencyCode": "INR",
+          "units": "1499",
+          "nanos": 0
+         },
+         "coverCharge": {
+          "currencyCode": "INR",
+          "units": "0",
+          "nanos": 0
+         }
+        },
+        "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+       },
+       {
+        "id": "1492087",
+        "name": "Food + Mocktails Pass (6 Guests)",
+        "availableInventory": 100,
+        "price": {
+         "price": {
+          "currencyCode": "INR",
+          "units": "4999",
+          "nanos": 0
+         },
+         "discountedPrice": {
+          "currencyCode": "INR",
+          "units": "4999",
+          "nanos": 0
+         },
+         "coverCharge": {
+          "currencyCode": "INR",
+          "units": "0",
+          "nanos": 0
+         }
+        },
+        "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+       },
+       {
+        "id": "1492086",
+        "name": "Food + Cocktails Pass (6 Guests)",
+        "availableInventory": 100,
+        "price": {
+         "price": {
+          "currencyCode": "INR",
+          "units": "7499",
+          "nanos": 0
+         },
+         "discountedPrice": {
+          "currencyCode": "INR",
+          "units": "7499",
+          "nanos": 0
+         },
+         "coverCharge": {
+          "currencyCode": "INR",
+          "units": "0",
+          "nanos": 0
+         }
+        },
+        "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+       }
+      ],
+      "purchaseRules": {
+       "allowedCovers": {
+        "min": 1,
+        "max": 10
+       },
+       "allowedType": "TICKET_PURCHASE_ALLOWED_MULTIPLE_VARIANTS"
+      },
+      "status": "ENTITIES_DISCOVERY_STATE_ON_SALE",
+      "show_time_unix": 1797750000,
+      "show_time_ist": "Sun, 20 Dec, 12:30 pm"
+     }
+    ]
+   },
+   {
+    "date": {
+     "year": 2026,
+     "month": 12,
+     "day": 27
+    },
+    "eventShow": [
+     {
+      "id": "100616489",
+      "name": "2026-12-27 07:00:00-2026-12-27 10:30:00",
+      "timeRange": {
+       "startTime": "2026-12-27T07:00:00Z",
+       "endTime": "2026-12-27T10:30:00Z"
+      },
+      "eventId": "100116232",
+      "venue": {
+       "type": "VENUE_TYPE_RX",
+       "venueId": "1060010",
+       "name": "",
+       "status": "STATE_INVALID",
+       "locality": ""
+      },
+      "auditoriumId": "",
+      "gatePreopenedAt": null,
+      "maxAvailableInventory": 500,
+      "tickets": [
+       {
+        "id": "1492077",
+        "name": "Kids Pass (5–12 Years)",
+        "availableInventory": 100,
+        "price": {
+         "price": {
+          "currencyCode": "INR",
+          "units": "499",
+          "nanos": 0
+         },
+         "discountedPrice": {
+          "currencyCode": "INR",
+          "units": "499",
+          "nanos": 0
+         },
+         "coverCharge": {
+          "currencyCode": "INR",
+          "units": "0",
+          "nanos": 0
+         }
+        },
+        "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+       },
+       {
+        "id": "1492078",
+        "name": "Unlimited Food & Mocktails Pass",
+        "availableInventory": 100,
+        "price": {
+         "price": {
+          "currencyCode": "INR",
+          "units": "999",
+          "nanos": 0
+         },
+         "discountedPrice": {
+          "currencyCode": "INR",
+          "units": "999",
+          "nanos": 0
+         },
+         "coverCharge": {
+          "currencyCode": "INR",
+          "units": "0",
+          "nanos": 0
+         }
+        },
+        "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+       },
+       {
+        "id": "1492079",
+        "name": "Unlimited Food And Cocktails Pass",
+        "availableInventory": 100,
+        "price": {
+         "price": {
+          "currencyCode": "INR",
+          "units": "1499",
+          "nanos": 0
+         },
+         "discountedPrice": {
+          "currencyCode": "INR",
+          "units": "1499",
+          "nanos": 0
+         },
+         "coverCharge": {
+          "currencyCode": "INR",
+          "units": "0",
+          "nanos": 0
+         }
+        },
+        "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+       },
+       {
+        "id": "1492076",
+        "name": "Food + Mocktails Pass (6 Guests)",
+        "availableInventory": 100,
+        "price": {
+         "price": {
+          "currencyCode": "INR",
+          "units": "4999",
+          "nanos": 0
+         },
+         "discountedPrice": {
+          "currencyCode": "INR",
+          "units": "4999",
+          "nanos": 0
+         },
+         "coverCharge": {
+          "currencyCode": "INR",
+          "units": "0",
+          "nanos": 0
+         }
+        },
+        "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+       },
+       {
+        "id": "1492075",
+        "name": "Food + Cocktails Pass (6 Guests)",
+        "availableInventory": 100,
+        "price": {
+         "price": {
+          "currencyCode": "INR",
+          "units": "7499",
+          "nanos": 0
+         },
+         "discountedPrice": {
+          "currencyCode": "INR",
+          "units": "7499",
+          "nanos": 0
+         },
+         "coverCharge": {
+          "currencyCode": "INR",
+          "units": "0",
+          "nanos": 0
+         }
+        },
+        "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+       }
+      ],
+      "purchaseRules": {
+       "allowedCovers": {
+        "min": 1,
+        "max": 10
+       },
+       "allowedType": "TICKET_PURCHASE_ALLOWED_MULTIPLE_VARIANTS"
+      },
+      "status": "ENTITIES_DISCOVERY_STATE_ON_SALE",
+      "show_time_unix": 1798354800,
+      "show_time_ist": "Sun, 27 Dec, 12:30 pm"
+     },
+     {
+      "id": "100616492",
+      "name": "2026-12-27 07:00:00-2026-12-27 10:30:00",
+      "timeRange": {
+       "startTime": "2026-12-27T07:00:00Z",
+       "endTime": "2026-12-27T10:30:00Z"
+      },
+      "eventId": "100116232",
+      "venue": {
+       "type": "VENUE_TYPE_RX",
+       "venueId": "1074219",
+       "name": "",
+       "status": "STATE_INVALID",
+       "locality": ""
+      },
+      "auditoriumId": "",
+      "gatePreopenedAt": null,
+      "maxAvailableInventory": 500,
+      "tickets": [
+       {
+        "id": "1492095",
+        "name": "Kids Pass (5–12 Years)",
+        "availableInventory": 100,
+        "price": {
+         "price": {
+          "currencyCode": "INR",
+          "units": "499",
+          "nanos": 0
+         },
+         "discountedPrice": {
+          "currencyCode": "INR",
+          "units": "499",
+          "nanos": 0
+         },
+         "coverCharge": {
+          "currencyCode": "INR",
+          "units": "0",
+          "nanos": 0
+         }
+        },
+        "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+       },
+       {
+        "id": "1492096",
+        "name": "Unlimited Food & Mocktails Pass",
+        "availableInventory": 100,
+        "price": {
+         "price": {
+          "currencyCode": "INR",
+          "units": "999",
+          "nanos": 0
+         },
+         "discountedPrice": {
+          "currencyCode": "INR",
+          "units": "999",
+          "nanos": 0
+         },
+         "coverCharge": {
+          "currencyCode": "INR",
+          "units": "0",
+          "nanos": 0
+         }
+        },
+        "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+       },
+       {
+        "id": "1492097",
+        "name": "Unlimited Food And Cocktails Pass",
+        "availableInventory": 100,
+        "price": {
+         "price": {
+          "currencyCode": "INR",
+          "units": "1499",
+          "nanos": 0
+         },
+         "discountedPrice": {
+          "currencyCode": "INR",
+          "units": "1499",
+          "nanos": 0
+         },
+         "coverCharge": {
+          "currencyCode": "INR",
+          "units": "0",
+          "nanos": 0
+         }
+        },
+        "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+       },
+       {
+        "id": "1492094",
+        "name": "Food + Mocktails Pass (6 Guests)",
+        "availableInventory": 100,
+        "price": {
+         "price": {
+          "currencyCode": "INR",
+          "units": "4999",
+          "nanos": 0
+         },
+         "discountedPrice": {
+          "currencyCode": "INR",
+          "units": "4999",
+          "nanos": 0
+         },
+         "coverCharge": {
+          "currencyCode": "INR",
+          "units": "0",
+          "nanos": 0
+         }
+        },
+        "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+       },
+       {
+        "id": "1492093",
+        "name": "Food + Cocktails Pass (6 Guests)",
+        "availableInventory": 100,
+        "price": {
+         "price": {
+          "currencyCode": "INR",
+          "units": "7499",
+          "nanos": 0
+         },
+         "discountedPrice": {
+          "currencyCode": "INR",
+          "units": "7499",
+          "nanos": 0
+         },
+         "coverCharge": {
+          "currencyCode": "INR",
+          "units": "0",
+          "nanos": 0
+         }
+        },
+        "status": "ENTITIES_DISCOVERY_STATE_ON_SALE"
+       }
+      ],
+      "purchaseRules": {
+       "allowedCovers": {
+        "min": 1,
+        "max": 10
+       },
+       "allowedType": "TICKET_PURCHASE_ALLOWED_MULTIPLE_VARIANTS"
+      },
+      "status": "ENTITIES_DISCOVERY_STATE_ON_SALE",
+      "show_time_unix": 1798354800,
+      "show_time_ist": "Sun, 27 Dec, 12:30 pm"
+     }
+    ]
+   }
+  ],
+  "eventInfo": {
+   "id": "100116232",
+   "name": "Brunch Ka Scene The Grand North Indian Food Gathering Jollygunj",
+   "timeRange": {
+    "startTime": "2026-09-06T06:30:00Z",
+    "endTime": "2027-01-16T10:30:00Z"
+   },
+   "eventCategory": {
+    "id": "",
+    "name": ""
+   },
+   "languages": [
+    "hindi",
+    "english"
+   ],
+   "ageGroup": "All Ages",
+   "eventDuration": {
+    "type": "TYPE_HOURS",
+    "value": 4
+   },
+   "seatingArrangement": "SEATING_ARRANGEMENT_SEATED",
+   "tags": [
+    "cluster2 v2",
+    "collection2 v2",
+    "culinary 09",
+    "culinary brunch coc",
+    "do-rx-event",
+    "premium dining",
+    "birthday",
+    "buzzin overall v1",
+    "cluster2 v2",
+    "collection2 v2",
+    "crazy deals",
+    "culinary 07",
+    "culinary 09",
+    "culinary brunch coc",
+    "culinary 07",
+    "do-rx-event",
+    "experiences",
+    "food festival",
+    "jacketed v2",
+    "kid's friendly",
+    "kids_friendly",
+    "live band",
+    "live music",
+    "culinary_07",
+    "Culinary_Brunch_CoC",
+    "Culinary_09",
+    "Featured_2026",
+    "collection_29",
+    "buzzin_curated",
+    "finest_tables_culinary_26",
+    "key_events",
+    "search_goodeats_weekend_26",
+    "search_goodeats_all_26",
+    "nov_03",
+    "t783228",
+    "t223379",
+    "t739050",
+    "t317746",
+    "t699718",
+    "t825290",
+    "t282748",
+    "t750521",
+    "t310006",
+    "t743678"
+   ],
+   "status": "ENTITIES_DISCOVERY_STATE_INVALID",
+   "ticketStartPrice": null,
+   "recurring": true,
+   "contacts": [],
+   "artists": [],
+   "tour": null,
+   "thingsToRemember": [],
+   "layout": "LAYOUT_INVALID",
+   "eventType": "EVENT_TYPE_INVALID",
+   "organizer": null,
+   "rewardsWidget": {
+    "title": "{{img|24|24|portal/static-assets/images/dineout/loyalty/Logo-Toggle.png}} Use ₹200 DineCash + Get 10% back",
+    "logo": "https://media-assets.swiggy.com/portal/static-assets/images/dineout/loyalty/Logo-Toggle.png"
+   }
+  }
+ },
+ "status": {
+  "code": 0,
+  "message": "Success",
+  "details": []
+ }
+}

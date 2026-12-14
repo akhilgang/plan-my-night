@@ -6,9 +6,9 @@ import pytest
 from core.tool_results import ToolError, read_tool_data
 
 
-def res(structured=None, text=None, is_error=False):
+def res(structured=None, text=None, is_error=False, meta=None):
     content = [NS(type="text", text=text)] if text is not None else []
-    return NS(structuredContent=structured, content=content, isError=is_error)
+    return NS(structuredContent=structured, content=content, isError=is_error, meta=meta)
 
 
 def test_prefers_structured():
@@ -35,3 +35,10 @@ def test_is_error_plain_text():
 def test_prose_only_is_not_data():
     with pytest.raises(ValueError):
         read_tool_data(res(None, "Found 3 restaurants"))
+
+
+def test_meta_payload_merged_but_data_wins_and_ui_skipped():
+    r = res({"restaurantId": "1", "date": "d"}, "prose",
+            meta={"slots": [{"slotId": 1}], "date": "other", "ui": {"resourceUri": "ui://x"}})
+    out = read_tool_data(r)
+    assert out["slots"] == [{"slotId": 1}] and out["date"] == "d" and "ui" not in out

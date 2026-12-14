@@ -1,0 +1,2826 @@
+{
+ "query": "greek yogurt",
+ "nextOffset": "1",
+ "products": [
+  {
+   "displayName": "Epigamia Greek Yogurt - Natural",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "B4APYWDWMY",
+     "skuId": "R6P31512IY",
+     "quantityDescription": "85 g x 6",
+     "displayName": "Epigamia Greek Yogurt - Natural",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 360,
+      "offerPrice": 328,
+      "unitLevelPrice": "64.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "36.3k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "89PYVUZA55",
+     "skuId": "89VZ36RNO0",
+     "quantityDescription": "85 g x 4",
+     "displayName": "Epigamia Greek Yogurt - Natural",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 240,
+      "offerPrice": 218,
+      "unitLevelPrice": "64.1/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "36.3k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "9801OOOBQC",
+     "skuId": "Y0VJSPRJB9",
+     "quantityDescription": "85 g x 3",
+     "displayName": "Epigamia Greek Yogurt - Natural",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 180,
+      "offerPrice": 180,
+      "unitLevelPrice": "70.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "36.3k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "HVMFCZC06O",
+     "skuId": "ND14CWN0WM",
+     "quantityDescription": "85 g x 2",
+     "displayName": "Epigamia Greek Yogurt - Natural",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 120,
+      "offerPrice": 120,
+      "unitLevelPrice": "70.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "36.3k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "IBJDOLNMS3",
+     "skuId": "KOQQP8LYLZ",
+     "quantityDescription": "85 g",
+     "displayName": "Epigamia Greek Yogurt - Natural",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 60,
+      "offerPrice": 60,
+      "unitLevelPrice": "70.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "36.3k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 12,
+     "maxQuantityMessage": "Only 12 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "BJWSVHK579",
+   "parentProductId": "4WYKIURPAO",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_BEST_SELLER",
+     "text": "Bestseller",
+     "backgroundColor": "#238BF4"
+    }
+   ]
+  },
+  {
+   "displayName": "Epigamia Greek Yogurt - Natural",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "NC8XVO7AQI",
+     "skuId": "YJOHSJ0U15",
+     "quantityDescription": "400 g x 3",
+     "displayName": "Epigamia Greek Yogurt - Natural",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 750,
+      "offerPrice": 637,
+      "unitLevelPrice": "53.1/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "9.8k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "S1OS0A7YV7",
+     "skuId": "F6CX63WV72",
+     "quantityDescription": "400 g x 2",
+     "displayName": "Epigamia Greek Yogurt - Natural",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 500,
+      "offerPrice": 425,
+      "unitLevelPrice": "53.1/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "9.8k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "EDJ0N0BVPX",
+     "skuId": "P5NY9UOGOP",
+     "quantityDescription": "400 g",
+     "displayName": "Epigamia Greek Yogurt - Natural",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 250,
+      "offerPrice": 250,
+      "unitLevelPrice": "62.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "9.8k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 5,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "PVGAD7SY8A",
+   "parentProductId": "GF9ZFDSIY0",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Epigamia Greek Yogurt - Blueberry",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "5YJ0UARAN6",
+     "skuId": "DCGZZA8LU1",
+     "quantityDescription": "85 g x 2",
+     "displayName": "Epigamia Greek Yogurt - Blueberry",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 120,
+      "offerPrice": 120,
+      "unitLevelPrice": "70.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "29.8k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "BKPAIPOPSW",
+     "skuId": "6KVBPG3RLB",
+     "quantityDescription": "85 g",
+     "displayName": "Epigamia Greek Yogurt - Blueberry",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 60,
+      "offerPrice": 60,
+      "unitLevelPrice": "70.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "29.8k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "ZKWFYF83I1",
+     "skuId": "7BIIGGULIU",
+     "quantityDescription": "85 g x 6",
+     "displayName": "Epigamia Greek Yogurt - Blueberry",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 360,
+      "offerPrice": 360,
+      "unitLevelPrice": "70.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.3",
+      "count": "29.8k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    },
+    {
+     "spinId": "GPXFNAWBQ8",
+     "skuId": "BTJPZM6CCV",
+     "quantityDescription": "85 g x 4",
+     "displayName": "Epigamia Greek Yogurt - Blueberry",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 240,
+      "offerPrice": 240,
+      "unitLevelPrice": "70.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.3",
+      "count": "29.8k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    },
+    {
+     "spinId": "KK1JR5OJBF",
+     "skuId": "RA40C265DM",
+     "quantityDescription": "85 g x 3",
+     "displayName": "Epigamia Greek Yogurt - Blueberry",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 180,
+      "offerPrice": 166,
+      "unitLevelPrice": "65.1/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.3",
+      "count": "29.8k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    }
+   ],
+   "productId": "J4O5HPCQ6I",
+   "parentProductId": "U4NBZ54NJF",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Amul Real Mango Amrakhand",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "Q8B14KJWBF",
+     "skuId": "QHGWPA1IZU",
+     "quantityDescription": "200 g",
+     "displayName": "Amul Real Mango Amrakhand",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 60,
+      "offerPrice": 60,
+      "unitLevelPrice": "30/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "3k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "6RC0HO0APZ",
+   "parentProductId": "5ELBQJ63PN",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Epigamia Mango Crunch Cup - Greek Yogurt with Granola",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "6LPVSW3J89",
+     "skuId": "AZBC8ACLQ3",
+     "quantityDescription": "115 g",
+     "displayName": "Epigamia Mango Crunch Cup - Greek Yogurt with Granola",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 100,
+      "offerPrice": 99,
+      "unitLevelPrice": "86.1/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.1",
+      "count": "747"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "RKNRJ9B6PV",
+   "parentProductId": "YM24I4OW5V",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Epigamia Turbo 17 g Protein Yogurt, Natural",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "7KWJYJZCEQ",
+     "skuId": "PIHOOBWKOI",
+     "quantityDescription": "140 g x 5",
+     "displayName": "Epigamia Turbo 17 g Protein Yogurt, Natural",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 625,
+      "offerPrice": 625,
+      "unitLevelPrice": "89.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "1.9k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "3A7265QGC2",
+     "skuId": "2AF9BZGOY7",
+     "quantityDescription": "140 g x 4",
+     "displayName": "Epigamia Turbo 17 g Protein Yogurt, Natural",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 500,
+      "offerPrice": 500,
+      "unitLevelPrice": "89.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "1.9k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "85W4N7203Q",
+     "skuId": "D0GBOCAFJT",
+     "quantityDescription": "140 g x 3",
+     "displayName": "Epigamia Turbo 17 g Protein Yogurt, Natural",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 375,
+      "offerPrice": 375,
+      "unitLevelPrice": "89.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "1.9k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "NAM61SCGG9",
+     "skuId": "P1MJK72WVC",
+     "quantityDescription": "140 g x 2",
+     "displayName": "Epigamia Turbo 17 g Protein Yogurt, Natural",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 250,
+      "offerPrice": 240,
+      "unitLevelPrice": "85.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "1.9k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "VAKL3FF730",
+     "skuId": "XXU368KZ44",
+     "quantityDescription": "140 g",
+     "displayName": "Epigamia Turbo 17 g Protein Yogurt, Natural",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 125,
+      "offerPrice": 125,
+      "unitLevelPrice": "89.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "1.9k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 6,
+     "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "BT8R5G2ZFG",
+   "parentProductId": "8O2KD4TUZX",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Epigamia Greek Yogurt Smoothie - Blueberry",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "MQYRPB68SF",
+     "skuId": "0N78QZA0Z6",
+     "quantityDescription": "180 ml x 3",
+     "displayName": "Epigamia Greek Yogurt Smoothie - Blueberry",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 240,
+      "offerPrice": 216,
+      "unitLevelPrice": "40/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "2.3k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "5OXIXLFP0I",
+     "skuId": "T6HTOFUGJF",
+     "quantityDescription": "180 ml x 2",
+     "displayName": "Epigamia Greek Yogurt Smoothie - Blueberry",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 160,
+      "offerPrice": 144,
+      "unitLevelPrice": "40/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "2.3k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "VIUOPXSBHS",
+     "skuId": "U7ULSNURGC",
+     "quantityDescription": "180 ml",
+     "displayName": "Epigamia Greek Yogurt Smoothie - Blueberry",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 80,
+      "offerPrice": 72,
+      "unitLevelPrice": "40/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "2.3k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "Q86EXYH48Q",
+   "parentProductId": "KNGL81EOZ9",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Epigamia Greek Yogurt - Natural",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "B4APYWDWMY",
+     "skuId": "R6P31512IY",
+     "quantityDescription": "85 g x 6",
+     "displayName": "Epigamia Greek Yogurt - Natural",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 360,
+      "offerPrice": 328,
+      "unitLevelPrice": "64.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "36.3k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "89PYVUZA55",
+     "skuId": "89VZ36RNO0",
+     "quantityDescription": "85 g x 4",
+     "displayName": "Epigamia Greek Yogurt - Natural",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 240,
+      "offerPrice": 218,
+      "unitLevelPrice": "64.1/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "36.3k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "9801OOOBQC",
+     "skuId": "Y0VJSPRJB9",
+     "quantityDescription": "85 g x 3",
+     "displayName": "Epigamia Greek Yogurt - Natural",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 180,
+      "offerPrice": 180,
+      "unitLevelPrice": "70.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "36.3k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "HVMFCZC06O",
+     "skuId": "ND14CWN0WM",
+     "quantityDescription": "85 g x 2",
+     "displayName": "Epigamia Greek Yogurt - Natural",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 120,
+      "offerPrice": 120,
+      "unitLevelPrice": "70.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "36.3k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "IBJDOLNMS3",
+     "skuId": "KOQQP8LYLZ",
+     "quantityDescription": "85 g",
+     "displayName": "Epigamia Greek Yogurt - Natural",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 60,
+      "offerPrice": 60,
+      "unitLevelPrice": "70.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "36.3k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 12,
+     "maxQuantityMessage": "Only 12 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "BJWSVHK579",
+   "parentProductId": "4WYKIURPAO",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Epigamia Greek Yogurt Alphonso Mango Smoothie (Bottle)",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "UN923FAVS9",
+     "skuId": "I7RMZ89U7Q",
+     "quantityDescription": "180 ml",
+     "displayName": "Epigamia Greek Yogurt Alphonso Mango Smoothie (Bottle)",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 80,
+      "offerPrice": 72,
+      "unitLevelPrice": "40/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.1",
+      "count": "1.5k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "8XA1ON7VDR",
+     "skuId": "L84NTZ3NXX",
+     "quantityDescription": "180 ml x 3",
+     "displayName": "Epigamia Greek Yogurt Alphonso Mango Smoothie (Bottle)",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 240,
+      "offerPrice": 216,
+      "unitLevelPrice": "40/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.1",
+      "count": "1.5k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    },
+    {
+     "spinId": "9K2B3T0D52",
+     "skuId": "WC08GKU0U2",
+     "quantityDescription": "180 ml x 2",
+     "displayName": "Epigamia Greek Yogurt Alphonso Mango Smoothie (Bottle)",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 160,
+      "offerPrice": 144,
+      "unitLevelPrice": "40/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.1",
+      "count": "1.5k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    }
+   ],
+   "productId": "T2L6VT0XCZ",
+   "parentProductId": "4RZK4X54BM",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Epigamia Greek Yogurt - Blueberry",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "5YJ0UARAN6",
+     "skuId": "DCGZZA8LU1",
+     "quantityDescription": "85 g x 2",
+     "displayName": "Epigamia Greek Yogurt - Blueberry",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 120,
+      "offerPrice": 120,
+      "unitLevelPrice": "70.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "29.8k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "BKPAIPOPSW",
+     "skuId": "6KVBPG3RLB",
+     "quantityDescription": "85 g",
+     "displayName": "Epigamia Greek Yogurt - Blueberry",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 60,
+      "offerPrice": 60,
+      "unitLevelPrice": "70.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "29.8k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "ZKWFYF83I1",
+     "skuId": "7BIIGGULIU",
+     "quantityDescription": "85 g x 6",
+     "displayName": "Epigamia Greek Yogurt - Blueberry",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 360,
+      "offerPrice": 360,
+      "unitLevelPrice": "70.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.3",
+      "count": "29.8k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    },
+    {
+     "spinId": "GPXFNAWBQ8",
+     "skuId": "BTJPZM6CCV",
+     "quantityDescription": "85 g x 4",
+     "displayName": "Epigamia Greek Yogurt - Blueberry",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 240,
+      "offerPrice": 240,
+      "unitLevelPrice": "70.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.3",
+      "count": "29.8k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    },
+    {
+     "spinId": "KK1JR5OJBF",
+     "skuId": "RA40C265DM",
+     "quantityDescription": "85 g x 3",
+     "displayName": "Epigamia Greek Yogurt - Blueberry",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 180,
+      "offerPrice": 166,
+      "unitLevelPrice": "65.1/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.3",
+      "count": "29.8k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    }
+   ],
+   "productId": "J4O5HPCQ6I",
+   "parentProductId": "U4NBZ54NJF",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  }
+ ],
+ "similarProducts": [
+  {
+   "displayName": "Epigamia No Added Sugar Greek Yogurt - Strawberry",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "6EXKVDN6A3",
+     "skuId": "HB2LSYOKJ6",
+     "quantityDescription": "85 g x 3",
+     "displayName": "Epigamia No Added Sugar Greek Yogurt - Strawberry",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 210,
+      "offerPrice": 210,
+      "unitLevelPrice": "82.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "2.8k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "X1TSFMZGJK",
+     "skuId": "P0YNXM92JV",
+     "quantityDescription": "85 g x 2",
+     "displayName": "Epigamia No Added Sugar Greek Yogurt - Strawberry",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 140,
+      "offerPrice": 140,
+      "unitLevelPrice": "82.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "2.8k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "8S2AV0GCGJ",
+     "skuId": "WF3600HY05",
+     "quantityDescription": "85 g",
+     "displayName": "Epigamia No Added Sugar Greek Yogurt - Strawberry",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 70,
+      "offerPrice": 70,
+      "unitLevelPrice": "82.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "2.8k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 6,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "EGSYK13OBY",
+   "parentProductId": "SITU05SJ3Z",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Epigamia Turbo 50 g Protein Yogurt, Natural",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "B18BX0RY1M",
+     "skuId": "OU1X6LST2J",
+     "quantityDescription": "430 g x 2",
+     "displayName": "Epigamia Turbo 50 g Protein Yogurt, Natural",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 650,
+      "offerPrice": 434,
+      "unitLevelPrice": "50.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "4.6k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "03AS841SKS",
+     "skuId": "9YWT6IFFYQ",
+     "quantityDescription": "430 g",
+     "displayName": "Epigamia Turbo 50 g Protein Yogurt, Natural",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 325,
+      "offerPrice": 227,
+      "unitLevelPrice": "52.8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "4.6k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "2MI5OVUSI8",
+   "parentProductId": "AMQPKJXYNT",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Epigamia Fruit Yogurt - Strawberry",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "VTUNC09MHV",
+     "skuId": "RLT16JV107",
+     "quantityDescription": "75 g x 2",
+     "displayName": "Epigamia Fruit Yogurt - Strawberry",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 70,
+      "offerPrice": 70,
+      "unitLevelPrice": "46.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "8.6k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "9MD5F4TCT5",
+     "skuId": "P3GNKQIDOS",
+     "quantityDescription": "75 g",
+     "displayName": "Epigamia Fruit Yogurt - Strawberry",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 35,
+      "offerPrice": 35,
+      "unitLevelPrice": "46.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "8.6k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "OFTY8UKW2C",
+     "skuId": "HQRYUM72QO",
+     "quantityDescription": "75 g x 6",
+     "displayName": "Epigamia Fruit Yogurt - Strawberry",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 210,
+      "offerPrice": 210,
+      "unitLevelPrice": "46.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.4",
+      "count": "8.6k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    },
+    {
+     "spinId": "BO87KYASCS",
+     "skuId": "NRIOQN012N",
+     "quantityDescription": "75 g x 3",
+     "displayName": "Epigamia Fruit Yogurt - Strawberry",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 105,
+      "offerPrice": 105,
+      "unitLevelPrice": "46.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.4",
+      "count": "8.6k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    }
+   ],
+   "productId": "DV3F2XPFVR",
+   "parentProductId": "ZTOCLLSZD3",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_BEST_SELLER",
+     "text": "Bestseller",
+     "backgroundColor": "#238BF4"
+    }
+   ]
+  },
+  {
+   "displayName": "Epigamia Turbo 15g Protein Yogurt, Alphonso Mango",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "O7HYSRYUF7",
+     "skuId": "8118UZ3C04",
+     "quantityDescription": "140 g x 2",
+     "displayName": "Epigamia Turbo 15g Protein Yogurt, Alphonso Mango",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 250,
+      "offerPrice": 250,
+      "unitLevelPrice": "89.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "323"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "LFEOIQ4J3H",
+     "skuId": "BHXYDHZ503",
+     "quantityDescription": "140 g",
+     "displayName": "Epigamia Turbo 15g Protein Yogurt, Alphonso Mango",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 125,
+      "offerPrice": 125,
+      "unitLevelPrice": "89.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "323"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "XDN8K7J2A3",
+     "skuId": "NB552JRL8A",
+     "quantityDescription": "140 g x 4",
+     "displayName": "Epigamia Turbo 15g Protein Yogurt, Alphonso Mango",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 500,
+      "offerPrice": 500,
+      "unitLevelPrice": "89.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.3",
+      "count": "323"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    },
+    {
+     "spinId": "PQXRKHJKAM",
+     "skuId": "C27LZX1RBK",
+     "quantityDescription": "140 g x 3",
+     "displayName": "Epigamia Turbo 15g Protein Yogurt, Alphonso Mango",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 375,
+      "offerPrice": 375,
+      "unitLevelPrice": "89.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.3",
+      "count": "323"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    }
+   ],
+   "productId": "NN4OTBH6GI",
+   "parentProductId": "GNK49PANXQ",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Epigamia Turbo 15 g Protein Yogurt, Mixed Berries",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "TCTMNSA913",
+     "skuId": "8S1Y2VFQ17",
+     "quantityDescription": "140 g",
+     "displayName": "Epigamia Turbo 15 g Protein Yogurt, Mixed Berries",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 125,
+      "offerPrice": 125,
+      "unitLevelPrice": "89.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "1k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "S4CBDBGFBL",
+     "skuId": "AN9CTI13XX",
+     "quantityDescription": "140 g x 4",
+     "displayName": "Epigamia Turbo 15 g Protein Yogurt, Mixed Berries",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 500,
+      "offerPrice": 500,
+      "unitLevelPrice": "89.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.4",
+      "count": "1k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    },
+    {
+     "spinId": "TUPBM4GRWS",
+     "skuId": "3QGI24N8B0",
+     "quantityDescription": "140 g x 3",
+     "displayName": "Epigamia Turbo 15 g Protein Yogurt, Mixed Berries",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 375,
+      "offerPrice": 375,
+      "unitLevelPrice": "89.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.4",
+      "count": "1k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    },
+    {
+     "spinId": "LUC0UX4H3C",
+     "skuId": "N2KFW4I37X",
+     "quantityDescription": "140 g x 2",
+     "displayName": "Epigamia Turbo 15 g Protein Yogurt, Mixed Berries",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 250,
+      "offerPrice": 240,
+      "unitLevelPrice": "85.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.4",
+      "count": "1k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    }
+   ],
+   "productId": "JWAJVCY1TI",
+   "parentProductId": "341KORRUFH",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Epigamia Mishti Doi",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "6807YCMZD1",
+     "skuId": "OX5NW2XL16",
+     "quantityDescription": "80 g x 3",
+     "displayName": "Epigamia Mishti Doi",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 120,
+      "offerPrice": 120,
+      "unitLevelPrice": "50/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "8.7k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "S2PHIHSXCP",
+     "skuId": "KPOMFKA4ZW",
+     "quantityDescription": "80 g x 2",
+     "displayName": "Epigamia Mishti Doi",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 80,
+      "offerPrice": 80,
+      "unitLevelPrice": "50/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "8.7k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "FB79DC29ZB",
+     "skuId": "OXXIAJ64K5",
+     "quantityDescription": "80 g",
+     "displayName": "Epigamia Mishti Doi",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 40,
+      "offerPrice": 40,
+      "unitLevelPrice": "50/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "8.7k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "HPTR21U3NH",
+   "parentProductId": "0FKJQF4QK3",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Epigamia No Added Sugar Alphonso Mango Yogurt",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "PNH8IZ3PNU",
+     "skuId": "5WH1QQ94WF",
+     "quantityDescription": "85 g",
+     "displayName": "Epigamia No Added Sugar Alphonso Mango Yogurt",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 70,
+      "offerPrice": 70,
+      "unitLevelPrice": "82.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "756"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "1LHXROQPVS",
+     "skuId": "AJJTHV1CGI",
+     "quantityDescription": "85 g x 4",
+     "displayName": "Epigamia No Added Sugar Alphonso Mango Yogurt",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 280,
+      "offerPrice": 280,
+      "unitLevelPrice": "82.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.2",
+      "count": "756"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    },
+    {
+     "spinId": "EA437OWO7I",
+     "skuId": "L6QNWB1T3A",
+     "quantityDescription": "85 g x 3",
+     "displayName": "Epigamia No Added Sugar Alphonso Mango Yogurt",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 210,
+      "offerPrice": 210,
+      "unitLevelPrice": "82.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.2",
+      "count": "756"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    },
+    {
+     "spinId": "K6ZMP02GAI",
+     "skuId": "SNH77YXIT1",
+     "quantityDescription": "85 g x 2",
+     "displayName": "Epigamia No Added Sugar Alphonso Mango Yogurt",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 140,
+      "offerPrice": 140,
+      "unitLevelPrice": "82.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.2",
+      "count": "756"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    }
+   ],
+   "productId": "9VLM1PXB4S",
+   "parentProductId": "3DDQN9RO5A",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_BEST_SELLER",
+     "text": "Bestseller",
+     "backgroundColor": "#238BF4"
+    }
+   ]
+  },
+  {
+   "displayName": "Hello Tempayy 42 g protein packed Tempayy Cubes- Low Fat, Fibre Rich",
+   "brand": "Hello Tempayy",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "64YK5X154I",
+     "skuId": "BGY2QC0DFI",
+     "quantityDescription": "200 g x 3",
+     "displayName": "Hello Tempayy 42 g protein packed Tempayy Cubes- Low Fat, Fibre Rich",
+     "brandName": "Hello Tempayy",
+     "price": {
+      "mrp": 477,
+      "offerPrice": 417,
+      "unitLevelPrice": "69.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.0",
+      "count": "2.4k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "34OHSX81WZ",
+     "skuId": "L2XXWPJZK7",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Hello Tempayy 42 g protein packed Tempayy Cubes- Low Fat, Fibre Rich",
+     "brandName": "Hello Tempayy",
+     "price": {
+      "mrp": 318,
+      "offerPrice": 278,
+      "unitLevelPrice": "69.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.0",
+      "count": "2.4k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 4,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "0W8PDNHHM6",
+     "skuId": "998XZFQU18",
+     "quantityDescription": "200 g",
+     "displayName": "Hello Tempayy 42 g protein packed Tempayy Cubes- Low Fat, Fibre Rich",
+     "brandName": "Hello Tempayy",
+     "price": {
+      "mrp": 159,
+      "offerPrice": 139,
+      "unitLevelPrice": "69.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.0",
+      "count": "2.4k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 8,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "6YV5OC12DN",
+   "parentProductId": "DHZSKWWA2P",
+   "isPromoted": true,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_AD",
+     "text": "Ad",
+     "backgroundColor": "rgba(2,6,12,0.05)"
+    }
+   ]
+  },
+  {
+   "displayName": "Epigamia Fruit Yogurt - Mango",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "2YMFXDW53D",
+     "skuId": "RK75MN4WYY",
+     "quantityDescription": "75 g x 2",
+     "displayName": "Epigamia Fruit Yogurt - Mango",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 70,
+      "offerPrice": 70,
+      "unitLevelPrice": "46.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "8.9k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "4UTLA47BXW",
+     "skuId": "X2AGN8VBQP",
+     "quantityDescription": "75 g",
+     "displayName": "Epigamia Fruit Yogurt - Mango",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 35,
+      "offerPrice": 35,
+      "unitLevelPrice": "46.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "8.9k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "38BIKFY5S3",
+     "skuId": "ZAKPKZOKWA",
+     "quantityDescription": "75 g x 6",
+     "displayName": "Epigamia Fruit Yogurt - Mango",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 210,
+      "offerPrice": 210,
+      "unitLevelPrice": "46.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.3",
+      "count": "8.9k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    },
+    {
+     "spinId": "GMMIZZMZ4H",
+     "skuId": "DB5RKZ9RAN",
+     "quantityDescription": "75 g x 3",
+     "displayName": "Epigamia Fruit Yogurt - Mango",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 105,
+      "offerPrice": 105,
+      "unitLevelPrice": "46.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.3",
+      "count": "8.9k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    }
+   ],
+   "productId": "JCJNC7IFMM",
+   "parentProductId": "F86JA8JXZJ",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Mother Dairy Misti Doi",
+   "brand": "Mother Dairy",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "GUGGJCF23L",
+     "skuId": "MG3THP8KWQ",
+     "quantityDescription": "70 g",
+     "displayName": "Mother Dairy Misti Doi",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 15,
+      "offerPrice": 15,
+      "unitLevelPrice": "21.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "3.2k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 6,
+     "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "F3KY4EKKUS",
+   "parentProductId": "BCK5HO314R",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_BEST_SELLER",
+     "text": "Bestseller",
+     "backgroundColor": "#238BF4"
+    }
+   ]
+  },
+  {
+   "displayName": "Mother Dairy Classic Curd",
+   "brand": "Mother Dairy",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "1FKRVBCKOF",
+     "skuId": "AQN7YCK6J2",
+     "quantityDescription": "400 g x 4",
+     "displayName": "Mother Dairy Classic Curd",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 208,
+      "offerPrice": 208,
+      "unitLevelPrice": "13/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "24.8k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "62FSYC2LRN",
+     "skuId": "1HATKZQQBC",
+     "quantityDescription": "400 g",
+     "displayName": "Mother Dairy Classic Curd",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 52,
+      "offerPrice": 52,
+      "unitLevelPrice": "13/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "24.8k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 12,
+     "maxQuantityMessage": "Only 12 unit(s) of this item can be added per order."
+    }
+   ],
+   "productId": "4OCA3DFCH9",
+   "parentProductId": "5NR050PXOO",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_BEST_SELLER",
+     "text": "Bestseller",
+     "backgroundColor": "#238BF4"
+    }
+   ]
+  },
+  {
+   "displayName": "Epigamia Chocolate Turbo Protein Milkshake",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "D6JAKBTI8Q",
+     "skuId": "L6HM771Q07",
+     "quantityDescription": "250 ml x 6",
+     "displayName": "Epigamia Chocolate Turbo Protein Milkshake",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 846,
+      "offerPrice": 594,
+      "unitLevelPrice": "39.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "7k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "JIUUKP12QX",
+     "skuId": "OOFYUZPSH5",
+     "quantityDescription": "250 ml x 3",
+     "displayName": "Epigamia Chocolate Turbo Protein Milkshake",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 423,
+      "offerPrice": 297,
+      "unitLevelPrice": "39.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "7k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "0DT2YM5ZT9",
+     "skuId": "Y2ITMQJA8M",
+     "quantityDescription": "250 ml x 2",
+     "displayName": "Epigamia Chocolate Turbo Protein Milkshake",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 282,
+      "offerPrice": 198,
+      "unitLevelPrice": "39.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "7k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "5V9HTF6OD7",
+     "skuId": "UKCGZJTWJK",
+     "quantityDescription": "250 ml",
+     "displayName": "Epigamia Chocolate Turbo Protein Milkshake",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 141,
+      "offerPrice": 99,
+      "unitLevelPrice": "39.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "7k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 9,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "UB4CXYN96Y",
+   "parentProductId": "6KWJDLAHEM",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_BEST_SELLER",
+     "text": "Bestseller",
+     "backgroundColor": "#238BF4"
+    }
+   ]
+  },
+  {
+   "displayName": "Mother Dairy Mishti Doi",
+   "brand": "Mother Dairy",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "4ZZKID7TLM",
+     "skuId": "IQ2S1DWYYC",
+     "quantityDescription": "400 g",
+     "displayName": "Mother Dairy Mishti Doi",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 70,
+      "offerPrice": 70,
+      "unitLevelPrice": "17.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "13.1k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "00SVLLQGSZ",
+   "parentProductId": "CZYOHRU7AR",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_BEST_SELLER",
+     "text": "Bestseller",
+     "backgroundColor": "#238BF4"
+    }
+   ]
+  },
+  {
+   "displayName": "Milky Mist Probiotic Curd",
+   "brand": "Milky Mist",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "FWTOANSNMQ",
+     "skuId": "0BH9PSTY0F",
+     "quantityDescription": "400 g x 2",
+     "displayName": "Milky Mist Probiotic Curd",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 160,
+      "offerPrice": 144,
+      "unitLevelPrice": "18/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "12k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+    },
+    {
+     "spinId": "4MKWQI6PIU",
+     "skuId": "S2XHKWV8TW",
+     "quantityDescription": "400 g",
+     "displayName": "Milky Mist Probiotic Curd",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 80,
+      "offerPrice": 74,
+      "unitLevelPrice": "18.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "12k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 8,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "T9M4Q65Q58",
+   "parentProductId": "70I3478TWD",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Yakult Probiotic Drink",
+   "brand": "Yakult",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "W0RI2IVZW3",
+     "skuId": "JK0WJRC97Y",
+     "quantityDescription": "325 ml x 2",
+     "displayName": "Yakult Probiotic Drink",
+     "brandName": "Yakult",
+     "price": {
+      "mrp": 180,
+      "offerPrice": 180,
+      "unitLevelPrice": "27.7/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.7",
+      "count": "14.6k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "8TE54K1ZZY",
+     "skuId": "3TSS9MIAVU",
+     "quantityDescription": "325 ml",
+     "displayName": "Yakult Probiotic Drink",
+     "brandName": "Yakult",
+     "price": {
+      "mrp": 90,
+      "offerPrice": 90,
+      "unitLevelPrice": "27.7/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.7",
+      "count": "14.6k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "TKH8X58YI5",
+     "skuId": "BYXMXZM0XP",
+     "quantityDescription": "325 ml x 4",
+     "displayName": "Yakult Probiotic Drink",
+     "brandName": "Yakult",
+     "price": {
+      "mrp": 360,
+      "offerPrice": 360,
+      "unitLevelPrice": "27.7/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.7",
+      "count": "14.6k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    }
+   ],
+   "productId": "RFOHL99J55",
+   "parentProductId": "YQJWNM33WQ",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_BEST_SELLER",
+     "text": "Bestseller",
+     "backgroundColor": "#238BF4"
+    }
+   ]
+  },
+  {
+   "displayName": "Milky Mist Mishti doi 200 gm",
+   "brand": "Milky Mist",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "KCPL7N7FGX",
+     "skuId": "BQZGH75PZ2",
+     "quantityDescription": "200 g",
+     "displayName": "Milky Mist Mishti doi 200 gm",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 55,
+      "offerPrice": 43,
+      "unitLevelPrice": "21.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "3.1k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "RRUUPNY77S",
+     "skuId": "VWQ6UP23H8",
+     "quantityDescription": "200 g x 5",
+     "displayName": "Milky Mist Mishti doi 200 gm",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 275,
+      "offerPrice": 215,
+      "unitLevelPrice": "21.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.2",
+      "count": "3.1k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    },
+    {
+     "spinId": "T2RGP4JWVA",
+     "skuId": "XPJ1FHH7RM",
+     "quantityDescription": "200 g x 4",
+     "displayName": "Milky Mist Mishti doi 200 gm",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 220,
+      "offerPrice": 172,
+      "unitLevelPrice": "21.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.2",
+      "count": "3.1k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    },
+    {
+     "spinId": "WD0AM4FS9G",
+     "skuId": "WPK3UTPMZM",
+     "quantityDescription": "200 g x 3",
+     "displayName": "Milky Mist Mishti doi 200 gm",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 165,
+      "offerPrice": 129,
+      "unitLevelPrice": "21.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.2",
+      "count": "3.1k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    },
+    {
+     "spinId": "UVIKSDSPAY",
+     "skuId": "QNVJBJSXQQ",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Milky Mist Mishti doi 200 gm",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 110,
+      "offerPrice": 86,
+      "unitLevelPrice": "21.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.2",
+      "count": "3.1k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    }
+   ],
+   "productId": "BYSFIB6VA9",
+   "parentProductId": "GQ0OHMW9CV",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Not Rocket Science 26g Banoffe Protein Shake",
+   "brand": "NOT ROCKET SCIENCE",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "LWSZKMTG4B",
+     "skuId": "V78RX71G5H",
+     "quantityDescription": "280 ml",
+     "displayName": "Not Rocket Science 26g Banoffe Protein Shake",
+     "brandName": "NOT ROCKET SCIENCE",
+     "price": {
+      "mrp": 150,
+      "offerPrice": 150,
+      "unitLevelPrice": "53.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "PBH7UYKAT0",
+     "skuId": "P9S7L2ZN2N",
+     "quantityDescription": "280 ml x 6",
+     "displayName": "Not Rocket Science 26g Banoffe Protein Shake",
+     "brandName": "NOT ROCKET SCIENCE",
+     "price": {
+      "mrp": 900,
+      "offerPrice": 900,
+      "unitLevelPrice": "53.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    },
+    {
+     "spinId": "GTULS6TBL3",
+     "skuId": "DWU5BVKAQH",
+     "quantityDescription": "280 ml x 3",
+     "displayName": "Not Rocket Science 26g Banoffe Protein Shake",
+     "brandName": "NOT ROCKET SCIENCE",
+     "price": {
+      "mrp": 450,
+      "offerPrice": 450,
+      "unitLevelPrice": "53.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    }
+   ],
+   "productId": "VBA3RQOU62",
+   "parentProductId": "IO0VDXJAAY",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Country Delight Ghar Jaisa Dahi",
+   "brand": "Country Delight",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "5V35CLXB8O",
+     "skuId": "9G5II1K2LO",
+     "quantityDescription": "400 g",
+     "displayName": "Country Delight Ghar Jaisa Dahi",
+     "brandName": "Country Delight",
+     "price": {
+      "mrp": 80,
+      "offerPrice": 70,
+      "unitLevelPrice": "17.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "11.8k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "O3ABN8BE10",
+     "skuId": "7H4SZ95ZPM",
+     "quantityDescription": "400 g x 3",
+     "displayName": "Country Delight Ghar Jaisa Dahi",
+     "brandName": "Country Delight",
+     "price": {
+      "mrp": 240,
+      "offerPrice": 210,
+      "unitLevelPrice": "17.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.5",
+      "count": "11.8k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    },
+    {
+     "spinId": "Y9DL4ZQML8",
+     "skuId": "G9PNP5JASI",
+     "quantityDescription": "400 g x 2",
+     "displayName": "Country Delight Ghar Jaisa Dahi",
+     "brandName": "Country Delight",
+     "price": {
+      "mrp": 160,
+      "offerPrice": 140,
+      "unitLevelPrice": "17.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.5",
+      "count": "11.8k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+    }
+   ],
+   "productId": "A7IKFCD7FI",
+   "parentProductId": "R8L0BI7UI3",
+   "isPromoted": false
+  },
+  {
+   "displayName": "Yakult Light Probiotic Drink",
+   "brand": "Yakult",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "VA3UA65WV3",
+     "skuId": "4QQROYJ5N5",
+     "quantityDescription": "325 ml x 2",
+     "displayName": "Yakult Light Probiotic Drink",
+     "brandName": "Yakult",
+     "price": {
+      "mrp": 200,
+      "offerPrice": 200,
+      "unitLevelPrice": "30.8/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "6k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "C2LHWV2N34",
+     "skuId": "N1F9XXC5J0",
+     "quantityDescription": "325 ml",
+     "displayName": "Yakult Light Probiotic Drink",
+     "brandName": "Yakult",
+     "price": {
+      "mrp": 100,
+      "offerPrice": 100,
+      "unitLevelPrice": "30.8/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "6k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "CMNVMBNT4K",
+   "parentProductId": "72DUY6RRBB",
+   "isPromoted": false,
+   "badges": [
+    {
+     "type": "BADGE_TYPE_BEST_SELLER",
+     "text": "Bestseller",
+     "backgroundColor": "#238BF4"
+    }
+   ]
+  },
+  {
+   "displayName": "Epigamia Cookies & Cream Turbo Protein Milkshake",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "variations": [
+    {
+     "spinId": "L2759RVK05",
+     "skuId": "J0GDL6CBJJ",
+     "quantityDescription": "250 ml x 6",
+     "displayName": "Epigamia Cookies & Cream Turbo Protein Milkshake",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 846,
+      "offerPrice": 594,
+      "unitLevelPrice": "39.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "4.2k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 1,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "CK9PLQAAAV",
+     "skuId": "3BLNY8FSRK",
+     "quantityDescription": "250 ml x 3",
+     "displayName": "Epigamia Cookies & Cream Turbo Protein Milkshake",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 423,
+      "offerPrice": 297,
+      "unitLevelPrice": "39.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "4.2k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 2,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "2HKUZ4BS6D",
+     "skuId": "FHBPDT6ZZ6",
+     "quantityDescription": "250 ml x 2",
+     "displayName": "Epigamia Cookies & Cream Turbo Protein Milkshake",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 282,
+      "offerPrice": 198,
+      "unitLevelPrice": "39.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "4.2k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 3,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    },
+    {
+     "spinId": "LXBX1390SJ",
+     "skuId": "71CRG35UF4",
+     "quantityDescription": "250 ml",
+     "displayName": "Epigamia Cookies & Cream Turbo Protein Milkshake",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 141,
+      "offerPrice": 99,
+      "unitLevelPrice": "39.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "4.2k"
+     },
+     "sla": {
+      "value": "13",
+      "unit": "MINS"
+     },
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "maxQuantity": 6,
+     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+    }
+   ],
+   "productId": "78HD69NU93",
+   "parentProductId": "RV999RTXTN",
+   "isPromoted": false
+  }
+ ]
+}

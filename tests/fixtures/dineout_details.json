@@ -1,0 +1,298 @@
+{
+ "restaurantId": "1175144",
+ "restaurant": {
+  "id": "1175144",
+  "restaurantId": "1175144",
+  "name": "Antera Kitchen And Bar",
+  "cuisines": [
+   "Andhra",
+   "Bar Food"
+  ],
+  "locality": "Indiranagar, Bangalore",
+  "area": "Indiranagar, Bangalore",
+  "address": "2 km • Plot No.4006, 100 Feet Road, HAL 2nd Stage, Indiranagar, Stage 2, Domlur, Bangalore, Karnataka",
+  "avgRating": 4.3,
+  "totalRatings": "1K+ Google ratings",
+  "costForTwo": "₹1000 for two",
+  "timings": "Open till 1AM",
+  "deals": [
+   {
+    "id": "",
+    "title": "Flat 15% off on Total Bill",
+    "discountPercentage": 15,
+    "coverCharge": 0,
+    "slotGroupName": "Pre-booking offers",
+    "offerCategory": "prebooking",
+    "adjoiningSubtext": "with 1 Month at just ₹1"
+   },
+   {
+    "id": "",
+    "title": "Flat 10% off on Total Bill",
+    "discountPercentage": 10,
+    "coverCharge": 0,
+    "slotGroupName": "Pre-booking offers",
+    "offerCategory": "prebooking",
+    "adjoiningSubtext": "with 1 Month at just ₹1"
+   },
+   {
+    "id": "",
+    "title": "Cashback ₹130",
+    "discountPercentage": 0,
+    "coverCharge": 0,
+    "slotGroupName": "ADD-ON OFFERS",
+    "offerCategory": "addon",
+    "secondarySubtext": "Use coupon code PAYTMNEW | Avail on final payable amount of ₹99 or more"
+   },
+   {
+    "id": "",
+    "title": "Cashback ₹10",
+    "discountPercentage": 0,
+    "coverCharge": 0,
+    "slotGroupName": "ADD-ON OFFERS",
+    "offerCategory": "addon",
+    "secondarySubtext": "Use coupon code PAYTMUPI | Avail on final payable amount of ₹100 or more"
+   },
+   {
+    "id": "",
+    "title": "Flat 10% off*",
+    "discountPercentage": 10,
+    "coverCharge": 0,
+    "slotGroupName": "ADD-ON OFFERS",
+    "offerCategory": "addon",
+    "secondarySubtext": "Use coupon code INFINIA1000 | Avail on final payable amount of ₹5000 or more"
+   },
+   {
+    "id": "",
+    "title": "Flat 10% off*",
+    "discountPercentage": 10,
+    "coverCharge": 0,
+    "slotGroupName": "ADD-ON OFFERS",
+    "offerCategory": "addon",
+    "secondarySubtext": "Use coupon code HDFCCCEMI | Avail on final payable amount of ₹3500 or more"
+   },
+   {
+    "id": "",
+    "title": "Flat 10% off*",
+    "discountPercentage": 10,
+    "coverCharge": 0,
+    "slotGroupName": "ADD-ON OFFERS",
+    "offerCategory": "addon",
+    "secondarySubtext": "Use coupon code HDFCINFINIA | Avail on final payable amount of ₹2500 or more"
+   },
+   {
+    "id": "",
+    "title": "Flat 10% off*",
+    "discountPercentage": 10,
+    "coverCharge": 0,
+    "slotGroupName": "ADD-ON OFFERS",
+    "offerCategory": "addon",
+    "secondarySubtext": "Use coupon code HDFCDINERS | Avail on final payable amount of ₹3000 or more"
+   },
+   {
+    "id": "",
+    "title": "Flat ₹200 off",
+    "discountPercentage": 0,
+    "coverCharge": 0,
+    "slotGroupName": "ADD-ON OFFERS",
+    "offerCategory": "addon",
+    "secondarySubtext": "Use coupon code SWIGGYHDFCCARD | Avail on final payable amount of ₹2000 or more"
+   },
+   {
+    "id": "",
+    "title": "Flat ₹200 off",
+    "discountPercentage": 0,
+    "coverCharge": 0,
+    "slotGroupName": "ADD-ON OFFERS",
+    "offerCategory": "addon",
+    "secondarySubtext": "Use coupon code HDFCCARDS | Avail on final payable amount of ₹2000 or more"
+   },
+   {
+    "id": "",
+    "title": "Cashback ₹100",
+    "discountPercentage": 0,
+    "coverCharge": 0,
+    "slotGroupName": "ADD-ON OFFERS",
+    "offerCategory": "addon",
+    "secondarySubtext": "Use coupon code MBKDINE | Avail on final payable amount of ₹499 or more"
+   },
+   {
+    "id": "",
+    "title": "Cashback ₹50",
+    "discountPercentage": 0,
+    "coverCharge": 0,
+    "slotGroupName": "ADD-ON OFFERS",
+    "offerCategory": "addon",
+    "secondarySubtext": "Use coupon code MBKWALLET | Avail on final payable amount of ₹1500 or more"
+   },
+   {
+    "id": "",
+    "title": "Cashback ₹40",
+    "discountPercentage": 0,
+    "coverCharge": 0,
+    "slotGroupName": "ADD-ON OFFERS",
+    "offerCategory": "addon",
+    "secondarySubtext": "Use coupon code NAVIUPINEW | Avail on final payable amount of ₹99 or more"
+   },
+   {
+    "id": "",
+    "title": "Cashback 5%*",
+    "discountPercentage": 5,
+    "coverCharge": 0,
+    "slotGroupName": "ADD-ON OFFERS",
+    "offerCategory": "addon",
+    "secondarySubtext": "Avail on final payable amount of ₹249 or more"
+   },
+   {
+    "id": "",
+    "title": "Cashback 10%*",
+    "discountPercentage": 10,
+    "coverCharge": 0,
+    "slotGroupName": "ADD-ON OFFERS",
+    "offerCategory": "addon",
+    "secondarySubtext": "Avail on final payable amount of ₹249 or more"
+   }
+  ],
+  "partnerType": "PR",
+  "ratingCount": 1665
+ },
+ "offers": [
+  {
+   "id": "",
+   "title": "Flat 15% off on Total Bill",
+   "discountPercentage": 15,
+   "coverCharge": 0,
+   "slotGroupName": "Pre-booking offers",
+   "offerCategory": "prebooking",
+   "adjoiningSubtext": "with 1 Month at just ₹1"
+  },
+  {
+   "id": "",
+   "title": "Flat 10% off on Total Bill",
+   "discountPercentage": 10,
+   "coverCharge": 0,
+   "slotGroupName": "Pre-booking offers",
+   "offerCategory": "prebooking",
+   "adjoiningSubtext": "with 1 Month at just ₹1"
+  },
+  {
+   "id": "",
+   "title": "Cashback ₹130",
+   "discountPercentage": 0,
+   "coverCharge": 0,
+   "slotGroupName": "ADD-ON OFFERS",
+   "offerCategory": "addon",
+   "secondarySubtext": "Use coupon code PAYTMNEW | Avail on final payable amount of ₹99 or more"
+  },
+  {
+   "id": "",
+   "title": "Cashback ₹10",
+   "discountPercentage": 0,
+   "coverCharge": 0,
+   "slotGroupName": "ADD-ON OFFERS",
+   "offerCategory": "addon",
+   "secondarySubtext": "Use coupon code PAYTMUPI | Avail on final payable amount of ₹100 or more"
+  },
+  {
+   "id": "",
+   "title": "Flat 10% off*",
+   "discountPercentage": 10,
+   "coverCharge": 0,
+   "slotGroupName": "ADD-ON OFFERS",
+   "offerCategory": "addon",
+   "secondarySubtext": "Use coupon code INFINIA1000 | Avail on final payable amount of ₹5000 or more"
+  },
+  {
+   "id": "",
+   "title": "Flat 10% off*",
+   "discountPercentage": 10,
+   "coverCharge": 0,
+   "slotGroupName": "ADD-ON OFFERS",
+   "offerCategory": "addon",
+   "secondarySubtext": "Use coupon code HDFCCCEMI | Avail on final payable amount of ₹3500 or more"
+  },
+  {
+   "id": "",
+   "title": "Flat 10% off*",
+   "discountPercentage": 10,
+   "coverCharge": 0,
+   "slotGroupName": "ADD-ON OFFERS",
+   "offerCategory": "addon",
+   "secondarySubtext": "Use coupon code HDFCINFINIA | Avail on final payable amount of ₹2500 or more"
+  },
+  {
+   "id": "",
+   "title": "Flat 10% off*",
+   "discountPercentage": 10,
+   "coverCharge": 0,
+   "slotGroupName": "ADD-ON OFFERS",
+   "offerCategory": "addon",
+   "secondarySubtext": "Use coupon code HDFCDINERS | Avail on final payable amount of ₹3000 or more"
+  },
+  {
+   "id": "",
+   "title": "Flat ₹200 off",
+   "discountPercentage": 0,
+   "coverCharge": 0,
+   "slotGroupName": "ADD-ON OFFERS",
+   "offerCategory": "addon",
+   "secondarySubtext": "Use coupon code SWIGGYHDFCCARD | Avail on final payable amount of ₹2000 or more"
+  },
+  {
+   "id": "",
+   "title": "Flat ₹200 off",
+   "discountPercentage": 0,
+   "coverCharge": 0,
+   "slotGroupName": "ADD-ON OFFERS",
+   "offerCategory": "addon",
+   "secondarySubtext": "Use coupon code HDFCCARDS | Avail on final payable amount of ₹2000 or more"
+  },
+  {
+   "id": "",
+   "title": "Cashback ₹100",
+   "discountPercentage": 0,
+   "coverCharge": 0,
+   "slotGroupName": "ADD-ON OFFERS",
+   "offerCategory": "addon",
+   "secondarySubtext": "Use coupon code MBKDINE | Avail on final payable amount of ₹499 or more"
+  },
+  {
+   "id": "",
+   "title": "Cashback ₹50",
+   "discountPercentage": 0,
+   "coverCharge": 0,
+   "slotGroupName": "ADD-ON OFFERS",
+   "offerCategory": "addon",
+   "secondarySubtext": "Use coupon code MBKWALLET | Avail on final payable amount of ₹1500 or more"
+  },
+  {
+   "id": "",
+   "title": "Cashback ₹40",
+   "discountPercentage": 0,
+   "coverCharge": 0,
+   "slotGroupName": "ADD-ON OFFERS",
+   "offerCategory": "addon",
+   "secondarySubtext": "Use coupon code NAVIUPINEW | Avail on final payable amount of ₹99 or more"
+  },
+  {
+   "id": "",
+   "title": "Cashback 5%*",
+   "discountPercentage": 5,
+   "coverCharge": 0,
+   "slotGroupName": "ADD-ON OFFERS",
+   "offerCategory": "addon",
+   "secondarySubtext": "Avail on final payable amount of ₹249 or more"
+  },
+  {
+   "id": "",
+   "title": "Cashback 10%*",
+   "discountPercentage": 10,
+   "coverCharge": 0,
+   "slotGroupName": "ADD-ON OFFERS",
+   "offerCategory": "addon",
+   "secondarySubtext": "Avail on final payable amount of ₹249 or more"
+  }
+ ],
+ "locationMapUrl": "https://www.google.com/maps/dir/?api=1&origin=12.9719,77.6412&destination=12.9627962,77.6416199&travelmode=driving",
+ "latitude": 12.9719,
+ "longitude": 77.6412
+}

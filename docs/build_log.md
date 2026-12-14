@@ -44,3 +44,37 @@ Running notes, kept for the "things that broke and how I fixed them" section of 
 - **Remote auth works:** `--start` → phone + OTP in the user's browser → paste the localhost
   redirect URL → `--finish`, well within the 120 s code lifetime. The token response had no `scope` field.
 - Server versions: food 0.1.0, instamart 1.0.0, dineout 0.1.0, scenes 0.1.0.
+
+## Phase 2: specialists (2026-12-14)
+
+**Design: the LLM picks IDs, code copies the numbers.** Each specialist (Haiku 5.5, effort `low`) gets
+only its server's discovery tools and ends by calling `submit_selection` with IDs. `core/hydrate.py`
+then looks those IDs up in the recorded tool results (`core/evidence.py`) and fills in every price,
+time, coordinate and ETA. Unknown IDs are rejected and counted, which gives a hallucination metric.
+Date and time-window rules are also enforced in code, not trusted to the LLM.
+
+**Privacy by construction:** the specialists never see the user's address id. `addressId` (Food/Instamart)
+and `latitude`/`longitude` (Scenes/Dineout) are removed from the tool schemas the model sees and injected by
+code. `get_addresses` runs once per session in code (as the rate-limits doc asks).
+
+Things that broke and how I fixed them:
+- **Dineout `get_available_slots` returns its slots in `_meta`, not `data`.** The docs' output schema
+  says `data.slots`; live, `structuredContent` holds only `{restaurantId, date, message, lat, lng}` and
+  the 336 slots sit in the result's `_meta.slots`. `read_tool_data` now merges `_meta` payload keys
+  (data wins; widget keys skipped).
+- **Scenes show times are UTC.** `timeRange.startTime` is `…T07:00:00Z` for a 12:30 PM IST show.
+  Use `show_time_unix` and convert to IST; a test pins the +05:30 offset.
+- **Dineout restaurant coordinates are hidden in a maps URL.** The top-level `latitude`/`longitude` of
+  `get_restaurant_details` just echo the query. The restaurant's own position is only in
+  `locationMapUrl`'s `destination=` parameter. Without parsing it, "dinner within 1 km of the venue" can't
+  be computed.
+- **Prices come in four formats:** `"₹1000 for two"` strings (Dineout), protobuf money
+  `{units:"499", nanos:0}` (Scenes), `{mrp, offerPrice}` (Instamart), plain ints (Food). One `inr()`
+  parser, with tests.
+- **`get_addresses` returns the phone number** next to each address. It never goes into fixtures,
+  traces or prompts.
+- **Fixtures vs privacy:** Food results are around the user's home, and `your_go_to_items` is purchase
+  history. `scripts/build_fixtures.py` blanks area/address fields in Food results and never saves
+  go-to items (a synthetic go-to fixture is built from public search results).
+- Sonnet 5.5 / Opus 5.5 reject forced `tool_choice`, so the loop uses `auto` and re-prompts once if
+  the model ends without submitting. Invalid submits get an `is_error` tool result and a retry.

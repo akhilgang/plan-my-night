@@ -1,0 +1,140 @@
+{
+ "restaurants": [
+  {
+   "id": "1175144",
+   "name": "Antera Kitchen And Bar",
+   "cuisine": [
+    "Andhra",
+    "Bar Food"
+   ],
+   "locality": "Indiranagar",
+   "area": "",
+   "rating": {
+    "value": "4.3",
+    "count": 0
+   },
+   "costForTwo": "₹1000 for two",
+   "distance": "2 km",
+   "highlights": [],
+   "offers": [
+    {
+     "offerTitle": "Flat 15% off",
+     "offerDescription": ""
+    }
+   ],
+   "bankOffers": [],
+   "vendorHighlights": [],
+   "availableDeals": []
+  },
+  {
+   "id": "833396",
+   "name": "Mahesh Lunch Home",
+   "cuisine": [
+    "Seafood",
+    "Mangalorean"
+   ],
+   "locality": "Indiranagar",
+   "area": "",
+   "rating": {
+    "value": "4.1",
+    "count": 0
+   },
+   "costForTwo": "₹1700 for two",
+   "distance": "0.7 km",
+   "highlights": [],
+   "offers": [
+    {
+     "offerTitle": "10% cashback + 10% with bank offers",
+     "offerDescription": ""
+    }
+   ],
+   "bankOffers": [],
+   "vendorHighlights": [],
+   "availableDeals": []
+  },
+  {
+   "id": "981357",
+   "name": "Lucky Chan - Dim sum and Sushi Parlour",
+   "cuisine": [
+    "Japanese",
+    "Chinese"
+   ],
+   "locality": "12th Main, Indiranagar",
+   "area": "",
+   "rating": {
+    "value": "4.4",
+    "count": 0
+   },
+   "costForTwo": "₹1000 for two",
+   "distance": "0.3 km",
+   "highlights": [],
+   "offers": [
+    {
+     "offerTitle": "Flat 15% off",
+     "offerDescription": ""
+    }
+   ],
+   "bankOffers": [],
+   "vendorHighlights": [],
+   "availableDeals": []
+  },
+  {
+   "id": "1336254",
+   "name": "Mezcalita",
+   "cuisine": [
+    "Mexican",
+    "Bar Food"
+   ],
+   "locality": "12th Main, Indiranagar",
+   "area": "",
+   "rating": {
+    "value": "4.5",
+    "count": 0
+   },
+   "costForTwo": "₹3500 for two",
+   "distance": "0.4 km",
+   "highlights": [],
+   "offers": [
+    {
+     "offerTitle": "Flat 15% off",
+     "offerDescription": ""
+    }
+   ],
+   "bankOffers": [],
+   "vendorHighlights": [],
+   "availableDeals": []
+  },
+  {
+   "id": "834227",
+   "name": "Smoke House Deli",
+   "cuisine": [
+    "Continental",
+    "Beverages"
+   ],
+   "locality": "100 Feet Road, Indiranagar",
+   "area": "",
+   "rating": {
+    "value": "4.3",
+    "count": 0
+   },
+   "costForTwo": "₹1200 for two",
+   "distance": "1.2 km",
+   "highlights": [],
+   "offers": [
+    {
+     "offerTitle": "Flat 20% off",
+     "offerDescription": ""
+    }
+   ],
+   "bankOffers": [],
+   "vendorHighlights": [],
+   "availableDeals": []
+  }
+ ],
+ "message": "Found 28 restaurant(s) matching \"Indiranagar\", showing 5. 23 more available, call again with offset=5.",
+ "latitude": 12.9719,
+ "longitude": 77.6412,
+ "total": 28,
+ "offset": 0,
+ "nextOffset": 5
+}
