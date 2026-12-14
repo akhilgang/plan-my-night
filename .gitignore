@@ -1,0 +1,15 @@
+# secrets & personal data — never commit
+.secrets/
+.env
+traces/*
+!traces/.gitkeep
+docs/tools_snapshot.raw.json
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.streamlit/secrets.toml
