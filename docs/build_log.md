@@ -27,3 +27,20 @@ Running notes, kept for the "things that broke and how I fixed them" section of 
   sizes, not bodies.
 - **Attribution:** the brand guidelines cover Swiggy (Food), Instamart and Dineout, with one badge per
   service next to its own results. There is none for Scenes. A single global footer is explicitly not enough.
+
+### Phase 1 live results (2026-12-14)
+
+- **Live count is 63, not 62.** Instamart exposes `add_gift_pack_to_cart`, which is in the gift-packs
+  blog post but not in the docs reference index. `list_tools.py` flagged it as UNCLASSIFIED, so it was
+  blocked as a write until I classified it (write, gate-only, since it changes the cart). Lesson: diff
+  against the live `tools/list`, never trust a hard-coded count.
+- **The servers publish MCP annotations** (`readOnlyHint`, `destructiveHint`, `idempotentHint`,
+  `openWorldHint`) on all 63 tools. They disagreed with my first registry on 8 tools:
+  `check_payment_status` (x4) and `report_error` (x4) are `readOnlyHint=false`. That's right: the
+  payment poll can finalize an order, and `report_error` creates a report. Both are reclassified as
+  writes, and a test now keeps the registry in line with the live annotations.
+- **Final split:** 35 read / 28 write. Specialists get 19 discovery tools in total (Food 4,
+  Instamart 3, Dineout 3, Scenes 7). None of them can write.
+- **Remote auth works:** `--start` → phone + OTP in the user's browser → paste the localhost
+  redirect URL → `--finish`, well within the 120 s code lifetime. The token response had no `scope` field.
+- Server versions: food 0.1.0, instamart 1.0.0, dineout 0.1.0, scenes 0.1.0.

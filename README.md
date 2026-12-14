@@ -3,7 +3,7 @@
 One sentence in, 2–3 complete evening plans out. Built on the four Swiggy MCP servers
 (Scenes → Dineout → Food → next-morning Instamart). Local, personal side project.
 
-> Status: Phase 0 (scaffold) + Phase 1 (connect) done. See `docs/build_log.md`.
+> Status: Phase 0 (scaffold) + Phase 1 (connect) done — 63 live tools, see `docs/tools_snapshot.json` and `docs/build_log.md`.
 
 ## Setup
 
