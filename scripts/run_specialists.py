@@ -22,9 +22,8 @@ from dotenv import load_dotenv  # noqa: E402
 
 load_dotenv()
 
-import anthropic  # noqa: E402
-
 from core.agents.specialists import resolve_context, run_specialist  # noqa: E402
+from core.llm import make_client, model_for  # noqa: E402
 from core.mcp_clients import SwiggyMCP  # noqa: E402
 from core.schemas import NightRequest, TimeWindow  # noqa: E402
 from core.tracer import Tracer  # noqa: E402
@@ -102,15 +101,14 @@ async def main() -> int:
     ap.add_argument("--server", choices=list(SAMPLES))
     ap.add_argument("--sample", type=int, choices=[0, 1, 2])
     a = ap.parse_args()
-    client = anthropic.AsyncAnthropic()
     try:
-        await client.models.retrieve(SETTINGS["models"]["specialist"])
-    except (TypeError, anthropic.AuthenticationError) as e:
-        print("Claude API credentials missing or invalid. Run `ant auth login` or set ANTHROPIC_API_KEY.\n"
-              f"({type(e).__name__})", file=sys.stderr)
+        client = make_client(SETTINGS)
+    except Exception as e:
+        print(f"LLM provider not configured: {e}", file=sys.stderr)
         return 2
     tracer = Tracer()
-    model = SETTINGS["models"]["specialist"]
+    model = model_for(SETTINGS, "specialist")
+    print(f"provider={SETTINGS.get('provider')} model={model}")
     async with SwiggyMCP(tracer=tracer) as mcp:
         ctx = await resolve_context(mcp)
         for server, reqs in SAMPLES.items():

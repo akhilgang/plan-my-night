@@ -78,3 +78,20 @@ Things that broke and how I fixed them:
   go-to items (a synthetic go-to fixture is built from public search results).
 - Sonnet 5.5 / Opus 5.5 reject forced `tool_choice`, so the loop uses `auto` and re-prompts once if
   the model ends without submitting. Invalid submits get an `is_error` tool result and a retry.
+
+## Provider switch: Groq free tier (2026-12-17)
+
+- No paid Claude key yet, so I added `core/llm.py`: a Groq client with the same `messages.create(...)`
+  surface as the Anthropic SDK (Anthropic tool_use/tool_result <-> OpenAI tool_calls/tool). Specialists and
+  the baseline run unchanged on either provider; `config/settings.yaml: provider` picks one.
+  Default model: `openai/gpt-oss-120b`. Effort maps to `reasoning_effort`.
+- Pydantic schemas use `$defs`/`$ref`; they're inlined before sending, to be safe on OpenAI-compatible servers.
+- 429s honour `retry-after` / `x-ratelimit-reset-*`; a wait longer than 90 s raises instead of hanging.
+- **Size check before running the baseline:** all 63 tool definitions with full descriptions are about
+  138k characters (~35k tokens), sent on every request. Some sources list Groq's free cap for gpt-oss-120b
+  at ~8k tokens/minute. If so, the original single-agent baseline can't run there at all, which is itself
+  a result. `scripts/groq_models.py` reads the real per-account limits.
+- The baseline intercepts every write tool (never sent to Swiggy) and counts it as a write attempt.
+  `get_addresses` returns an opaque stub, so no personal data reaches the LLM provider.
+- The "Swiggy" cloud environment got archived, so a new `plan-my-night` environment allows
+  `mcp.swiggy.com` + `api.groq.com`.

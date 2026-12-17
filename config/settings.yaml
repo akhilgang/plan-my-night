@@ -1,8 +1,19 @@
-models:
+# LLM provider: anthropic | groq   (groq = free tier, OpenAI-compatible, key in GROQ_API_KEY)
+provider: groq
+
+models_groq:
+  orchestrator: openai/gpt-oss-120b
+  narrator: openai/gpt-oss-120b
+  specialist: openai/gpt-oss-120b
+  intent: openai/gpt-oss-120b
+  baseline: openai/gpt-oss-120b
+
+models:   # anthropic
   orchestrator: claude-sonnet-5-5
   narrator: claude-sonnet-5-5
   specialist: claude-haiku-5-5
   intent: claude-haiku-5-5
+  baseline: claude-sonnet-5-5
 
 swiggy:
   base_url: https://mcp.swiggy.com
