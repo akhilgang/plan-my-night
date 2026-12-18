@@ -253,3 +253,19 @@ def test_basket_out_of_stock_choice_falls_back_to_alternate():
 
 
 REQ_SHOW = req(date=dt.date(2026, 12, 20), time_window=TimeWindow(start=dt.time(9), end=dt.time(23)))
+
+
+def test_hydrate_tables_keeps_slots_without_deals():
+    import datetime as dt
+    from core import hydrate
+    from core.evidence import Evidence
+    from core.schemas import NightRequest, TablePick, TableSelection, TimeWindow
+    ev = Evidence("dineout")
+    ev.add("search_restaurants_dineout", {}, {"restaurants": [{"id": "9", "name": "X", "distance": "1 km"}]})
+    t = int(dt.datetime(2026, 12, 19, 19, 30, tzinfo=dt.timezone(dt.timedelta(hours=5, minutes=30))).timestamp())
+    ev.add("get_available_slots", {}, {"restaurantId": "9", "slots": [
+        {"reservationTime": str(t), "slotId": 7, "availableInventory": 4, "deals": []}]})
+    r = NightRequest(date=dt.date(2026, 12, 19), area="Indiranagar", area_lat=12.97, area_lng=77.64, party_size=2,
+                     budget_inr=2000, time_window=TimeWindow(start=dt.time(18), end=dt.time(23)))
+    opts, rej = hydrate.hydrate_tables(TableSelection(picks=[TablePick(restaurant_id="9")]), ev, r)
+    assert rej == [] and len(opts[0].slots) == 1 and opts[0].slots[0].deals == []

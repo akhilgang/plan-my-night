@@ -163,10 +163,8 @@ def hydrate_tables(sel: TableSelection, ev: Evidence, req: NightRequest) -> tupl
                 continue
             if s.get("availableInventory") == 0:
                 continue
-            deals = _deals(s.get("deals") or [])
-            if deals:
-                slots.append(TableSlot(time=t, slot_id=int(s.get("slotId") or 0),
-                                       available=s.get("availableInventory"), deals=deals))
+            slots.append(TableSlot(time=t, slot_id=int(s.get("slotId") or 0), available=s.get("availableInventory"),
+                                   deals=_deals(s.get("deals") or [])))   # a deal is preferred, not required
         lat, lng = map_destination((details or {}).get("locationMapUrl"))
         dist = km(row.get("distance"))
         if dist is None and lat is not None:

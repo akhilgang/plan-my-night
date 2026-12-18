@@ -11,8 +11,8 @@ from core.schemas import NightRequest, SpecialistResult
 
 
 async def run_finder(server: str, req: NightRequest, mcp, ctx: dict, cfg: dict) -> SpecialistResult:
-    from core.finders import scenes
-    finders = {"scenes": scenes.find_events}
+    from core.finders import dineout, scenes
+    finders = {"scenes": scenes.find_events, "dineout": dineout.find_tables}
     t0 = time.perf_counter()
     caller = Caller(mcp, server, req, ctx)
     selection = await finders[server](req, caller, cfg)

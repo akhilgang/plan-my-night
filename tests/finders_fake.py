@@ -34,3 +34,13 @@ def scenes_responses() -> dict:
         ("scenes", "discover_events"): fx("scenes_discover"),
         ("scenes", "list_event_shows"): lambda a: shows if a.get("eventId") == "100116232" else empty,
     }
+
+
+def dineout_responses() -> dict:
+    details, slots = fx("dineout_details"), fx("dineout_slots")
+    return {
+        ("dineout", "search_restaurants_dineout"): fx("dineout_search"),
+        ("dineout", "get_restaurant_details"): lambda a: details if a.get("restaurantId") == "1175144" else {},
+        ("dineout", "get_available_slots"):
+            lambda a: slots if a.get("restaurantId") == "1175144" else {"restaurantId": a.get("restaurantId"), "slots": []},
+    }

@@ -75,3 +75,39 @@ async def test_find_events_party_larger_than_inventory_skips():
                 t["availableInventory"] = 3
     res = await run_finder("scenes", r, FakeMCP(shows), CTX, {})
     assert res.options == []
+
+
+# ----------------------------------------------------------------------------- dineout
+
+from core.finders.dineout import find_tables  # noqa: E402
+from tests.finders_fake import dineout_responses  # noqa: E402
+
+
+def dinner_req(**kw):
+    return req(date=dt.date(2026, 12, 19), time_window=TimeWindow(start=dt.time(18), end=dt.time(23, 59)), **kw)
+
+
+async def test_find_tables_from_fixtures():
+    mcp = FakeMCP(dineout_responses())
+    r = dinner_req(dinner_prefs=["andhra"])
+    sel = await find_tables(r, Caller(mcp, "dineout", r, CTX), {"max_dinner_distance_km": 2.0})
+    assert [p.restaurant_id for p in sel.picks] == ["1175144"]
+    search = [a for s, n, a in mcp.calls if n == "search_restaurants_dineout"]
+    assert search[0]["query"] == "andhra" and "sortKey" not in search[0] and None not in search[0].values()
+    res = await run_finder("dineout", r, FakeMCP(dineout_responses()), CTX, {"max_dinner_distance_km": 2.0})
+    assert res.rejected == [] and res.options and all(o.slots for o in res.options)
+    assert all(s.time.date() == dt.date(2026, 12, 19) and s.time.hour >= 18 for s in res.options[0].slots)
+
+
+async def test_find_tables_no_prefs_searches_area():
+    mcp = FakeMCP(dineout_responses())
+    r = dinner_req()
+    await find_tables(r, Caller(mcp, "dineout", r, CTX), {"max_dinner_distance_km": 2.0})
+    assert [a["query"] for s, n, a in mcp.calls if n == "search_restaurants_dineout"] == ["Indiranagar"]
+
+
+async def test_find_tables_drops_far_restaurants():
+    mcp = FakeMCP(dineout_responses())
+    r = dinner_req()
+    sel = await find_tables(r, Caller(mcp, "dineout", r, CTX), {"max_dinner_distance_km": 0.5})
+    assert sel.picks == []    # 1175144 is 2 km away, beyond 0.5 + 1
