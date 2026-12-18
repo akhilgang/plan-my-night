@@ -1,0 +1,77 @@
+"""Rule-based finders against recorded Swiggy fixtures (no network, no LLM)."""
+
+import datetime as dt
+
+from core.evidence import Evidence  # noqa: F401
+from core.finders import run_finder
+from core.finders.base import Caller, keyword_score
+from core.finders.scenes import find_events
+from core.schemas import NightRequest, TimeWindow
+from core.tool_results import ToolError
+from tests.finders_fake import FakeMCP, scenes_responses
+
+CTX = {"address_id": "ADDR-SECRET"}
+
+
+def req(**kw):
+    base = dict(date=dt.date(2026, 12, 20), area="Indiranagar", area_lat=12.9719, area_lng=77.6412,
+                party_size=2, budget_inr=2500, time_window=TimeWindow(start=dt.time(10), end=dt.time(23, 59)))
+    return NightRequest(**{**base, **kw})
+
+
+async def test_caller_injects_and_records():
+    mcp = FakeMCP(scenes_responses())
+    c = Caller(mcp, "scenes", req(), CTX)
+    data = await c.call("discover_events", {})
+    assert data["events"]
+    assert mcp.calls == [("scenes", "discover_events", {"latitude": 12.9719, "longitude": 77.6412})]
+    assert len(c.evidence.records) == 1 and c.calls == 1
+
+
+async def test_caller_food_gets_address_not_coordinates():
+    mcp = FakeMCP({("food", "search_menu"): {"items": []}})
+    await Caller(mcp, "food", req(), CTX).call("search_menu", {"query": "brownie"})
+    assert mcp.calls[0][2] == {"query": "brownie", "addressId": "ADDR-SECRET"}
+
+
+async def test_caller_tool_error_returns_none():
+    mcp = FakeMCP({("scenes", "discover_events"): ToolError("Invalid x")})
+    c = Caller(mcp, "scenes", req(), CTX)
+    assert await c.call("discover_events", {}) is None
+    assert c.errors == ["discover_events: Invalid x"] and c.evidence.records == []
+
+
+def test_keyword_score():
+    assert keyword_score("Stand-Up Comedy Night", ["stand-up comedy"]) == 1.0
+    assert keyword_score("Jazz Evening", ["comedy"]) == 0
+    assert keyword_score("Comedy Jam", ["stand-up comedy"]) == 0.5
+    assert keyword_score("anything", []) == 0
+
+
+async def test_find_events_from_fixtures():
+    mcp = FakeMCP(scenes_responses())
+    r = req(vibe=["brunch"])
+    c = Caller(mcp, "scenes", r, CTX)
+    sel = await find_events(r, c, {})
+    assert sel.picks and sel.picks[0].event_id == "100116232" and sel.picks[0].show_id == "100616488"
+    assert sel.picks[0].ticket_id != "1492072"      # not the Kids Pass
+    res = await run_finder("scenes", r, FakeMCP(scenes_responses()), CTX, {})
+    assert res.rejected == [] and len(res.options) == 1
+    assert res.options[0].ticket_name == "Unlimited Food & Mocktails Pass" and res.options[0].price_per_person == 999
+
+
+async def test_find_events_wrong_date_finds_nothing():
+    res = await run_finder("scenes", req(date=dt.date(2026, 12, 22)), FakeMCP(scenes_responses()), CTX, {})
+    assert res.options == [] and res.rejected == []
+
+
+async def test_find_events_party_larger_than_inventory_skips():
+    r = req(party_size=10)
+    shows = scenes_responses()
+    listing = shows[("scenes", "list_event_shows")]({"eventId": "100116232"})
+    for g in listing["eventShowListing"]["dateGroupedEventShow"]:
+        for s in g["eventShow"]:
+            for t in s["tickets"]:
+                t["availableInventory"] = 3
+    res = await run_finder("scenes", r, FakeMCP(shows), CTX, {})
+    assert res.options == []

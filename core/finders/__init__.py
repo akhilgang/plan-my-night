@@ -1,0 +1,22 @@
+"""Rule-based finders: fixed Swiggy read calls + rules -> the same Selection models the LLM specialists
+submitted, hydrated by core/hydrate.py so every number comes from a tool result."""
+
+from __future__ import annotations
+
+import time
+
+from core.agents.specialists import _hydrate
+from core.finders.base import Caller
+from core.schemas import NightRequest, SpecialistResult
+
+
+async def run_finder(server: str, req: NightRequest, mcp, ctx: dict, cfg: dict) -> SpecialistResult:
+    from core.finders import scenes
+    finders = {"scenes": scenes.find_events}
+    t0 = time.perf_counter()
+    caller = Caller(mcp, server, req, ctx)
+    selection = await finders[server](req, caller, cfg)
+    options, rejected, notes = _hydrate(server, selection, caller.evidence, req, cfg)
+    notes = "; ".join(x for x in [notes, *caller.errors] if x)
+    return SpecialistResult(server=server, options=options, rejected=rejected, notes=notes,
+                            tool_calls=caller.calls, latency_ms=round((time.perf_counter() - t0) * 1000, 1))
