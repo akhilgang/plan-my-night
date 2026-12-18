@@ -119,7 +119,7 @@ def solve(req: NightRequest, events: list[EventOption], tables: list[TableOption
                 complete = 2 * (t is not None or not req.want_dinner) + (d is not None or not req.want_dessert)
                 plan = Plan(event=ev, table=t, slot=slot, dessert=d, basket=basket,
                             timeline=_timeline(ev, t, slot, d, basket, req, cfg), costs=costs, total=total,
-                            budget=req.budget_inr, slack=req.budget_inr - total, travel_km=km, vibe_score=vibe,
+                            budget=req.budget_inr, slack=req.budget_inr - total, party_size=req.party_size, travel_km=km, vibe_score=vibe,
                             flags=flags)
                 candidates.append(((-complete, km if km is not None else 99, -vibe, -plan.slack), plan))
     if not candidates:

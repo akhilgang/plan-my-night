@@ -239,6 +239,7 @@ class Plan(_M):
     total: int
     budget: int
     slack: int
+    party_size: int = 1
     travel_km: float | None = None
     vibe_score: float = 0.0
     flags: list[str] = []
