@@ -107,3 +107,16 @@ async def test_plan_night_uses_throttle():
     res = await plan_night(REQ, Peaky(all_responses()), CTX,
                            {**SETTINGS, "swiggy": {**SETTINGS["swiggy"], "max_concurrent_calls": 2}}, BASKET)
     assert res.plans and Peaky.peak == 2
+
+
+def test_friendly_error_for_rate_limit_and_cancel():
+    import asyncio
+
+    import httpx
+
+    from core.planner import friendly_error
+    r = httpx.Response(429, request=httpx.Request("POST", "https://mcp.swiggy.com/food"))
+    assert "rate-limiting" in friendly_error(httpx.HTTPStatusError("x", request=r.request, response=r))
+    assert "rate-limiting" in friendly_error(BaseExceptionGroup("g", [httpx.HTTPStatusError("x", request=r.request, response=r)]))
+    assert "couldn't connect" in friendly_error(asyncio.CancelledError())
+    assert "log in" in friendly_error(Exception("401 Unauthorized")).lower()

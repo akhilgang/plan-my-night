@@ -29,7 +29,7 @@ from core.agents.specialists import resolve_context  # noqa: E402
 from core.intent import IntentDraft, parse_sentence, validate_draft  # noqa: E402
 from core.llm import optional_groq  # noqa: E402
 from core.mcp_clients import SwiggyMCP  # noqa: E402
-from core.planner import plan_night  # noqa: E402
+from core.planner import friendly_error, plan_night  # noqa: E402
 from core.schemas import PlanResult  # noqa: E402
 
 SETTINGS = yaml.safe_load((ROOT / "config" / "settings.yaml").read_text())
@@ -99,9 +99,13 @@ async def main() -> int:
     print(f"{req.area} · {req.date:%a %d %b} · {req.party_size} people · ₹{req.budget_inr:,} · "
           f"{', '.join(req.vibe) or 'any event'}")
     t0 = time.perf_counter()
-    async with SwiggyMCP() as mcp:
-        ctx = await resolve_context(mcp)
-        res = await plan_night(req, mcp, ctx, SETTINGS, BASKET, groq=groq)
+    try:
+        async with SwiggyMCP() as mcp:
+            ctx = await resolve_context(mcp)
+            res = await plan_night(req, mcp, ctx, SETTINGS, BASKET, groq=groq)
+    except (Exception, asyncio.CancelledError) as e:   # session start / transport failures
+        print(friendly_error(e))
+        return 1
     show(res)
     print(f"({time.perf_counter() - t0:.1f}s)")
     return 0

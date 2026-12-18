@@ -79,3 +79,22 @@ async def plan_night(req: NightRequest, mcp, ctx: dict, settings: dict, basket_c
     if result.plans:
         await narrate(result.plans, groq, settings.get("groq_text_models", []))
     return result
+
+
+def _leaves(e: BaseException):
+    if isinstance(e, BaseExceptionGroup):
+        for x in e.exceptions:
+            yield from _leaves(x)
+    else:
+        yield e
+
+
+def friendly_error(e: BaseException) -> str:
+    """One line for the user when the Swiggy session can't start or breaks."""
+    leaves = list(_leaves(e))
+    if any(getattr(getattr(x, "response", None), "status_code", 0) == 429 for x in leaves):
+        return "Swiggy is rate-limiting this account right now. Wait a few minutes and try again."
+    if any("401" in str(x) or "Unauthorized" in str(x) for x in leaves):
+        return "Your Swiggy login has expired. Log in again: uv run python scripts/auth_login.py"
+    return ("Plan My Night couldn't connect to Swiggy (it may be rate-limiting this account). "
+            "Wait a few minutes and try again.")
