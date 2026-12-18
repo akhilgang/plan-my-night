@@ -44,3 +44,26 @@ def dineout_responses() -> dict:
         ("dineout", "get_available_slots"):
             lambda a: slots if a.get("restaurantId") == "1175144" else {"restaurantId": a.get("restaurantId"), "slots": []},
     }
+
+
+def food_responses() -> dict:
+    return {("food", "search_menu"): fx("food_search_menu")}
+
+
+def instamart_responses(out_of_stock: bool = False) -> dict:
+    files = {k: fx(f"im_search_{k}") for k in ("yogurt", "banana", "apple", "dark_chocolate")}
+    goto = fx("im_goto_synthetic")
+    if out_of_stock:
+        for d in [goto, *files.values()]:
+            for p in (d.get("products") or []) + (d.get("similarProducts") or []):
+                for v in p.get("variations") or []:
+                    v["isInStockAndAvailable"] = False
+
+    def search(a):
+        q = a.get("query", "").lower()
+        for key, word in (("yogurt", "yogurt"), ("yogurt", "curd"), ("banana", "banana"), ("apple", "apple"),
+                          ("dark_chocolate", "chocolate")):
+            if word in q:
+                return files[key]
+        return {"products": []}
+    return {("instamart", "your_go_to_items"): goto, ("instamart", "search_products"): search}

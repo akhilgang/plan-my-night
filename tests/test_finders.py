@@ -111,3 +111,64 @@ async def test_find_tables_drops_far_restaurants():
     r = dinner_req()
     sel = await find_tables(r, Caller(mcp, "dineout", r, CTX), {"max_dinner_distance_km": 0.5})
     assert sel.picks == []    # 1175144 is 2 km away, beyond 0.5 + 1
+
+
+# ----------------------------------------------------------------------------- food + instamart
+
+import yaml  # noqa: E402
+
+from core.finders.food import find_delivery  # noqa: E402
+from core.finders.instamart import cocoa_pct, find_basket  # noqa: E402
+from tests.finders_fake import food_responses, instamart_responses  # noqa: E402
+
+BASKET_CFG = yaml.safe_load(open("config/morning_basket.yaml"))
+
+
+async def test_find_delivery_from_fixtures():
+    mcp = FakeMCP(food_responses())
+    r = req(dessert_prefs=["brownie"])
+    sel = await find_delivery(r, Caller(mcp, "food", r, CTX), {})
+    assert 1 <= len(sel.picks) <= 3
+    assert all(1 <= len(p.items) <= 2 for p in sel.picks)
+    assert mcp.calls[0][2] == {"query": "brownie", "addressId": "ADDR-SECRET"}
+    res = await run_finder("food", r, FakeMCP(food_responses()), CTX, {})
+    assert res.rejected == [] and res.options
+    for o in res.options:   # every item comes from the pick's own restaurant
+        assert len({i.menu_item_id for i in o.items}) == len(o.items)
+
+
+async def test_find_delivery_default_query_is_dessert():
+    mcp = FakeMCP(food_responses())
+    await find_delivery(req(), Caller(mcp, "food", req(), CTX), {})
+    assert [a["query"] for s, n, a in mcp.calls] == ["dessert"]
+
+
+def test_cocoa_pct():
+    assert cocoa_pct("Amul Dark Chocolate 55%") == 55
+    assert cocoa_pct("Lindt Excellence 70% Cocoa") == 70
+    assert cocoa_pct("Cadbury Bournville Rich Cocoa 70% Dark Chocolate") == 70
+    assert cocoa_pct("Amul Dark Chocolate") is None
+
+
+async def test_find_basket_from_fixtures():
+    r = req()
+    mcp = FakeMCP(instamart_responses())
+    sel = await find_basket(r, Caller(mcp, "instamart", r, CTX), BASKET_CFG)
+    assert sel.yogurt.chosen_spin_id and sel.dark_chocolate.chosen_spin_id
+    assert len(sel.fruits) == 2 and all(f.chosen_spin_id for f in sel.fruits)
+    assert mcp.calls[0][1] == "your_go_to_items"
+    res = await run_finder("instamart", r, FakeMCP(instamart_responses()), CTX, BASKET_CFG)
+    b = res.options[0]
+    assert res.rejected == [] and b.meets_min_order
+    assert "Greek" in b.yogurt.chosen.name and "Blueberry" not in b.yogurt.chosen.name
+    assert cocoa_pct(b.dark_chocolate.chosen.name) >= 70
+    names = [f.chosen.name.lower() for f in b.fruits]
+    assert "banana" in names[0] and "apple" in names[1]
+
+
+async def test_find_basket_nothing_in_stock():
+    r = req()
+    res = await run_finder("instamart", r, FakeMCP(instamart_responses(out_of_stock=True)), CTX, BASKET_CFG)
+    b = res.options[0]
+    assert b.yogurt.chosen is None and b.yogurt.note == "No yogurt in stock at your address"
+    assert b.dark_chocolate.chosen is None and not b.meets_min_order
