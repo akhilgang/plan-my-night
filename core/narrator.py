@@ -68,7 +68,7 @@ def _facts(plan: Plan) -> dict:
             "dinner": plan.table.name if plan.table else None,
             "dinner_time": _clock(plan.slot.time) if plan.slot else None, "dinner_km": plan.travel_km,
             "dessert": plan.dessert.restaurant if plan.dessert else None,
-            "total_inr": plan.total, "under_budget_inr": plan.slack, "notes": plan.flags}
+            "total_inr": plan.total, "under_budget_inr": plan.slack}
 
 
 _SYSTEM = ("You write a short, warm 'why this plan' line (max 2 sentences, under 220 characters) for each evening "

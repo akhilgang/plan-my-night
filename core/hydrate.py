@@ -129,7 +129,7 @@ def hydrate_events(sel: EventSelection, ev: Evidence, req: NightRequest | None =
             title=meta.get("eventName") or show.get("name") or p.event_id,
             ticket_name=ticket.get("name") or "",
             venue=vd.get("name") or meta.get("venueName") or "",
-            venue_id=venue_id, lat=lat, lng=lng,
+            venue_id=venue_id, area=meta.get("area") or None, lat=lat, lng=lng,
             start=start,
             end=from_iso_utc(tr.get("endTime")),
             price_per_person=inr(price.get("discountedPrice") or price.get("price")) or 0,

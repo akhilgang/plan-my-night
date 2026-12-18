@@ -33,6 +33,7 @@ swiggy:
     dineout: /dineout
     scenes: /scenes
   request_timeout_s: 30
+  max_concurrent_calls: 4   # rate-limits doc: keep concurrency reasonable
   retry:              # docs/reference/errors: 500ms doubling to 8s, max 5 retries
     base_ms: 500
     max_ms: 8000

@@ -205,3 +205,12 @@ def test_post_event_dinner_dessert_after_dinner():
 def test_dinner_cost_labels(deal, label):
     p = solve(tables=[table(deal=deal)]).plans[0]
     assert any(label in c.label.lower() for c in p.costs if c.server == "dineout")
+
+
+def test_closer_event_ranks_first():
+    t_near = table("a", lat=VENUE[0], lng=VENUE[1])
+    far_ev = event("far", lat=VENUE[0] + 0.045)                       # ~5 km from the area
+    t_far = table("b", lat=VENUE[0] + 0.045, lng=VENUE[1])           # dinner right at that venue
+    res = solve(events=[far_ev, event("near")], tables=[t_far, t_near])
+    assert [p.event.id for p in res.plans] == ["near", "far"]
+    assert res.plans[1].event_km == pytest.approx(5.0, abs=0.1) and res.plans[1].travel_km == 0

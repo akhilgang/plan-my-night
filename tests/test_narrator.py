@@ -58,3 +58,10 @@ async def test_narrate_no_client_uses_templates():
     plans = [plan()]
     out = await narrate(plans, None, ["m"])
     assert out[0].why == template_why(plans[0])
+
+
+async def test_narrator_never_sees_internal_flags():
+    from core.narrator import _facts
+    from tests.test_solver import req
+    p = solve(r=req(want_dinner=True), tables=[]).plans[0]
+    assert "no table fits" in p.flags and "no table fits" not in json.dumps(_facts(p))

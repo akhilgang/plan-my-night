@@ -11,7 +11,7 @@ from core.hydrate import from_epoch, from_iso_utc
 from core.schemas import EventPick, EventSelection, NightRequest
 
 ON_SALE = "ENTITIES_DISCOVERY_STATE_ON_SALE"
-MAX_EVENTS_TO_OPEN = 6
+MAX_EVENTS_TO_OPEN = 5
 MAX_PICKS = 3
 _SPECIAL_TICKET = re.compile(r"kid|child|\(\d+\s*guests?\)|group|couple|table for", re.I)
 _DATE = re.compile(r"(\d{1,2})\s+([A-Za-z]{3})")

@@ -172,3 +172,8 @@ async def test_find_basket_nothing_in_stock():
     b = res.options[0]
     assert b.yogurt.chosen is None and b.yogurt.note == "No yogurt in stock at your address"
     assert b.dark_chocolate.chosen is None and not b.meets_min_order
+
+
+async def test_event_option_carries_locality():
+    res = await run_finder("scenes", req(vibe=["brunch"]), FakeMCP(scenes_responses()), CTX, {})
+    assert res.options[0].area == "Whitefield"

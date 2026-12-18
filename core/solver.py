@@ -3,7 +3,7 @@
 Rules (docs/spec.md Phase 4): dinner ends >= 30 min before the event or starts >= 15 min after it; dinner
 within max_dinner_distance_km of the venue; dessert arrives when you get home; the morning basket is always
 included; total incl. basket <= budget; when over, dessert goes before dinner, the basket never goes.
-Rank: completeness -> shortest travel -> vibe match -> money left.
+Rank: completeness -> shortest travel (area -> venue -> dinner) -> vibe match -> money left.
 """
 
 from __future__ import annotations
@@ -93,6 +93,8 @@ def solve(req: NightRequest, events: list[EventOption], tables: list[TableOption
     candidates = []
     for ev in events:
         vibe = (vibe_scores or {}).get(ev.id, keyword_score(ev.title, req.vibe))
+        ev_km = (round(haversine_km((req.area_lat, req.area_lng), (ev.lat, ev.lng)), 2)
+                 if None not in (ev.lat, ev.lng) else None)
         fitting = []
         for t in tables if req.want_dinner else []:
             slot = pick_slot(t, ev, cfg)
@@ -119,9 +121,10 @@ def solve(req: NightRequest, events: list[EventOption], tables: list[TableOption
                 complete = 2 * (t is not None or not req.want_dinner) + (d is not None or not req.want_dessert)
                 plan = Plan(event=ev, table=t, slot=slot, dessert=d, basket=basket,
                             timeline=_timeline(ev, t, slot, d, basket, req, cfg), costs=costs, total=total,
-                            budget=req.budget_inr, slack=req.budget_inr - total, party_size=req.party_size, travel_km=km, vibe_score=vibe,
+                            budget=req.budget_inr, slack=req.budget_inr - total, party_size=req.party_size, travel_km=km, event_km=ev_km, vibe_score=vibe,
                             flags=flags)
-                candidates.append(((-complete, km if km is not None else 99, -vibe, -plan.slack), plan))
+                travel = (ev_km if ev_km is not None else 5) + (km if km is not None else 0)
+                candidates.append(((-complete, travel, -vibe, -plan.slack), plan))
     if not candidates:
         return PlanResult(no_plan=NoPlan(reason="over_budget",
                                          detail=f"Even the cheapest event plus breakfast is over ₹{req.budget_inr}."))

@@ -9,7 +9,7 @@ from core.hydrate import from_epoch, km
 from core.schemas import NightRequest, TablePick, TableSelection
 
 MAX_QUERIES = 2
-MAX_TO_OPEN = 6
+MAX_TO_OPEN = 3
 MAX_PICKS = 4
 
 
@@ -32,14 +32,14 @@ def _has_evening_slot(slots: dict | None, req: NightRequest) -> bool:
 
 async def find_tables(req: NightRequest, caller: Caller, cfg: dict) -> TableSelection:
     queries = req.dinner_prefs[:MAX_QUERIES] or [req.area]
-    results = await asyncio.gather(*(caller.call("search_restaurants_dineout", {"query": q, "limit": 15})
+    results = await asyncio.gather(*(caller.call("search_restaurants_dineout", {"query": q, "limit": 30})
                                      for q in queries))
     rows: dict[str, dict] = {}
     for data in results:
         for r in (data or {}).get("restaurants") or []:
             if r.get("id"):
                 rows.setdefault(str(r["id"]), r)
-    limit = float(cfg.get("max_dinner_distance_km", 2.0)) + 1   # venue not known yet; the solver enforces the real limit
+    limit = float(cfg.get("max_dinner_distance_km", 2.0))   # distances are from the searched point (the venue)
     near = [r for r in rows.values() if (km(r.get("distance")) or 0) <= limit]
     wants = req.dinner_prefs
     near.sort(key=lambda r: (-keyword_score(" ".join(r.get("cuisine") or r.get("cuisines") or []) + " " + (r.get("name") or ""), wants),

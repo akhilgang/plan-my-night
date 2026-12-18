@@ -109,6 +109,7 @@ class EventOption(_M):
     ticket_name: str
     venue: str
     venue_id: str | None = None
+    area: str | None = None     # venue locality (Scenes 'area'), used to search Dineout near the venue
     lat: float | None = None
     lng: float | None = None
     start: dt.datetime          # IST-aware
@@ -240,7 +241,8 @@ class Plan(_M):
     budget: int
     slack: int
     party_size: int = 1
-    travel_km: float | None = None
+    travel_km: float | None = None     # dinner -> venue
+    event_km: float | None = None      # requested area -> venue
     vibe_score: float = 0.0
     flags: list[str] = []
     why: str = ""

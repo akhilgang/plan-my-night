@@ -1,0 +1,109 @@
+"""Full pipeline on recorded fixtures: four finders -> solver -> narrator (no network, no LLM)."""
+
+import datetime as dt
+
+import yaml
+
+from core.planner import plan_night
+from core.schemas import NightRequest, TimeWindow
+from core.tool_results import ToolError
+from tests.finders_fake import FakeMCP, dineout_responses, food_responses, instamart_responses, scenes_responses
+
+SETTINGS = yaml.safe_load(open("config/settings.yaml"))
+BASKET = yaml.safe_load(open("config/morning_basket.yaml"))
+CTX = {"address_id": "ADDR-SECRET"}
+REQ = NightRequest(date=dt.date(2026, 12, 20), area="Indiranagar", area_lat=12.9719, area_lng=77.6412, party_size=2,
+                   budget_inr=20000, time_window=TimeWindow(start=dt.time(10), end=dt.time(23, 59)),
+                   vibe=["brunch"], dessert_prefs=["brownie"])
+
+
+def all_responses(override=None):
+    r = {**scenes_responses(), **dineout_responses(), **food_responses(), **instamart_responses()}
+    r.update(override or {})
+    return r
+
+
+async def test_plan_night_end_to_end_fixtures():
+    res = await plan_night(REQ, FakeMCP(all_responses()), CTX, SETTINGS, BASKET, groq=None)
+    assert res.no_plan is None and res.plans
+    p = res.plans[0]
+    assert p.event.id == "100116232" and p.dessert is not None and p.basket.meets_min_order
+    assert all(c.sources for c in p.costs) and p.why
+    assert p.total <= REQ.budget_inr
+
+
+async def test_food_server_error_still_plans():
+    res = await plan_night(REQ, FakeMCP(all_responses({("food", "search_menu"): ToolError("Service down")})),
+                           CTX, SETTINGS, BASKET)
+    assert res.plans and all(p.dessert is None for p in res.plans)
+    assert any(n.startswith("food:") for n in res.notes)
+    assert "no dessert found" in res.plans[0].flags
+
+
+async def test_scenes_error_gives_no_events():
+    res = await plan_night(REQ, FakeMCP(all_responses({("scenes", "discover_events"): TimeoutError("slow")})),
+                           CTX, SETTINGS, BASKET)
+    assert res.plans == [] and res.no_plan.reason == "no_events"
+    assert any(n.startswith("scenes:") for n in res.notes)
+
+
+async def test_skips_dinner_and_dessert_when_not_wanted():
+    mcp = FakeMCP(all_responses())
+    res = await plan_night(REQ.model_copy(update={"want_dinner": False, "want_dessert": False}), mcp, CTX, SETTINGS, BASKET)
+    assert res.plans and {s for s, _, _ in mcp.calls} == {"scenes", "instamart"}
+
+
+async def test_dineout_searches_around_event_venues():
+    mcp = FakeMCP(all_responses())
+    res = await plan_night(REQ, mcp, CTX, SETTINGS, BASKET)
+    venue = res.plans[0].event
+    searches = [a for s, n, a in mcp.calls if n == "search_restaurants_dineout"]
+    assert searches and all((a["latitude"], a["longitude"]) == (venue.lat, venue.lng) for a in searches)
+    opened = [a for s, n, a in mcp.calls if n == "get_available_slots"]
+    assert len(opened) <= 3
+
+
+async def test_dinner_search_uses_venue_locality_without_prefs():
+    mcp = FakeMCP(all_responses())
+    res = await plan_night(REQ, mcp, CTX, SETTINGS, BASKET)
+    venue_area = res.plans[0].event.area
+    assert venue_area
+    assert [a["query"] for s, n, a in mcp.calls if n == "search_restaurants_dineout"] == [venue_area]
+
+
+async def test_throttled_caps_concurrent_swiggy_calls():
+    import asyncio
+
+    from core.planner import Throttled
+
+    class Slow:
+        live = peak = 0
+
+        async def call(self, server, name, args=None, **kw):
+            Slow.live += 1
+            Slow.peak = max(Slow.peak, Slow.live)
+            await asyncio.sleep(0.01)
+            Slow.live -= 1
+            return {}
+    t = Throttled(Slow(), max_concurrent=3)
+    await asyncio.gather(*(t.call("food", "x", {}) for _ in range(12)))
+    assert Slow.peak == 3
+
+
+async def test_plan_night_uses_throttle():
+    import asyncio
+
+    class Peaky(FakeMCP):
+        live = peak = 0
+
+        async def call(self, *a, **kw):
+            Peaky.live += 1
+            Peaky.peak = max(Peaky.peak, Peaky.live)
+            await asyncio.sleep(0.005)
+            try:
+                return await super().call(*a, **kw)
+            finally:
+                Peaky.live -= 1
+    res = await plan_night(REQ, Peaky(all_responses()), CTX,
+                           {**SETTINGS, "swiggy": {**SETTINGS["swiggy"], "max_concurrent_calls": 2}}, BASKET)
+    assert res.plans and Peaky.peak == 2

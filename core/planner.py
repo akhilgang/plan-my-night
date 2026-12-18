@@ -1,0 +1,81 @@
+"""NightRequest -> PlanResult: rule-based finders, deterministic solver, why-lines.
+
+Scenes, Food and Instamart run in parallel. Dineout starts as soon as Scenes is done and searches around the
+chosen venues (dinner must be within max_dinner_distance_km of the venue, and Scenes events are city-wide).
+"""
+
+from __future__ import annotations
+
+import asyncio
+
+from core.finders import run_finder
+from core.narrator import narrate
+from core.schemas import NightRequest, PlanResult, SpecialistResult
+from core.solver import solve
+
+MAX_DINNER_VENUES = 2
+DEFAULT_MAX_CONCURRENT = 4
+
+
+class Throttled:
+    """Caps Swiggy calls in flight (rate-limits doc: keep concurrency reasonable, no large parallel bursts)."""
+
+    def __init__(self, mcp, max_concurrent: int = DEFAULT_MAX_CONCURRENT):
+        self.mcp = mcp
+        self._sem = asyncio.Semaphore(max_concurrent)
+
+    async def call(self, server: str, name: str, args: dict | None = None, **kw):
+        async with self._sem:
+            return await self.mcp.call(server, name, args, **kw)
+
+
+async def _safe(server: str, coro, notes: list[str]) -> SpecialistResult:
+    try:
+        r = await coro
+    except Exception as e:  # a finder bug must not sink the whole plan
+        notes.append(f"{server}: {type(e).__name__}: {str(e)[:160]}")
+        return SpecialistResult(server=server, options=[])
+    if r.notes:
+        notes.append(f"{server}: {r.notes}")
+    return r
+
+
+async def _dinner_near_venues(req: NightRequest, scenes_task, mcp, ctx, cfg, notes) -> SpecialistResult:
+    events = (await scenes_task).options
+    venues: list[tuple[str, float, float]] = []
+    for e in events:
+        if e.lat is not None and e.lng is not None and (e.lat, e.lng) not in [(v[1], v[2]) for v in venues]:
+            venues.append((e.area or e.venue, e.lat, e.lng))
+    venues = venues[:MAX_DINNER_VENUES] or [(req.area, req.area_lat, req.area_lng)]
+    # Search where the venue is: its locality (Dineout's documented area query) at its coordinates
+    runs = await asyncio.gather(*(_safe("dineout", run_finder("dineout", req.model_copy(update={
+        "area": area, "area_lat": lat, "area_lng": lng}), mcp, ctx, cfg), notes) for area, lat, lng in venues))
+    seen, options = set(), []
+    for r in runs:
+        for o in r.options:
+            if o.restaurant_id not in seen:
+                seen.add(o.restaurant_id)
+                options.append(o)
+    return SpecialistResult(server="dineout", options=options, tool_calls=sum(r.tool_calls for r in runs))
+
+
+async def _none(server: str) -> SpecialistResult:
+    return SpecialistResult(server=server, options=[])
+
+
+async def plan_night(req: NightRequest, mcp, ctx: dict, settings: dict, basket_cfg: dict, groq=None) -> PlanResult:
+    cfg = settings.get("solver", {})
+    mcp = Throttled(mcp, int((settings.get("swiggy") or {}).get("max_concurrent_calls", DEFAULT_MAX_CONCURRENT)))
+    notes: list[str] = []
+    scenes = asyncio.ensure_future(_safe("scenes", run_finder("scenes", req, mcp, ctx, cfg), notes))
+    basket_t = _safe("instamart", run_finder("instamart", req, mcp, ctx, basket_cfg), notes)
+    food_t = _safe("food", run_finder("food", req, mcp, ctx, cfg), notes) if req.want_dessert else None
+    dine_t = _dinner_near_venues(req, scenes, mcp, ctx, cfg, notes) if req.want_dinner else None
+    ev, basket_r, food, dine = await asyncio.gather(scenes, basket_t, food_t or _none("food"), dine_t or _none("dineout"))
+
+    basket = basket_r.options[0] if basket_r.options else None
+    result = solve(req, ev.options, dine.options, food.options, basket, cfg)
+    result.notes = notes
+    if result.plans:
+        await narrate(result.plans, groq, settings.get("groq_text_models", []))
+    return result
