@@ -42,7 +42,13 @@ def dinner_distance_km(table: TableOption, event: EventOption) -> tuple[float | 
     """(km from the venue, estimated?) — falls back to the restaurant's distance from the area."""
     if None not in (table.lat, table.lng, event.lat, event.lng):
         return round(haversine_km((table.lat, table.lng), (event.lat, event.lng)), 2), False
+    if table.search_origin is not None and table.search_origin != origin_key(event.lat, event.lng):
+        return math.inf, True   # its distance was measured from a different venue: not usable for this event
     return table.distance_km_from_area, True
+
+
+def origin_key(lat: float | None, lng: float | None) -> str | None:
+    return None if None in (lat, lng) else f"{lat},{lng}"
 
 
 def _best_deal(slot: TableSlot):
@@ -124,7 +130,7 @@ def solve(req: NightRequest, events: list[EventOption], tables: list[TableOption
                             budget=req.budget_inr, slack=req.budget_inr - total, party_size=req.party_size, travel_km=km, event_km=ev_km, vibe_score=vibe,
                             flags=flags)
                 travel = (ev_km if ev_km is not None else 5) + (km if km is not None else 0)
-                candidates.append(((-complete, travel, -vibe, -plan.slack), plan))
+                candidates.append(((-complete, math.floor(travel), -vibe, travel, -plan.slack), plan))
     if not candidates:
         return PlanResult(no_plan=NoPlan(reason="over_budget",
                                          detail=f"Even the cheapest event plus breakfast is over ₹{req.budget_inr}."))

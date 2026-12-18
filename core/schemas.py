@@ -146,6 +146,7 @@ class TableOption(_M):
     cuisines: list[str] = []
     slots: list[TableSlot]
     sources: list[str]
+    search_origin: str | None = None   # "lat,lng" of the venue it was searched around; None = the request area
 
 
 class DeliveryItem(_M):

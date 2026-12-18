@@ -144,3 +144,23 @@ async def test_groq_request_budget_per_plan():
     llm2 = FakeLLM({"why": ["x"]})
     await plan_night(REQ, FakeMCP(all_responses()), CTX, SETTINGS, BASKET, groq=llm2)
     assert len(llm2.calls) == 1         # keyword hit: no vibe ranking
+
+
+async def test_event_without_coords_also_searches_dinner_near_the_area(monkeypatch):
+    import asyncio
+    from core import planner
+    from core.schemas import SpecialistResult
+    from tests.test_solver import event, table
+    searched = []
+
+    async def fake_finder(server, req, mcp, ctx, cfg, **kw):
+        searched.append((req.area, req.area_lat))
+        return SpecialistResult(server="dineout", options=[table(f"r{len(searched)}")])
+    monkeypatch.setattr(planner, "run_finder", fake_finder)
+
+    async def scenes():
+        return SpecialistResult(server="scenes", options=[event("a"), event("b", lat=None, lng=None)])
+    res = await planner._dinner_near_venues(REQ, asyncio.ensure_future(scenes()), None, CTX, {}, [])
+    assert (REQ.area, REQ.area_lat) in searched and len(searched) == 2
+    origins = {o.restaurant_id: o.search_origin for o in res.options}
+    assert origins["r1"] is not None and None in origins.values()

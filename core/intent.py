@@ -48,10 +48,13 @@ def validate_draft(draft: IntentDraft, raw: str, today: dt.date) -> tuple[NightR
     if problems:
         return None, problems
     name, lat, lng = area
+    window = draft.time_window or TimeWindow()
+    if window.end <= window.start:  # "9pm till 1am": same-day plans only, so run to the end of the day
+        window = TimeWindow(start=window.start, end=dt.time(23, 59))
     return NightRequest(
         raw_prompt=raw, date=draft.date, area=name, area_lat=lat, area_lng=lng,
         party_size=draft.party_size, budget_inr=draft.budget_inr,
-        time_window=draft.time_window or TimeWindow(),
+        time_window=window,
         vibe=draft.vibe, dinner_prefs=draft.dinner_prefs, dessert_prefs=draft.dessert_prefs,
         want_dinner=draft.want_dinner, want_dessert=draft.want_dessert,
     ), {}

@@ -13,7 +13,7 @@ from core.finders import run_finder
 from core.mcp_clients import SwiggyMCP
 from core.narrator import narrate
 from core.schemas import NightRequest, PlanResult, SpecialistResult
-from core.solver import solve
+from core.solver import origin_key, solve
 
 MAX_DINNER_VENUES = 2
 DEFAULT_MAX_CONCURRENT = 4
@@ -44,20 +44,23 @@ async def _safe(server: str, coro, notes: list[str]) -> SpecialistResult:
 
 async def _dinner_near_venues(req: NightRequest, scenes_task, mcp, ctx, cfg, notes) -> SpecialistResult:
     events = (await scenes_task).options
-    venues: list[tuple[str, float, float]] = []
+    venues: list[tuple[str, float, float, str | None]] = []
     for e in events:
         if e.lat is not None and e.lng is not None and (e.lat, e.lng) not in [(v[1], v[2]) for v in venues]:
-            venues.append((e.area or e.venue, e.lat, e.lng))
-    venues = venues[:MAX_DINNER_VENUES] or [(req.area, req.area_lat, req.area_lng)]
+            venues.append((e.area or e.venue, e.lat, e.lng, origin_key(e.lat, e.lng)))
+    venues = venues[:MAX_DINNER_VENUES]
+    if not venues or any(e.lat is None or e.lng is None for e in events):
+        # no venue coordinates for some event: also search the request area, where the solver's fallback measures from
+        venues.append((req.area, req.area_lat, req.area_lng, None))
     # Search where the venue is: its locality (Dineout's documented area query) at its coordinates
     runs = await asyncio.gather(*(_safe("dineout", run_finder("dineout", req.model_copy(update={
-        "area": area, "area_lat": lat, "area_lng": lng}), mcp, ctx, cfg), notes) for area, lat, lng in venues))
+        "area": area, "area_lat": lat, "area_lng": lng}), mcp, ctx, cfg), notes) for area, lat, lng, _ in venues))
     seen, options = set(), []
-    for r in runs:
+    for r, (*_, origin) in zip(runs, venues):
         for o in r.options:
             if o.restaurant_id not in seen:
                 seen.add(o.restaurant_id)
-                options.append(o)
+                options.append(o.model_copy(update={"search_origin": origin}))
     return SpecialistResult(server="dineout", options=options, tool_calls=sum(r.tool_calls for r in runs))
 
 

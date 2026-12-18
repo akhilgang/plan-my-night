@@ -147,6 +147,7 @@ class GroqClient:
     key_env = "GROQ_API_KEY"
     default_base = GROQ_BASE
     max_tokens_field = "max_completion_tokens"
+    json_timeout_s = 15.0   # per model in complete_json: a hung provider must not stall a plan
 
     def __init__(self, api_key: str | None = None, *, base_url: str | None = None, max_wait_s: float = 90,
                  max_retries: int = 6, http: httpx.AsyncClient | None = None):
@@ -201,8 +202,9 @@ class GroqClient:
             body = {"model": model, self.max_tokens_field: max_tokens, "response_format": {"type": "json_object"},
                     "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
             try:
-                r = await self.http.post(self.base_url + "/chat/completions", json=body, headers=self._headers)
-            except httpx.HTTPError as e:
+                r = await asyncio.wait_for(self.http.post(self.base_url + "/chat/completions", json=body,
+                                                          headers=self._headers), self.json_timeout_s)
+            except (httpx.HTTPError, asyncio.TimeoutError) as e:
                 last = f"{model}: {type(e).__name__}"
                 continue
             self.stats.requests += 1

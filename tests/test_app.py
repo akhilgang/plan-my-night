@@ -87,3 +87,36 @@ def test_sample_night_runs_offline():
     assert not at.exception
     t = text(at)
     assert "Powered by Instamart" in t and "Plan 1" in t
+
+
+def test_cancelled_session_shows_friendly_error(fakes, monkeypatch):
+    import asyncio
+
+    async def cancelled(*a, **k):
+        raise asyncio.CancelledError("Cancelled via cancel scope")
+    monkeypatch.setattr(planner, "run_plan", cancelled)
+    at = AppTest.from_file(APP, default_timeout=10).run()
+    at.text_input(key="sentence").input("Date night Saturday in Indiranagar").run()
+    at.button(key="go").click().run()
+    assert not at.exception
+    assert any("rate-limiting" in e.value for e in at.error)
+
+
+def test_form_keeps_no_dinner_and_time_window(fakes, monkeypatch):
+    from core.schemas import TimeWindow
+
+    async def parse(text, today, client, models):
+        return None, IntentDraft(area="Indiranagar", party_size=2, want_dinner=False,
+                                 time_window=TimeWindow(start=dt.time(21), end=dt.time(23, 30))), {"budget_inr": "missing"}
+    monkeypatch.setattr(intent, "parse_sentence", parse)
+    at = AppTest.from_file(APP, default_timeout=10).run()
+    at.text_input(key="sentence").input("just a show after 9pm, no dinner").run()
+    at.button(key="go").click().run()
+    assert at.checkbox(key="f_want_dinner").value is False and at.checkbox(key="f_want_dessert").value is True
+    assert at.time_input(key="f_start").value == dt.time(21)
+    at.number_input(key="f_budget").set_value(3000)
+    at.date_input(key="f_date").set_value(dt.date.today() + dt.timedelta(days=1))
+    at.button(key="f_submit").click().run()
+    r = fakes["run"]
+    assert not r.want_dinner and r.want_dessert
+    assert (r.time_window.start, r.time_window.end) == (dt.time(21), dt.time(23, 30))

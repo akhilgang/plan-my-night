@@ -86,3 +86,13 @@ async def test_parse_sentence_bad_types_become_problems():
 async def test_parse_sentence_no_client():
     req, draft, problems = await parse_sentence("x", TODAY, None, MODELS)
     assert req is None and draft == IntentDraft() and problems == {"_": "llm_unavailable"}
+
+
+def test_window_past_midnight_ends_at_end_of_day():
+    import datetime as _dt
+    from core.schemas import TimeWindow
+    today = _dt.date(2026, 12, 18)
+    d = IntentDraft(area="Indiranagar", date=today, party_size=2, budget_inr=2000,
+                    time_window=TimeWindow(start=_dt.time(21), end=_dt.time(1)))
+    r, problems = validate_draft(d, "9pm till 1am", today)
+    assert problems == {} and r.time_window.start == _dt.time(21) and r.time_window.end == _dt.time(23, 59)

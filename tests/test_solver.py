@@ -214,3 +214,22 @@ def test_closer_event_ranks_first():
     res = solve(events=[far_ev, event("near")], tables=[t_far, t_near])
     assert [p.event.id for p in res.plans] == ["near", "far"]
     assert res.plans[1].event_km == pytest.approx(5.0, abs=0.1) and res.plans[1].travel_km == 0
+
+
+# ----------------------------------------------------------------------------- review fixes
+
+def test_event_without_coords_ignores_tables_found_near_another_venue():
+    ev = event(lat=None, lng=None)
+    other = table("other", lat=None, lng=None, dist_area=0.8).model_copy(update={"search_origin": "12.93,77.62"})
+    res = solve(events=[ev], tables=[other])
+    assert res.plans[0].table is None and "no table fits" in res.plans[0].flags
+    near_area = table("area", lat=None, lng=None, dist_area=0.8)
+    res = solve(events=[ev], tables=[near_area])
+    assert res.plans[0].table.restaurant_id == "area" and "distance estimated" in res.plans[0].flags
+
+
+def test_vibe_beats_a_small_travel_difference():
+    t = table(lat=VENUE[0], lng=VENUE[1])
+    near_jazz, comedy = event("j", title="Jazz"), event("c", title="Comedy Club", lat=VENUE[0] + 0.0027)
+    res = solve(events=[near_jazz, comedy], tables=[t])
+    assert res.plans[0].event.id == "c"

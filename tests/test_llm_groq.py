@@ -205,3 +205,18 @@ def test_optional_groq_none_without_key(monkeypatch):
 async def test_complete_json_bad_json_moves_to_next_model():
     c = mock_client([(200, chat(""), {}), (200, chat('{"c": 3}'), {})], [])
     assert await c.complete_json(["m1", "m2"], "s", "u") == {"c": 3}
+
+
+async def test_complete_json_times_out_a_hung_model():
+    import asyncio as _a
+    calls = []
+
+    async def handler(req):
+        calls.append(json.loads(req.content)["model"])
+        if len(calls) == 1:
+            await _a.sleep(5)
+        return httpx.Response(200, json=chat('{"ok": 1}'))
+    c = llm.GroqClient(api_key="t", http=httpx.AsyncClient(transport=httpx.MockTransport(handler)))
+    c.json_timeout_s = 0.05
+    assert await c.complete_json(["slow", "fast"], "s", "u") == {"ok": 1}
+    assert calls == ["slow", "fast"]
