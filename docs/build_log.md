@@ -95,3 +95,36 @@ Things that broke and how I fixed them:
   `get_addresses` returns an opaque stub, so no personal data reaches the LLM provider.
 - The "Swiggy" cloud environment got archived, so a new `plan-my-night` environment allows
   `mcp.swiggy.com` + `api.groq.com`.
+
+## Agents measured, then dropped: the rule-based planner (2026-12-18)
+
+What the free LLM tiers actually did (details in `docs/results.md`):
+- **Groq free tier, 63-tool baseline:** HTTP 413 on all 10 prompts before a single tool call. Every free chat
+  model is capped at 8,000 tokens/minute; one request with all tool definitions is ~26k tokens.
+- **Groq, Phase 2 specialists:** 4 of 12 samples passed. Groq validates tool-call arguments server-side and
+  returns HTTP 400 `tool_use_failed` instead of the call, so the loop can't feed the error back:
+  `search_menu`'s `anyOf` still required the injected `addressId`/coordinates, and Dineout got `sortKey: null`.
+  Instamart requests (~11k tokens) were over the per-minute cap.
+- **OpenRouter free, Nemotron 3 Ultra:** the baseline ran (clean calls, no hallucinated ids) but 0 of 3
+  prompts finished in 15 rounds, and the key's 50 free requests/day ran out on prompt 2.
+
+So the main path became deterministic: four finders run fixed sequences of Swiggy read tools and pick IDs by
+rule into the same Selection models the agents submitted; `core/hydrate.py` still builds every option from
+recorded tool results. A pure solver (`core/solver.py`, 100 % covered) does time, distance and budget. Groq
+stays only for one-shot JSON text jobs with code fallbacks: reading the sentence (form otherwise), the "why"
+lines (template otherwise; rejected if they contain a number that isn't in the plan) and, when no event name
+matches the interests, ranking event names. ≤ 3 Groq requests per plan; zero required.
+
+Things that broke on the way:
+- **Scenes events are city-wide.** The first live plan's venue was 5.4 km from Indiranagar, and Dineout had
+  been searched around the area, so "dinner within 2 km of the venue" never held. Dineout now starts when
+  Scenes finishes and searches each top venue by its locality (Scenes' `area`) at the venue's coordinates —
+  Dineout's search is text matching, not nearest-first, so the query has to name the place.
+- **Swiggy's gateway rate-limits without headers.** After a few debugging runs every call, including the
+  session handshake, got 429 with no `Retry-After`. All planner calls now go through a 4-in-flight throttle
+  (the rate-limits doc asks for reasonable concurrency), Dineout opens 3 restaurants per venue, and the CLI
+  prints one line instead of a traceback.
+- **Groq JSON mode sometimes returns empty content** on gpt-oss (reasoning tokens use up the budget). The
+  JSON helper moves to the next free model on 413/429/5xx or non-JSON instead of failing.
+- **Dinner slots without a deal were dropped** by the old hydrator, leaving restaurants with no slots. A deal
+  is now preferred, not required.
