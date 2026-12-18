@@ -207,3 +207,50 @@ class SpecialistResult(_M):
     input_tokens: int = 0
     output_tokens: int = 0
     latency_ms: float = 0
+
+
+# --------------------------------------------------------------------------- plans (solver output)
+
+
+class TimelineItem(_M):
+    kind: Literal["event", "dinner", "dessert", "breakfast"]
+    start: dt.datetime
+    end: dt.datetime | None = None
+    title: str
+    server: Literal["scenes", "dineout", "food", "instamart"]
+
+
+class CostLine(_M):
+    server: Literal["scenes", "dineout", "food", "instamart"]
+    label: str
+    amount: int
+    estimate: bool = False
+    sources: list[str]
+
+
+class Plan(_M):
+    event: EventOption
+    table: TableOption | None = None
+    slot: TableSlot | None = None
+    dessert: DeliveryOption | None = None
+    basket: MorningBasket
+    timeline: list[TimelineItem]
+    costs: list[CostLine]
+    total: int
+    budget: int
+    slack: int
+    travel_km: float | None = None
+    vibe_score: float = 0.0
+    flags: list[str] = []
+    why: str = ""
+
+
+class NoPlan(_M):
+    reason: Literal["no_events", "no_tables", "sold_out", "over_budget", "no_basket"]
+    detail: str
+
+
+class PlanResult(_M):
+    plans: list[Plan] = []
+    no_plan: NoPlan | None = None
+    notes: list[str] = []
