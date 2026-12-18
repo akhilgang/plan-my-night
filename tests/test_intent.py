@@ -35,3 +35,54 @@ def test_validate_draft_date_window_edges():
     assert validate_draft(IntentDraft(date=TODAY + dt.timedelta(days=14), **ok), "", TODAY)[1] == {}
     assert "date" in validate_draft(IntentDraft(date=TODAY - dt.timedelta(days=1), **ok), "", TODAY)[1]
     assert "party_size" in validate_draft(IntentDraft(date=TODAY, area="HSR", party_size=11, budget_inr=1), "", TODAY)[1]
+
+
+# ----------------------------------------------------------------------------- parse_sentence (Groq, mocked)
+
+import json  # noqa: E402
+
+import httpx  # noqa: E402
+
+from core import llm  # noqa: E402
+from core.intent import parse_sentence  # noqa: E402
+
+MODELS = ["m1"]
+
+
+def groq_returning(payload, seen=None):
+    def handler(req):
+        if seen is not None:
+            seen.append(json.loads(req.content))
+        return httpx.Response(200, json={"choices": [{"message": {"content": json.dumps(payload)}}],
+                                         "usage": {"prompt_tokens": 1, "completion_tokens": 1}})
+    return llm.GroqClient(api_key="t", http=httpx.AsyncClient(transport=httpx.MockTransport(handler)))
+
+
+async def test_parse_sentence_valid():
+    seen = []
+    c = groq_returning({"area": "indiranagar", "date": "2026-12-19", "party_size": 2, "budget_inr": 2500,
+                        "vibe": ["stand-up comedy"], "surprise": "ignored"}, seen)
+    req, draft, problems = await parse_sentence("Date night Saturday...", TODAY, c, MODELS)
+    assert problems == {}
+    assert req.area == "Indiranagar" and req.vibe == ["stand-up comedy"] and req.raw_prompt == "Date night Saturday..."
+    sys_prompt = seen[0]["messages"][0]["content"]
+    assert "2026-12-18" in sys_prompt and "Friday" in sys_prompt and "HSR Layout" in sys_prompt
+
+
+async def test_parse_sentence_partial_prefills_form():
+    c = groq_returning({"area": "indiranagar", "date": "2026-12-19", "party_size": 2})
+    req, draft, problems = await parse_sentence("x", TODAY, c, MODELS)
+    assert req is None and draft.area == "indiranagar" and draft.party_size == 2
+    assert set(problems) == {"budget_inr"}
+
+
+async def test_parse_sentence_bad_types_become_problems():
+    c = groq_returning({"area": "HSR", "date": "next saturday", "party_size": "two", "budget_inr": 900})
+    req, draft, problems = await parse_sentence("x", TODAY, c, MODELS)
+    assert req is None and draft.area == "HSR" and draft.budget_inr == 900
+    assert {"date", "party_size"} <= set(problems)
+
+
+async def test_parse_sentence_no_client():
+    req, draft, problems = await parse_sentence("x", TODAY, None, MODELS)
+    assert req is None and draft == IntentDraft() and problems == {"_": "llm_unavailable"}

@@ -16,6 +16,7 @@ from __future__ import annotations
 import asyncio
 import copy
 import json
+import logging
 import os
 import time
 from dataclasses import dataclass, field
@@ -23,6 +24,8 @@ from types import SimpleNamespace as NS
 from typing import Any
 
 import httpx
+
+log = logging.getLogger(__name__)
 
 GROQ_BASE = "https://api.groq.com/openai/v1"
 OPENROUTER_BASE = "https://openrouter.ai/api/v1"
@@ -125,6 +128,10 @@ class RateLimited(RuntimeError):
     pass
 
 
+class LLMUnavailable(RuntimeError):
+    """No usable LLM answer (no key, every model limited, error, or non-JSON). Callers fall back to code."""
+
+
 @dataclass
 class GroqStats:
     requests: int = 0
@@ -186,6 +193,35 @@ class GroqClient:
                 raise RuntimeError(f"{self.label} HTTP {r.status_code}: {r.text[:400]}")
             return r.json()
         raise RateLimited(f"{self.label} still failing after {self.max_retries} retries: HTTP {r.status_code} {r.text[:200]}")
+
+    async def complete_json(self, models: list[str], system: str, user: str, max_tokens: int = 800) -> dict:
+        """One plain JSON completion (no tools). Tries each model once; 413/429/5xx move to the next."""
+        last = "no models"
+        for model in models:
+            body = {"model": model, self.max_tokens_field: max_tokens, "response_format": {"type": "json_object"},
+                    "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+            try:
+                r = await self.http.post(self.base_url + "/chat/completions", json=body, headers=self._headers)
+            except httpx.HTTPError as e:
+                last = f"{model}: {type(e).__name__}"
+                continue
+            self.stats.requests += 1
+            if r.status_code in (413, 429) or r.status_code >= 500:
+                last = f"{model}: HTTP {r.status_code}"
+                continue
+            if r.status_code >= 400:
+                raise LLMUnavailable(f"{self.label} HTTP {r.status_code}: {r.text[:200]}")
+            try:
+                choice = r.json()["choices"][0]
+                out = json.loads(choice["message"]["content"] or "")
+            except (ValueError, KeyError, IndexError, TypeError) as e:
+                last = f"{model}: non-JSON ({type(e).__name__}, finish={locals().get('choice', {}).get('finish_reason')})"
+                continue
+            if not isinstance(out, dict):
+                last = f"{model}: returned {type(out).__name__}, not an object"
+                continue
+            return out
+        raise LLMUnavailable(f"{self.label}: every model unavailable ({last})")
 
     async def list_models(self) -> list[dict]:
         r = await self.http.get(self.base_url + "/models", headers=self._headers)
@@ -250,6 +286,11 @@ def _duration(v: str) -> float | None:
 
 
 # ----------------------------------------------------------------------------- factory
+
+
+def optional_groq() -> GroqClient | None:
+    """The planner's text helper: None when no GROQ_API_KEY, so callers use their code fallback."""
+    return GroqClient() if os.environ.get("GROQ_API_KEY") else None
 
 
 def make_client(settings: dict):

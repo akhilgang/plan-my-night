@@ -3,10 +3,12 @@
 from __future__ import annotations
 
 import datetime as dt
+import logging
 
-from pydantic import BaseModel, ConfigDict
+from pydantic import BaseModel, ConfigDict, ValidationError
 
-from core.areas import resolve_area
+from core.areas import AREAS, resolve_area
+from core.llm import LLMUnavailable
 from core.schemas import NightRequest, TimeWindow
 
 MAX_DAYS_AHEAD = 14
@@ -53,3 +55,43 @@ def validate_draft(draft: IntentDraft, raw: str, today: dt.date) -> tuple[NightR
         vibe=draft.vibe, dinner_prefs=draft.dinner_prefs, dessert_prefs=draft.dessert_prefs,
         want_dinner=draft.want_dinner, want_dessert=draft.want_dessert,
     ), {}
+
+
+_SYSTEM = """You turn one sentence about an evening out in Bengaluru into JSON. Today is {today} ({weekday}).
+Relative days ("Saturday", "tomorrow") mean the next occurrence, including today.
+Known areas: {areas}. Use the user's words for the area; code matches spellings.
+Return a JSON object with only the keys the user actually gave:
+  area (string), date (YYYY-MM-DD), party_size (integer), budget_inr (integer, total for the evening),
+  time_window ({{"start": "HH:MM", "end": "HH:MM"}}), vibe (list of event interests),
+  dinner_prefs (list of cuisines or dining styles), dessert_prefs (list), want_dinner (bool), want_dessert (bool).
+Omit anything the user didn't say. Never guess a budget or party size."""
+
+
+def _draft_from(data: dict) -> tuple[IntentDraft, dict[str, str]]:
+    """Keep every field that validates on its own; the rest become problems for the form."""
+    good, problems = {}, {}
+    for k, v in data.items():
+        if k not in IntentDraft.model_fields or v is None:
+            continue
+        try:
+            IntentDraft.model_validate({k: v})
+            good[k] = v
+        except ValidationError:
+            problems[k] = f"couldn't read {v!r}"
+    return IntentDraft.model_validate(good), problems
+
+
+async def parse_sentence(text: str, today: dt.date, client, models: list[str]
+                         ) -> tuple[NightRequest | None, IntentDraft, dict[str, str]]:
+    if client is None:
+        return None, IntentDraft(), {"_": "llm_unavailable"}
+    system = _SYSTEM.format(today=today.isoformat(), weekday=today.strftime("%A"), areas=", ".join(AREAS))
+    try:
+        data = await client.complete_json(models, system, text, max_tokens=1000)
+    except LLMUnavailable as e:
+        logging.getLogger(__name__).warning("sentence parsing unavailable: %s", e)
+        return None, IntentDraft(), {"_": "llm_unavailable"}
+    draft, bad = _draft_from(data)
+    req, problems = validate_draft(draft, text, today)
+    problems = {**problems, **bad}
+    return (req if not problems else None), draft, problems
