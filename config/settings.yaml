@@ -1,5 +1,12 @@
-# LLM provider: anthropic | groq   (groq = free tier, OpenAI-compatible, key in GROQ_API_KEY)
-provider: groq
+# LLM provider: anthropic | groq | openrouter   (OpenAI-compatible; keys in GROQ_API_KEY / OPENROUTER_API_KEY)
+provider: openrouter
+
+models_openrouter:   # free variant: 1M context, tools supported
+  orchestrator: nvidia/nemotron-3-ultra-550b-a55b:free
+  narrator: nvidia/nemotron-3-ultra-550b-a55b:free
+  specialist: nvidia/nemotron-3-ultra-550b-a55b:free
+  intent: nvidia/nemotron-3-ultra-550b-a55b:free
+  baseline: nvidia/nemotron-3-ultra-550b-a55b:free
 
 models_groq:
   orchestrator: openai/gpt-oss-120b

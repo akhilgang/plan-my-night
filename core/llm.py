@@ -25,6 +25,7 @@ from typing import Any
 import httpx
 
 GROQ_BASE = "https://api.groq.com/openai/v1"
+OPENROUTER_BASE = "https://openrouter.ai/api/v1"
 
 
 # ----------------------------------------------------------------------------- schema helpers
@@ -135,13 +136,18 @@ class GroqStats:
 class GroqClient:
     """Async, Anthropic-shaped facade over Groq chat completions."""
 
-    def __init__(self, api_key: str | None = None, *, base_url: str = GROQ_BASE, max_wait_s: float = 90,
+    label = "Groq"
+    key_env = "GROQ_API_KEY"
+    default_base = GROQ_BASE
+    max_tokens_field = "max_completion_tokens"
+
+    def __init__(self, api_key: str | None = None, *, base_url: str | None = None, max_wait_s: float = 90,
                  max_retries: int = 6, http: httpx.AsyncClient | None = None):
-        key = api_key or os.environ.get("GROQ_API_KEY")
+        key = api_key or os.environ.get(self.key_env)
         if not key:
-            raise RuntimeError("GROQ_API_KEY is not set (add it in the cloud environment's settings).")
+            raise RuntimeError(f"{self.key_env} is not set (add it in the cloud environment's settings).")
         self._headers = {"Authorization": f"Bearer {key}"}
-        self.base_url = base_url
+        self.base_url = base_url or self.default_base
         self.max_wait_s = max_wait_s
         self.max_retries = max_retries
         self.http = http or httpx.AsyncClient(timeout=httpx.Timeout(60, read=120))
@@ -152,7 +158,7 @@ class GroqClient:
                      tools: list[dict] | None = None, max_tokens: int = 4096, tool_choice: dict | None = None,
                      output_config: dict | None = None, **_ignored) -> NS:
         body: dict[str, Any] = {"model": model, "messages": to_openai_messages(system, messages),
-                                "max_completion_tokens": max_tokens}
+                                self.max_tokens_field: max_tokens}
         if tools:
             body["tools"] = to_openai_tools(tools)
             body["tool_choice"] = "auto" if not tool_choice or tool_choice.get("type") == "auto" else "required"
@@ -171,15 +177,15 @@ class GroqClient:
                     break
                 wait = _retry_after(r, attempt)
                 if wait > self.max_wait_s:
-                    raise RateLimited(f"Groq {r.status_code}: wait {wait:.0f}s exceeds cap; {r.text[:200]}")
+                    raise RateLimited(f"{self.label} {r.status_code}: wait {wait:.0f}s exceeds cap; {r.text[:200]}")
                 self.stats.rate_limit_waits += 1
                 self.stats.waited_s += wait
                 await asyncio.sleep(wait)
                 continue
             if r.status_code >= 400:
-                raise RuntimeError(f"Groq HTTP {r.status_code}: {r.text[:400]}")
+                raise RuntimeError(f"{self.label} HTTP {r.status_code}: {r.text[:400]}")
             return r.json()
-        raise RateLimited(f"Groq still failing after {self.max_retries} retries: HTTP {r.status_code} {r.text[:200]}")
+        raise RateLimited(f"{self.label} still failing after {self.max_retries} retries: HTTP {r.status_code} {r.text[:200]}")
 
     async def list_models(self) -> list[dict]:
         r = await self.http.get(self.base_url + "/models", headers=self._headers)
@@ -197,6 +203,15 @@ class GroqClient:
 
     async def aclose(self) -> None:
         await self.http.aclose()
+
+
+class OpenRouterClient(GroqClient):
+    """Same facade on OpenRouter's OpenAI-compatible API (https://openrouter.ai/api/v1)."""
+
+    label = "OpenRouter"
+    key_env = "OPENROUTER_API_KEY"
+    default_base = OPENROUTER_BASE
+    max_tokens_field = "max_tokens"
 
 
 def _retry_after(r: httpx.Response, attempt: int) -> float:
@@ -238,10 +253,12 @@ def _duration(v: str) -> float | None:
 
 
 def make_client(settings: dict):
-    """settings.yaml -> client. provider: anthropic | groq."""
+    """settings.yaml -> client. provider: anthropic | groq | openrouter."""
     provider = settings.get("provider", "anthropic")
     if provider == "groq":
         return GroqClient()
+    if provider == "openrouter":
+        return OpenRouterClient()
     import anthropic
     return anthropic.AsyncAnthropic()
 
