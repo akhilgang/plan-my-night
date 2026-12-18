@@ -9,6 +9,7 @@ import asyncio
 import datetime as dt
 import os
 import sys
+from html import escape
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -21,26 +22,26 @@ from dotenv import load_dotenv  # noqa: E402
 
 load_dotenv()
 
-from core import intent, planner  # noqa: E402
+from app.ui import CSS, HOW_IT_WORKS, cost_bar_html, flags_html, pills_html, stops_html, timeline_html  # noqa: E402
+from core import demo, intent, planner  # noqa: E402
 from core.areas import AREAS, resolve_area  # noqa: E402
 from core.llm import optional_groq  # noqa: E402
 from core.schemas import Plan, PlanResult  # noqa: E402
 
 SETTINGS = yaml.safe_load((ROOT / "config" / "settings.yaml").read_text())
 BASKET = yaml.safe_load((ROOT / "config" / "morning_basket.yaml").read_text())
-BADGE = {"food": "Powered by Swiggy", "dineout": "Powered by Dineout", "instamart": "Powered by Instamart", "scenes": ""}
-COLOR = {"scenes": "#7B61FF", "dineout": "#E2557B", "food": "#FC8019", "instamart": "#2BB673"}
-LABEL = {"scenes": "Event", "dineout": "Dinner", "food": "Dessert", "instamart": "Breakfast"}
+EXAMPLES = [
+    "Date night Saturday in Indiranagar, 2 people, ₹2,500, stand-up comedy",
+    "Friday night out in Koramangala for 4, ₹6,000, live music and North Indian food",
+    "Quiet Sunday for 2 in Indiranagar under ₹1,800, Italian dinner, something sweet later",
+]
 
 st.set_page_config(page_title="Plan My Night", page_icon="🌙", layout="wide")
+st.markdown(CSS, unsafe_allow_html=True)
 
 
 def today_ist() -> dt.date:
     return dt.datetime.now(ZoneInfo("Asia/Kolkata")).date()
-
-
-def clock(t: dt.datetime) -> str:
-    return t.strftime("%I:%M %p").lstrip("0")
 
 
 def run(req) -> None:
@@ -48,52 +49,69 @@ def run(req) -> None:
         try:
             st.session_state.result = asyncio.run(planner.run_plan(req, SETTINGS, BASKET, groq=optional_groq()))
             st.session_state.req = req
+            st.session_state.is_sample = False
             st.session_state.pop("form_draft", None)
         except Exception as e:  # session start / transport
             st.session_state.result = None
             st.error(planner.friendly_error(e))
 
 
-def cost_bar(p: Plan) -> str:
-    by: dict[str, int] = {}
-    for c in p.costs:
-        by[c.server] = by.get(c.server, 0) + c.amount
-    segs = "".join(f'<div title="{LABEL[s]} ₹{v:,}" style="width:{100 * v / max(p.budget, 1):.1f}%;'
-                   f'background:{COLOR[s]};height:100%"></div>' for s, v in by.items())
-    legend = " · ".join(f'<span style="color:{COLOR[s]}">■</span> {LABEL[s]} ₹{v:,}' for s, v in by.items())
-    return (f'<div style="display:flex;height:12px;border-radius:6px;overflow:hidden;background:#eee">{segs}</div>'
-            f'<div style="font-size:0.8em;margin-top:4px">{legend}</div>')
+def basket_lines(p: Plan) -> list[str]:
+    b = p.basket
+    out = []
+    for label, cat in [("Yogurt", b.yogurt), *[("Fruit", f) for f in b.fruits], ("Dark chocolate", b.dark_chocolate)]:
+        if cat.chosen:
+            out.append(f"{label}: {cat.chosen.name} × {cat.chosen.quantity} · ₹{cat.chosen.unit_price * cat.chosen.quantity:,}")
+        else:
+            out.append(f"{label}: {cat.note or 'not in stock'}")
+    if b.top_up_note:
+        out.append(b.top_up_note)
+    return out
 
 
 def card(i: int, p: Plan) -> None:
     with st.container(border=True):
-        st.markdown(f"#### Plan {i}: {p.event.title}")
-        st.markdown(f"_{p.why}_")
-        st.markdown(cost_bar(p), unsafe_allow_html=True)
-        st.markdown(f"**₹{p.total:,}** of ₹{p.budget:,} · ₹{p.slack:,} left")
-        for t in p.timeline:
-            when = f"Tomorrow {clock(t.start)}" if t.kind == "breakfast" else clock(t.start)
-            st.markdown(f"**{when}** · {LABEL[t.server]}: {t.title}")
-            if BADGE[t.server]:
-                st.caption(BADGE[t.server])
-        with st.expander("Costs"):
-            for c in p.costs:
-                st.markdown(f"₹{c.amount:,}{' (estimate)' if c.estimate else ''} · {c.label}")
-        if p.basket and not p.basket.meets_min_order:
-            st.caption(p.basket.top_up_note or "Basket is below Instamart's minimum order.")
+        st.markdown(f'<span class="rank">{"Best match" if i == 1 else f"Option {i}"}</span>', unsafe_allow_html=True)
+        title = p.event.title if len(p.event.title) <= 60 else p.event.title[:57].rstrip() + "…"
+        st.markdown(f"#### Plan {i}: {title}")
+        st.markdown(f'<div class="why">{escape(p.why)}</div>', unsafe_allow_html=True)
+        st.markdown(timeline_html(p), unsafe_allow_html=True)
+        st.markdown(stops_html(p), unsafe_allow_html=True)
+        st.markdown(f"**₹{p.total:,}** of ₹{p.budget:,}")
+        st.markdown(cost_bar_html(p), unsafe_allow_html=True)
         if p.flags:
-            st.caption("⚑ " + ", ".join(p.flags))
+            st.markdown(flags_html(p), unsafe_allow_html=True)
+        with st.expander("Cost breakdown"):
+            for c in p.costs:
+                st.markdown(f"₹{c.amount:,}{' *(estimate)*' if c.estimate else ''} · {c.label}")
+            st.caption("Dinner food and delivery fees are estimates until booking or checkout.")
+        with st.expander("Breakfast basket"):
+            for line in basket_lines(p):
+                st.markdown(f"- {line}")
+            st.caption("Powered by Instamart · ready to order at "
+                       f"{p.basket.delivery_window.start.strftime('%I:%M %p').lstrip('0')}, not scheduled")
 
 
 def show(res: PlanResult) -> None:
+    req = st.session_state.get("req")
+    if req is not None:
+        st.markdown(pills_html(req), unsafe_allow_html=True)
+    if st.session_state.get("is_sample"):
+        st.caption("Sample night: recorded Swiggy data for Sun 20 Dec 2026, no live calls.")
     if res.no_plan:
         st.error(f"No plan fits: {res.no_plan.detail}")
-    cols = st.columns(max(1, len(res.plans)))
+    n = len(res.plans)
+    cols = st.columns([1] * n + ([3 - n] if n < 3 else []) if n else [1])   # one plan gets two-thirds, not a sliver
+    if n == 1:
+        cols = st.columns([2, 1])
     for i, (col, p) in enumerate(zip(cols, res.plans), 1):
         with col:
             card(i, p)
+    if n == 1:
+        with cols[1]:
+            st.markdown(HOW_IT_WORKS, unsafe_allow_html=True)
     if res.notes:
-        with st.expander("What didn't work"):
+        with st.expander("What didn't work this time"):
             for n in res.notes:
                 st.caption(n)
 
@@ -107,15 +125,16 @@ def form(draft: intent.IntentDraft, problems: dict[str, str]) -> None:
     names = list(AREAS)
     hit = resolve_area(draft.area or "")
     with st.form("details"):
-        area = st.selectbox("Area", names, index=names.index(hit[0]) if hit else 0, key="f_area")
-        date = st.date_input("Date", value=draft.date or today_ist(), key="f_date")
-        party = st.number_input("People", 1, 10, value=draft.party_size or 2, key="f_party")
-        budget = st.number_input("Budget for the evening (₹)", 0, 100000, value=draft.budget_inr or 0, step=100,
-                                 key="f_budget")
-        vibe = st.text_input("What kind of event?", ", ".join(draft.vibe), key="f_vibe")
-        dinner = st.text_input("Dinner preferences", ", ".join(draft.dinner_prefs), key="f_dinner")
-        dessert = st.text_input("Dessert preferences", ", ".join(draft.dessert_prefs), key="f_dessert")
-        if st.form_submit_button("Plan my night", key="f_submit"):
+        c1, c2, c3, c4 = st.columns(4)
+        area = c1.selectbox("Area", names, index=names.index(hit[0]) if hit else 0, key="f_area")
+        date = c2.date_input("Date", value=draft.date or today_ist(), key="f_date")
+        party = c3.number_input("People", 1, 10, value=draft.party_size or 2, key="f_party")
+        budget = c4.number_input("Budget (₹)", 0, 100000, value=draft.budget_inr or 0, step=100, key="f_budget")
+        c5, c6, c7 = st.columns(3)
+        vibe = c5.text_input("What kind of event?", ", ".join(draft.vibe), key="f_vibe")
+        dinner = c6.text_input("Dinner preferences", ", ".join(draft.dinner_prefs), key="f_dinner")
+        dessert = c7.text_input("Dessert preferences", ", ".join(draft.dessert_prefs), key="f_dessert")
+        if st.form_submit_button("Plan my night", key="f_submit", type="primary"):
             split = lambda s: [x.strip() for x in s.split(",") if x.strip()]  # noqa: E731
             d = intent.IntentDraft(area=area, date=date, party_size=int(party), budget_inr=int(budget), vibe=split(vibe),
                                    dinner_prefs=split(dinner), dessert_prefs=split(dessert))
@@ -127,13 +146,19 @@ def form(draft: intent.IntentDraft, problems: dict[str, str]) -> None:
                 run(req)
 
 
-st.title("🌙 Plan My Night")
+st.markdown('<div class="hero"><h1>🌙 Plan My Night</h1><p>An event, dinner nearby, dessert at home and '
+            "tomorrow's breakfast, in one go, within your budget.</p></div>", unsafe_allow_html=True)
 if os.environ.get("DEMO_MODE", "true").lower() != "false":
     st.info("Demo mode: Plan My Night only finds and prices options. Nothing is booked or ordered.")
 
-st.text_input("Describe your evening", placeholder="Date night Saturday in Indiranagar, 2 people, ₹2,500, stand-up comedy",
-              key="sentence")
-if st.button("Plan my night", key="go", type="primary"):
+st.text_input("Describe your evening", placeholder=EXAMPLES[0], key="sentence")
+b1, b2, _ = st.columns([1, 1, 4])
+go = b1.button("Plan my night", key="go", type="primary", use_container_width=True)
+sample = b2.button("Try a sample night", key="sample", use_container_width=True)
+st.caption("Try: " + " · ".join(f"“{e}”" for e in EXAMPLES[1:]) + ". The sample night uses recorded Swiggy data, "
+           "no login needed.")
+
+if go:
     req, draft, problems = asyncio.run(intent.parse_sentence(st.session_state.sentence, today_ist(), optional_groq(),
                                                              SETTINGS.get("groq_text_models", [])))
     st.session_state.result = None
@@ -141,8 +166,16 @@ if st.button("Plan my night", key="go", type="primary"):
         st.session_state.form_draft = (draft, problems)
     else:
         run(req)
+if sample:
+    st.session_state.pop("form_draft", None)
+    st.session_state.req, st.session_state.result = asyncio.run(demo.run_sample(SETTINGS, BASKET, groq=None))
+    st.session_state.is_sample = True
 
 if st.session_state.get("form_draft"):
     form(*st.session_state.form_draft)
 if st.session_state.get("result"):
     show(st.session_state.result)
+
+st.divider()
+st.caption("Powered by Swiggy · Powered by Dineout · Powered by Instamart · Events from Swiggy Scenes. "
+           "Prices, times and slots come from Swiggy's own results.")

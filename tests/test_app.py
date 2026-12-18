@@ -79,3 +79,11 @@ def test_no_plan_message(fakes, monkeypatch):
 def test_demo_mode_banner(fakes):
     at = AppTest.from_file(APP, default_timeout=10).run()
     assert any("demo mode" in i.value.lower() for i in at.info)
+
+
+def test_sample_night_runs_offline():
+    at = AppTest.from_file(APP, default_timeout=20).run()
+    at.button(key="sample").click().run()
+    assert not at.exception
+    t = text(at)
+    assert "Powered by Instamart" in t and "Plan 1" in t

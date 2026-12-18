@@ -17,10 +17,7 @@ REQ = NightRequest(date=dt.date(2026, 12, 20), area="Indiranagar", area_lat=12.9
                    vibe=["brunch"], dessert_prefs=["brownie"])
 
 
-def all_responses(override=None):
-    r = {**scenes_responses(), **dineout_responses(), **food_responses(), **instamart_responses()}
-    r.update(override or {})
-    return r
+from core.demo import all_responses  # noqa: E402
 
 
 async def test_plan_night_end_to_end_fixtures():
