@@ -6,8 +6,11 @@ import asyncio
 import datetime as dt
 import re
 
+import json
+
 from core.finders.base import Caller, keyword_score
 from core.hydrate import from_epoch, from_iso_utc
+from core.llm import LLMUnavailable
 from core.schemas import EventPick, EventSelection, NightRequest
 
 ON_SALE = "ENTITIES_DISCOVERY_STATE_ON_SALE"
@@ -44,10 +47,35 @@ def _start(show: dict) -> dt.datetime | None:
     return from_epoch(show.get("show_time_unix")) or from_iso_utc((show.get("timeRange") or {}).get("startTime"))
 
 
-async def find_events(req: NightRequest, caller: Caller, cfg: dict) -> EventSelection:
+_VIBE_SYSTEM = ("Rank events by how well their names fit what the user wants for an evening out. "
+                'Return JSON {"ranked": [eventId, ...]} best first, using only eventIds from the list; '
+                "leave out events that clearly don't fit.")
+MAX_FOR_LLM = 20
+
+
+async def rank_by_vibe(events: list[dict], vibe: list[str], client, models: list[str]) -> dict[str, float]:
+    """Optional Groq ranking when no event name matches the vibe words. {} when unavailable or unusable."""
+    rows = [{"eventId": str(e["eventId"]), "eventName": e.get("eventName", "")} for e in events[:MAX_FOR_LLM]]
+    known = {r["eventId"] for r in rows}
+    try:
+        out = await client.complete_json(models, _VIBE_SYSTEM, json.dumps({"wants": vibe, "events": rows},
+                                                                          ensure_ascii=False), max_tokens=600)
+    except LLMUnavailable:
+        return {}
+    ranked = out.get("ranked") if isinstance(out, dict) else None
+    if not isinstance(ranked, list):
+        return {}
+    ids = [str(i) for i in ranked if str(i) in known]
+    return {i: 1 - n / len(ids) for n, i in enumerate(dict.fromkeys(ids))}
+
+
+async def find_events(req: NightRequest, caller: Caller, cfg: dict, groq=None, models: list[str] = ()) -> EventSelection:
     data = await caller.call("discover_events", {}) or {}
     rows = [e for e in data.get("events") or [] if e.get("eventId") and _row_may_include(e.get("date", ""), req.date)]
-    rows.sort(key=lambda e: -keyword_score(e.get("eventName", ""), req.vibe))   # stable: Swiggy order breaks ties
+    scores = {str(e["eventId"]): keyword_score(e.get("eventName", ""), req.vibe) for e in rows}
+    if req.vibe and groq is not None and rows and not any(scores.values()):
+        scores = await rank_by_vibe(rows, req.vibe, groq, list(models))
+    rows.sort(key=lambda e: -scores.get(str(e["eventId"]), 0))   # stable: Swiggy order breaks ties
     rows = rows[:MAX_EVENTS_TO_OPEN]
     listings = await asyncio.gather(*(caller.call("list_event_shows", {"eventId": str(e["eventId"])}) for e in rows))
 

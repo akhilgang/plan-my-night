@@ -177,3 +177,48 @@ async def test_find_basket_nothing_in_stock():
 async def test_event_option_carries_locality():
     res = await run_finder("scenes", req(vibe=["brunch"]), FakeMCP(scenes_responses()), CTX, {})
     assert res.options[0].area == "Whitefield"
+
+
+# ----------------------------------------------------------------------------- optional Groq vibe ranking
+
+from core.finders.scenes import rank_by_vibe  # noqa: E402
+from core.llm import LLMUnavailable  # noqa: E402
+
+
+class FakeLLM:
+    def __init__(self, out=None, fail=False):
+        self.out, self.fail, self.calls = out, fail, []
+
+    async def complete_json(self, models, system, user, max_tokens=800):
+        self.calls.append(user)
+        if self.fail:
+            raise LLMUnavailable("down")
+        return self.out
+
+
+ROWS = [{"eventId": "1", "eventName": "Jazz Night"}, {"eventId": "2", "eventName": "Pottery Workshop"},
+        {"eventId": "3", "eventName": "Mini Golf"}]
+
+
+async def test_rank_by_vibe_ignores_invented_ids():
+    llm = FakeLLM({"ranked": ["2", "999", "3"]})
+    scores = await rank_by_vibe(ROWS, ["something hands-on"], llm, ["m"])
+    assert set(scores) == {"2", "3"} and scores["2"] > scores["3"]
+
+
+async def test_rank_by_vibe_unavailable_gives_empty():
+    assert await rank_by_vibe(ROWS, ["x"], FakeLLM(fail=True), ["m"]) == {}
+    assert await rank_by_vibe(ROWS, ["x"], FakeLLM({"ranked": "nope"}), ["m"]) == {}
+
+
+async def test_find_events_uses_llm_only_without_keyword_hits():
+    llm = FakeLLM({"ranked": ["100110671"]})
+    mcp = FakeMCP(scenes_responses())
+    r = req(vibe=["something different"])
+    await find_events(r, Caller(mcp, "scenes", r, CTX), {}, groq=llm, models=["m"])
+    opened = [a["eventId"] for s, n, a in mcp.calls if n == "list_event_shows"]
+    assert opened[0] == "100110671" and len(llm.calls) == 1
+    llm2 = FakeLLM({"ranked": ["100110671"]})
+    r2 = req(vibe=["brunch"])
+    await find_events(r2, Caller(FakeMCP(scenes_responses()), "scenes", r2, CTX), {}, groq=llm2, models=["m"])
+    assert llm2.calls == []

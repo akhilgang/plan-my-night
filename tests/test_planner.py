@@ -136,3 +136,14 @@ async def test_run_plan_opens_session_and_resolves_context(monkeypatch):
     res = await planner.run_plan(REQ, SETTINGS, BASKET, groq=None)
     assert res.plans
     assert any(a.get("addressId") == "A1" for s, n, a in sess.calls if s == "instamart")
+
+
+async def test_groq_request_budget_per_plan():
+    from tests.test_finders import FakeLLM
+    llm = FakeLLM({"ranked": ["100116232"], "why": ["Brunch, then home."]})
+    await plan_night(REQ.model_copy(update={"vibe": ["something different"]}), FakeMCP(all_responses()), CTX,
+                     SETTINGS, BASKET, groq=llm)
+    assert len(llm.calls) == 2          # vibe ranking + why-lines (sentence parsing is the third, outside)
+    llm2 = FakeLLM({"why": ["x"]})
+    await plan_night(REQ, FakeMCP(all_responses()), CTX, SETTINGS, BASKET, groq=llm2)
+    assert len(llm2.calls) == 1         # keyword hit: no vibe ranking

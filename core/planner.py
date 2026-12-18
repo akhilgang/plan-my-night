@@ -69,7 +69,9 @@ async def plan_night(req: NightRequest, mcp, ctx: dict, settings: dict, basket_c
     cfg = settings.get("solver", {})
     mcp = Throttled(mcp, int((settings.get("swiggy") or {}).get("max_concurrent_calls", DEFAULT_MAX_CONCURRENT)))
     notes: list[str] = []
-    scenes = asyncio.ensure_future(_safe("scenes", run_finder("scenes", req, mcp, ctx, cfg), notes))
+    models = settings.get("groq_text_models", [])
+    scenes = asyncio.ensure_future(_safe("scenes", run_finder("scenes", req, mcp, ctx, cfg, groq=groq, models=models),
+                                         notes))
     basket_t = _safe("instamart", run_finder("instamart", req, mcp, ctx, basket_cfg), notes)
     food_t = _safe("food", run_finder("food", req, mcp, ctx, cfg), notes) if req.want_dessert else None
     dine_t = _dinner_near_venues(req, scenes, mcp, ctx, cfg, notes) if req.want_dinner else None
