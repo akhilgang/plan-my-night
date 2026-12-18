@@ -1,0 +1,37 @@
+import datetime as dt
+
+from core.areas import resolve_area
+from core.intent import IntentDraft, validate_draft
+
+TODAY = dt.date(2026, 12, 18)
+
+
+def test_resolve_area_aliases_and_case():
+    assert resolve_area(" indira nagar ")[0] == "Indiranagar"
+    assert resolve_area("HSR")[0] == "HSR Layout"
+    assert resolve_area("koramangala") == ("Koramangala", 12.9352, 77.6245)
+    assert resolve_area("Atlantis") is None
+    assert resolve_area("") is None
+
+
+def test_validate_draft_ok():
+    req, problems = validate_draft(IntentDraft(area="Koramangala", date=dt.date(2026, 12, 19), party_size=2,
+                                               budget_inr=2500, vibe=["comedy"]), "raw", TODAY)
+    assert problems == {}
+    assert req.area == "Koramangala" and req.area_lat == 12.9352 and req.raw_prompt == "raw"
+    assert req.vibe == ["comedy"] and req.want_dinner and req.want_dessert
+
+
+def test_validate_draft_reports_each_problem():
+    req, problems = validate_draft(IntentDraft(area="Atlantis", date=dt.date(2027, 3, 1), party_size=None,
+                                               budget_inr=0), "", TODAY)
+    assert req is None
+    assert set(problems) == {"area", "date", "party_size", "budget_inr"}
+
+
+def test_validate_draft_date_window_edges():
+    ok = dict(area="HSR", party_size=2, budget_inr=1000)
+    assert validate_draft(IntentDraft(date=TODAY, **ok), "", TODAY)[1] == {}
+    assert validate_draft(IntentDraft(date=TODAY + dt.timedelta(days=14), **ok), "", TODAY)[1] == {}
+    assert "date" in validate_draft(IntentDraft(date=TODAY - dt.timedelta(days=1), **ok), "", TODAY)[1]
+    assert "party_size" in validate_draft(IntentDraft(date=TODAY, area="HSR", party_size=11, budget_inr=1), "", TODAY)[1]
