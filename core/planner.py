@@ -8,7 +8,9 @@ from __future__ import annotations
 
 import asyncio
 
+from core.agents.specialists import resolve_context
 from core.finders import run_finder
+from core.mcp_clients import SwiggyMCP
 from core.narrator import narrate
 from core.schemas import NightRequest, PlanResult, SpecialistResult
 from core.solver import solve
@@ -79,6 +81,13 @@ async def plan_night(req: NightRequest, mcp, ctx: dict, settings: dict, basket_c
     if result.plans:
         await narrate(result.plans, groq, settings.get("groq_text_models", []))
     return result
+
+
+async def run_plan(req: NightRequest, settings: dict, basket_cfg: dict, groq=None) -> PlanResult:
+    """One Swiggy session (domains initialised one at a time, address resolved once), then plan_night."""
+    async with SwiggyMCP() as mcp:
+        ctx = await resolve_context(mcp)
+        return await plan_night(req, mcp, ctx, settings, basket_cfg, groq=groq)
 
 
 def _leaves(e: BaseException):

@@ -25,11 +25,9 @@ from dotenv import load_dotenv  # noqa: E402
 
 load_dotenv()
 
-from core.agents.specialists import resolve_context  # noqa: E402
 from core.intent import IntentDraft, parse_sentence, validate_draft  # noqa: E402
 from core.llm import optional_groq  # noqa: E402
-from core.mcp_clients import SwiggyMCP  # noqa: E402
-from core.planner import friendly_error, plan_night  # noqa: E402
+from core.planner import friendly_error, run_plan  # noqa: E402
 from core.schemas import PlanResult  # noqa: E402
 
 SETTINGS = yaml.safe_load((ROOT / "config" / "settings.yaml").read_text())
@@ -100,9 +98,7 @@ async def main() -> int:
           f"{', '.join(req.vibe) or 'any event'}")
     t0 = time.perf_counter()
     try:
-        async with SwiggyMCP() as mcp:
-            ctx = await resolve_context(mcp)
-            res = await plan_night(req, mcp, ctx, SETTINGS, BASKET, groq=groq)
+        res = await run_plan(req, SETTINGS, BASKET, groq=groq)
     except (Exception, asyncio.CancelledError) as e:   # session start / transport failures
         print(friendly_error(e))
         return 1

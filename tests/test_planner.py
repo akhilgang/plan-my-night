@@ -120,3 +120,19 @@ def test_friendly_error_for_rate_limit_and_cancel():
     assert "rate-limiting" in friendly_error(BaseExceptionGroup("g", [httpx.HTTPStatusError("x", request=r.request, response=r)]))
     assert "couldn't connect" in friendly_error(asyncio.CancelledError())
     assert "log in" in friendly_error(Exception("401 Unauthorized")).lower()
+
+
+async def test_run_plan_opens_session_and_resolves_context(monkeypatch):
+    from core import planner
+
+    class FakeSession(FakeMCP):
+        async def __aenter__(self):
+            return self
+
+        async def __aexit__(self, *e):
+            return None
+    sess = FakeSession({**all_responses(), ("food", "get_addresses"): {"addresses": [{"id": "A1"}]}})
+    monkeypatch.setattr(planner, "SwiggyMCP", lambda: sess)
+    res = await planner.run_plan(REQ, SETTINGS, BASKET, groq=None)
+    assert res.plans
+    assert any(a.get("addressId") == "A1" for s, n, a in sess.calls if s == "instamart")
