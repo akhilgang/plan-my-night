@@ -125,6 +125,8 @@ def rank(ing: Ingredient, options: list[ProductOption], rules: MatchRules) -> li
     for o in options:
         if not o.in_stock or rules.excluded(ing, o.name):
             continue
+        if ing.unit == "pcs" and o.pack is not None and o.pack.unit == "ml":
+            continue  # counted things (apples, eggs) are never sold by volume: that's a drink
         if any(name_matches(t, o.name, rules.ignore_words) for t in own):
             scored.append((_sort_key(ing, o, False), o))
         elif any(name_matches(t, o.name, rules.ignore_words) for t in aliases):

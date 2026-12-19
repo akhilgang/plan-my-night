@@ -131,3 +131,33 @@ def test_ingredient_validation():
     with pytest.raises(ValueError):
         Ingredient(name="milk", qty=1, unit="cups")
     assert Ingredient(name="Milk ", qty=1, unit="ml").search == "milk"
+
+
+def test_apple_never_falls_back_to_drinks_or_phones():
+    data = load("apple")
+    for p in data["products"]:            # real apples all out of stock
+        for v in p["variations"]:
+            v["isInStockAndAvailable"] = False
+    ranked = rank(Ingredient(name="apple", qty=4, unit="pcs"), options_from_search(data), MatchRules.load())
+    names = " | ".join(o.name.lower() for o in ranked)
+    assert "iphone" not in names and "ors" not in names and "activ" not in names
+
+
+def test_pieces_ingredient_skips_products_sold_by_volume():
+    data = {"products": [{"variations": [
+        {"spinId": "J", "displayName": "Alphonso Mango Pulp", "quantityDescription": "200 ml",
+         "price": {"offerPrice": 20}, "isInStockAndAvailable": True},
+        {"spinId": "M", "displayName": "Banganapalli Mango", "quantityDescription": "2 Pieces",
+         "price": {"offerPrice": 90}, "isInStockAndAvailable": True}]}]}
+    ranked = rank(Ingredient(name="mango pulp", qty=2, unit="pcs"), options_from_search(data), MatchRules.load())
+    assert [o.spin_id for o in ranked] == []
+    ranked = rank(Ingredient(name="mango", qty=2, unit="pcs"), options_from_search(data), MatchRules.load())
+    assert [o.spin_id for o in ranked] == ["M"]
+
+
+def test_grams_ingredient_still_matches_ml_pack():
+    data = {"products": [{"variations": [
+        {"spinId": "G", "displayName": "Amul Pure Ghee", "quantityDescription": "500 ml",
+         "price": {"offerPrice": 330}, "isInStockAndAvailable": True}]}]}
+    ranked = rank(Ingredient(name="ghee", qty=30, unit="g"), options_from_search(data), MatchRules.load())
+    assert [o.spin_id for o in ranked] == ["G"]

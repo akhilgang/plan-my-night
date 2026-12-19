@@ -49,6 +49,12 @@ exclude:
   - doi
   - baby
   - babies
+  - ors
+  - iphone
+  - phone
+  - gb
+  - storage
+  - charger
 # Other names Instamart uses for the same thing. A match on the ingredient's own
 # name ranks above a match on an alias.
 aliases:
