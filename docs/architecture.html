@@ -1,0 +1,110 @@
+<!doctype html>
+<!-- Recipe Cart architecture. Render: node tests/e2e/render_diagram.js -> docs/img/architecture.png -->
+<html><head><meta charset="utf-8"><style>
+  body { margin: 0; background: #fff; font-family: Helvetica, Arial, sans-serif; color: #1b1b1b; }
+  #c { position: relative; width: 1420px; height: 930px; }
+  .b { position: absolute; box-sizing: border-box; border: 1.6px solid #444; border-radius: 6px; background: #fff;
+       display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+       font-size: 16px; line-height: 1.3; padding: 6px 10px; }
+  .b small { font-size: 12.5px; color: #444; display: block; margin-top: 3px; }
+  .b code { font-family: Menlo, Consolas, monospace; font-size: 12px; color: #333; }
+  .user { background: #d6d6d6; border-radius: 30px; font-weight: 700; font-size: 18px; }
+  .ai { background: #fde1bd; border-color: #b9792a; }
+  .local { background: #ffeeb8; border-color: #b9922a; }
+  .mcp { background: #cfe6f6; border-color: #34729b; }
+  .rule { background: #cdeccd; border-color: #3a8a3a; }
+  .guard { background: #f8958a; border-color: #a33; font-size: 14.5px; }
+  .out { border: 2.4px solid #1f6f50; font-weight: 600; }
+  .cyl { background: #bfe2f5; border-color: #2b6c94; border-radius: 50% / 18%; font-size: 14px; }
+  .zone { position: absolute; box-sizing: border-box; border-radius: 8px; }
+  .zone > span { position: absolute; left: 12px; top: 7px; font-weight: 700; font-size: 14.5px; }
+  .main { border: 2px solid #333; background: #fcfbf8; }
+  .z1 { background: #fff7ea; border: 1.4px solid #c9922b; }
+  .z2 { background: #d9d9d9; border: 1.4px solid #666; }
+  .z3 { background: #eef8ee; border: 1.4px solid #3a8a3a; }
+  .ext { border: 1.8px solid #34729b; background: #eef6fc; }
+  .lbl { position: absolute; font-size: 12.5px; color: #333; background: #fff; padding: 0 4px; }
+  .title { position: absolute; font-weight: 700; font-size: 15px; }
+  .legend { position: absolute; font-size: 12.5px; display: flex; gap: 14px; align-items: center; }
+  .legend i { display: inline-block; width: 14px; height: 14px; border-radius: 3px; border: 1px solid #555;
+              vertical-align: -2px; margin-right: 5px; }
+  svg { position: absolute; left: 0; top: 0; }
+</style></head><body><div id="c">
+
+<!-- left: guards column -->
+<div class="title" style="left:62px;top:138px">Guards</div>
+<svg width="220" height="200" style="z-index:0"><path d="M30,178 q0,-10 10,-10 h40 q10,0 10,-10 q0,10 10,10 h40 q10,0 10,10" fill="none" stroke="#333" stroke-width="1.6"/></svg>
+<div class="b guard" style="left:28px;top:200px;width:160px;height:74px">Write tools blocked by the registry</div>
+<div class="b guard" style="left:28px;top:290px;width:160px;height:74px">Address id never leaves the caller</div>
+<div class="b guard" style="left:28px;top:380px;width:160px;height:74px">Stops at the first 429</div>
+<div class="b guard" style="left:28px;top:470px;width:160px;height:74px">Failed search ≠ not sold</div>
+<div class="b guard" style="left:28px;top:560px;width:160px;height:74px">Swaps are flagged, never silent</div>
+<div class="b guard" style="left:28px;top:650px;width:160px;height:74px">Usual items rank only, never stored</div>
+
+<!-- top: user and front ends -->
+<div class="b user" style="left:250px;top:28px;width:140px;height:56px">Home cook</div>
+<div class="b" style="left:440px;top:28px;width:180px;height:58px">Streamlit page<small><code>app/</code></small></div>
+<div class="b" style="left:650px;top:28px;width:180px;height:58px">Command line<small><code>scripts/cart.py</code></small></div>
+
+<!-- main container -->
+<div class="zone main" style="left:232px;top:122px;width:836px;height:770px"><span style="top:-26px;left:0">Recipe Cart · read-only</span></div>
+
+<div class="zone z1" style="left:252px;top:146px;width:796px;height:176px"><span>① Dish → ingredients</span></div>
+<div class="b ai" style="left:282px;top:186px;width:200px;height:110px">Groq free tier<small>1 JSON request, ~2 s<br/>optional</small></div>
+<div class="b local" style="left:562px;top:186px;width:200px;height:110px">Recipe book<small>22 dishes, scaled to servings<br/><code>config/recipes.yaml</code></small></div>
+<div class="b local" style="left:822px;top:186px;width:200px;height:110px">Your own list<small>"paneer 400 g, eggs 6"</small></div>
+
+<div class="b local" style="left:540px;top:348px;width:240px;height:62px">Pantry filter<small>salt, oil, spices skipped</small></div>
+
+<div class="zone z2" style="left:252px;top:436px;width:796px;height:140px"><span style="left:auto;right:12px">② Instamart calls · <code style="font-weight:400">recipe_cart/swiggy</code></span></div>
+<div class="b mcp" style="left:292px;top:474px;width:300px;height:82px">Search per ingredient<small>one <code>search_products</code> each · ≤ 4 in flight</small></div>
+<div class="b mcp" style="left:692px;top:474px;width:300px;height:82px">InstamartCaller<small>read tools only · injects address<br/>records evidence</small></div>
+
+<div class="zone z3" style="left:252px;top:606px;width:796px;height:150px"><span style="left:auto;right:12px">③ Pure rules · no AI · every price and pack size from a tool result</span></div>
+<div class="b rule" style="left:282px;top:646px;width:220px;height:90px">match.py<small>name + aliases · exclusions<br/>in stock · cost to cover</small></div>
+<div class="b rule" style="left:552px;top:646px;width:220px;height:90px">packs.py<small>"85 g x 6" → 510 g<br/>"1 pc (approx 500 g)"</small></div>
+<div class="b rule" style="left:822px;top:646px;width:200px;height:90px">cart.py<small>pack counts · budget steps<br/>₹99 minimum</small></div>
+
+<div class="b out" style="left:520px;top:790px;width:280px;height:74px">Cart proposal<small style="font-weight:400">lines · not found · skipped · flags</small></div>
+
+<!-- right: Swiggy -->
+<div class="zone ext" style="left:1118px;top:400px;width:270px;height:300px"></div>
+<div class="title" style="left:1132px;top:412px;width:246px;text-align:center">Swiggy Instamart MCP<br/><span style="font-weight:400;font-size:12.5px">mcp.swiggy.com/im · OAuth</span></div>
+<div class="b cyl" style="left:1163px;top:470px;width:180px;height:56px">get_addresses</div>
+<div class="b cyl" style="left:1163px;top:540px;width:180px;height:56px">search_products</div>
+<div class="b cyl" style="left:1163px;top:610px;width:180px;height:56px">your_go_to_items</div>
+
+<!-- arrows -->
+<svg width="1420" height="930" style="z-index:5;pointer-events:none">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker></defs>
+  <g fill="none" stroke="#444" stroke-width="1.6">
+    <path d="M390,56 H438" marker-end="url(#a)"/>
+    <path d="M320,28 V12 H740 V26" marker-end="url(#a)"/>
+    <path d="M530,86 V106 H650 V144" marker-end="url(#a)"/>
+    <path d="M740,86 V106 H650"/>
+    <path d="M482,236 H560" stroke-dasharray="4 3" marker-end="url(#a)"/>
+    <path d="M650,322 V346" marker-end="url(#a)"/>
+    <path d="M660,410 V424 H442 V472" marker-end="url(#a)"/>
+    <path d="M592,515 H690" marker-end="url(#a)" marker-start="url(#a)"/>
+    <path d="M992,515 H1116" marker-end="url(#a)" marker-start="url(#a)"/>
+    <path d="M330,556 V644" marker-end="url(#a)"/>
+    <path d="M502,691 H550" marker-end="url(#a)"/>
+    <path d="M772,691 H820" marker-end="url(#a)"/>
+    <path d="M922,736 V827 H802" marker-end="url(#a)"/>
+    <path d="M660,864 V905 H1405 V57 H832" marker-end="url(#a)"/>
+  </g>
+</svg>
+<div class="lbl" style="left:487px;top:250px;z-index:6;font-size:11px;background:none;text-align:center;width:70px;line-height:1.25">429 · timeout<br/>bad JSON</div>
+<div class="lbl" style="left:1072px;top:486px;font-size:11.5px;z-index:6;background:none">read calls</div>
+<div class="lbl" style="left:1180px;top:890px;z-index:6">priced cart, nothing ordered</div>
+
+<!-- legend -->
+<div class="legend" style="left:28px;top:745px;flex-direction:column;align-items:flex-start;gap:6px">
+  <div><i style="background:#fde1bd"></i>AI (optional)</div>
+  <div><i style="background:#ffeeb8"></i>Local config / input</div>
+  <div><i style="background:#cfe6f6"></i>Swiggy calls</div>
+  <div><i style="background:#cdeccd"></i>Pure rules</div>
+  <div><i style="background:#f8958a"></i>Guards</div>
+</div>
+</div></body></html>
