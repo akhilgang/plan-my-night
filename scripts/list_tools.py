@@ -31,7 +31,7 @@ async def main() -> int:
     snapshot: dict = {"captured_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "servers": {}}
     problems: list[str] = []
 
-    async with SwiggyMCP(tracer=tracer) as mcp:
+    async with SwiggyMCP(servers=reg.SERVERS, tracer=tracer) as mcp:
         for s in reg.SERVERS:
             tools = await mcp.list_tools(s)
             info = mcp.server_info[s]

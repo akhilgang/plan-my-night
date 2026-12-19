@@ -1,0 +1,35 @@
+"""uv run streamlit run app/streamlit_app.py"""
+import asyncio
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+import yaml  # noqa: E402
+from dotenv import load_dotenv  # noqa: E402
+
+load_dotenv()
+
+from app.ui import render_page  # noqa: E402
+from recipe_cart.llm import optional_groq  # noqa: E402
+from recipe_cart.pipeline import plan_cart  # noqa: E402
+from recipe_cart.swiggy.client import SwiggyMCP  # noqa: E402
+
+SETTINGS = yaml.safe_load((ROOT / "config" / "settings.yaml").read_text())
+
+
+async def _live(text, typed, include_pantry):
+    groq = optional_groq()
+    try:
+        async with SwiggyMCP(servers=("instamart",)) as mcp:
+            return await plan_cart(text, mcp, typed=typed, groq=groq, models=SETTINGS["groq_text_models"],
+                                   include_pantry=include_pantry,
+                                   max_in_flight=SETTINGS["swiggy"]["max_concurrent_calls"],
+                                   max_items=SETTINGS["cart"]["max_ingredients"])
+    finally:
+        if groq:
+            await groq.aclose()
+
+
+render_page(lambda text, typed, pantry: asyncio.run(_live(text, typed, pantry)))

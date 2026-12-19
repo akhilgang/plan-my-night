@@ -5,7 +5,8 @@ Type a dish, get a priced Instamart cart for it.
 > "Paneer butter masala for 4, under ₹600" → paneer, fresh cream, tomato purée, butter… with pack counts,
 > Swiggy's own prices, what's out of stock and what you probably already have.
 
-**Status:** early build. Design: `docs/superpowers/specs/2026-12-19-recipe-cart-design.md`.
+**Status:** built and tested on recorded Instamart data; live run pending (Swiggy rate limit).
+Design: `docs/superpowers/specs/2026-12-19-recipe-cart-design.md`.
 
 ## How it works
 1. **Dish → ingredients.** Groq's free tier (one JSON request) or, with no key, the built-in recipe book.
@@ -23,8 +24,16 @@ Read-only: nothing is added to your Swiggy cart or ordered. Powered by Instamart
     uv run python scripts/auth_login.py --start     # then --finish <redirect URL> (headless)
     uv run pytest -q
 
+    uv run python scripts/cart.py "paneer butter masala for 4 under 600"
+    uv run python scripts/cart.py "dinner for 2" --items "paneer 400 g, fresh cream 200 ml, eggs 6"
+    uv run streamlit run app/streamlit_app.py
+    uv run python scripts/run_cart_eval.py        # 10 dishes, stops at the first rate limit
+
 ## Layout
-- `recipe_cart/` — `swiggy/` (OAuth, MCP client, read-only registry, result parsing), `llm.py` (optional Groq JSON helper), `evidence.py`
-- `config/` — `settings.yaml`
-- `scripts/` — `auth_login.py`, `list_tools.py`, `groq_models.py`, `build_fixtures.py`
+- `recipe_cart/` — `dishes.py` (request → ingredients), `search.py`, `match.py` (pick products),
+  `packs.py` (pack sizes), `cart.py` (pack counts, budget), `pipeline.py`, `render.py`;
+  `swiggy/` (OAuth, MCP client, read-only registry, `caller.py`, `session.py`), `llm.py` (optional Groq)
+- `config/` — `settings.yaml`, `recipes.yaml` (22 dishes), `pantry.yaml`, `match.yaml` (exclusions, aliases)
+- `app/` — Streamlit page
+- `scripts/` — `cart.py`, `run_cart_eval.py`, `auth_login.py`, `list_tools.py`, `groq_models.py`, `build_fixtures.py`
 - `docs/archive/plan-my-night/` — the previous project (an evening planner) and its write-up
