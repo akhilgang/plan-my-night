@@ -73,7 +73,7 @@ Here's what the recorded searches actually return:
 | banana | 40 | 29 | 6 |
 | yogurt | 87 | 61 | 15 |
 
-"Apple" brings back two iPhones (₹1,59,449 and ₹1,73,949), apple cider vinegar gummies, sparkling water and an ORS drink. "Banana" brings back apples, onions and banana chips. "Yogurt" brings back blueberry cups, mango smoothies, protein milkshakes and mishti doi.
+"Apple" brings back two iPhones (₹1,59,449 and ₹1,73,949), an apple cider vinegar supplement, sparkling water and an ORS drink. "Banana" brings back apples, onions and banana chips. "Yogurt" brings back blueberry cups, mango smoothies, protein milkshakes and mishti doi.
 
 An LLM could sort this out, but it would cost a request per ingredient and still pick the iPhone now and then. Rules do it in microseconds, and they're testable.
 
@@ -94,7 +94,7 @@ The survivors are ranked in this order:
 5. price per unit;
 6. rating.
 
-The fourth one matters. Ranking by price per gram alone picks bulk packs: for 500 g of yogurt, *400 g × 3* is the cheapest per gram, at ₹637 for 1.2 kg. Ranking by what it costs to cover 500 g picks *85 g × 6* (510 g, ₹328). Ranking by price per piece also lets apple cider vinegar gummies (15 for ₹249) beat real apples, which is why direct results come before suggestions.
+The fourth one matters. Ranking by price per gram alone picks bulk packs: for 500 g of yogurt, *400 g × 3* is the cheapest per gram, at ₹637 for 1.2 kg. Ranking by what it costs to cover 500 g picks *85 g × 6* (510 g, ₹328). Ranking by price per piece also lets an apple cider vinegar supplement (15 pieces for ₹249) beat real apples, which is why direct results come before suggestions.
 
 ## Step 4: packs, counts and the budget
 
