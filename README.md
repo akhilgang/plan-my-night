@@ -27,7 +27,13 @@ Read-only: nothing is added to your Swiggy cart or ordered. Powered by Instamart
     uv run python scripts/cart.py "paneer butter masala for 4 under 600"
     uv run python scripts/cart.py "dinner for 2" --items "paneer 400 g, fresh cream 200 ml, eggs 6"
     uv run streamlit run app/streamlit_app.py
+    RECIPE_CART_REPLAY=1 uv run streamlit run app/streamlit_app.py   # demo: recorded Instamart data, no login
+    NODE_PATH=$(npm root -g) node tests/e2e/happy_flows.js            # 2 end-to-end UI flows (demo); LIVE=1 for live
     uv run python scripts/run_cart_eval.py        # 10 dishes, stops at the first rate limit
+
+![Architecture](docs/img/architecture.png)
+
+Blog draft: `docs/blog/recipe-cart.md` · UI critique: `docs/design/ui-critique.md`
 
 ## Layout
 - `recipe_cart/` — `dishes.py` (request → ingredients), `search.py`, `match.py` (pick products),
