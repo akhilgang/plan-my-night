@@ -1,0 +1,162 @@
+# I scrapped my AI evening planner and built a recipe-to-cart app instead. The AI makes one request; plain rules do the rest.
+
+*Type "paneer butter masala for 4, under ₹600" and get a priced Instamart cart in seconds. The hard part wasn't the AI. It was a search box that answers "apple" with an iPhone.*
+
+> **Draft.** The live-results section is filled in from `docs/eval/` once Swiggy's rate limit lets the 10-dish run through. Everything else is measured on recorded Instamart data.
+
+---
+
+## Where this started
+
+My first project on Swiggy's MCP servers was **Plan My Night**: one sentence in, a whole Bengaluru evening out (a show, a table nearby, dessert, tomorrow's breakfast). It touched all four servers (Scenes, Dineout, Food and Instamart) and 63 tools.
+
+It taught me three things:
+
+1. **Free models can't drive 63 tools.** Groq's free tier hit "request too large" before making a single call. OpenRouter's free Nemotron explored for 1.5 million tokens without producing a plan.
+2. **Plain rules could.** A rule-based planner with AI only at the edges worked. My last 10-prompt run parsed all 10 prompts and built 6 plans in a median 7.3 s.
+3. **The API budget is the real constraint.** That one run cost 164 Swiggy calls. Swiggy rate-limits the whole account, so after a run like that every server answers HTTP 429 (too many requests) for hours.
+
+An evening plan needs four servers to cooperate, on the right date, at the right time, near each other. Most of my 10 plans had no dinner, because the tables simply weren't there. That's a lot of moving parts for one answer.
+
+So I asked a smaller question: **what would work for sure?**
+
+## The idea
+
+You're cooking tonight. You know the dish, not the shopping list. And even with a list, turning "400 g paneer" into "which pack, how many, how much" means scrolling an app.
+
+**Recipe Cart** does exactly that:
+
+> *Paneer butter masala for 4, under ₹600* → paneer, tomatoes, onions, butter, cream… each matched to an Instamart product, with the right pack count, Swiggy's own price, a total against your budget, and a clear list of what it couldn't find.
+
+One server (Instamart), three read tools, about 10 calls per dish. It never adds anything to your cart. You check the list, then order in the app.
+
+![Architecture](../img/architecture.png)
+
+## The rules I set before writing code
+
+- **At most one AI request per dish.** The AI is optional; the app works without a key.
+- **Every price and pack size comes from a Swiggy tool result.** The AI never produces a number the user pays.
+- **Read-only.** Write tools (`update_cart`, `checkout`…) are blocked in the tool registry, not just unused.
+- **No silent swaps.** If the cart changes your product to fit the budget, it says so.
+- **About 10 calls per dish,** because the rate limit is shared across the whole account.
+
+## Step 1: dish → ingredients (the only AI step)
+
+Groq's free tier is limited to 8,000 tokens a minute and 100 requests a day per model. That's useless for a tool-calling agent, but plenty for one small JSON request:
+
+```
+system: Turn a dish request into a grocery list … Return JSON
+        {"dish", "servings", "items": [{"name", "search", "qty", "unit": "g|ml|pcs", "optional"}]}
+user:   paneer butter masala for 4
+```
+
+I tried three dishes. Each took one request: paneer butter masala came back with 9 items in 1.9 s, veg pulao with 16 and masala omelette with 7.
+
+The quantities were the weak part: 200 g of paneer for four people, 3 eggs for 3 omelettes. So the app treats them as **suggestions**. It labels them that way, and uses them only to choose how many packs to buy. Each item is validated on its own: a negative quantity or a unit like "cups" drops that item, not the whole list.
+
+There are two ways around the AI:
+
+- **A built-in recipe book**: 22 everyday dishes, written for 4 and scaled to the servings asked (pieces round up). It's used with no key, or when Groq answers 429, times out or returns bad JSON.
+- **Your own list**: "paneer 400 g, fresh cream 200 ml, eggs 6" skips the AI entirely.
+
+Then a **pantry filter** drops salt, oil and common spices. They're listed as *"skipped, you probably have these"*, with a checkbox to include them.
+
+## Step 2: Instamart search is noisy
+
+One `search_products` call per ingredient, at most 4 at a time, plus one call to `your_go_to_items` so your usual brands rank first.
+
+Here's what the recorded searches actually return:
+
+| Query | Products returned | From "similar products" | Real matches kept |
+|---|---|---|---|
+| apple | 46 | 40 | 6 |
+| banana | 40 | 29 | 6 |
+| yogurt | 87 | 61 | 15 |
+
+"Apple" brings back two iPhones (₹1,59,449 and ₹1,73,949), apple cider vinegar gummies, sparkling water and an ORS drink. "Banana" brings back apples, onions and banana chips. "Yogurt" brings back blueberry cups, mango smoothies, protein milkshakes and mishti doi.
+
+An LLM could sort this out, but it would cost a request per ingredient and still pick the iPhone now and then. Rules do it in microseconds, and they're testable.
+
+## Step 3: picking a product, with rules
+
+`match.py` keeps a product only if:
+
+1. **Its name contains the ingredient**, singular or plural ("tomato" → "Hybrid Tomatoes"), or a known alias ("curd" → dahi, yogurt). An alias match ranks below a match on the ingredient's own name.
+2. **It isn't a variant you didn't ask for**: chips, flavoured, mix, sauce, juice, smoothie, protein, raw… unless your ingredient contains that word. "Raw banana" still finds raw bananas.
+3. **It's in stock.**
+4. **The units make sense**: anything counted in pieces is never sold by the millilitre. That rule came from a test. With the real apples marked out of stock, the next "best" apple was an ORS drink, and after that, the iPhone.
+
+The survivors are ranked in this order:
+1. your usual items;
+2. a match on the ingredient's own name over an alias;
+3. Swiggy's direct results over its "similar" suggestions;
+4. **the cheapest way to cover the quantity**;
+5. price per unit;
+6. rating.
+
+The fourth one matters. Ranking by price per gram alone picks bulk packs: for 500 g of yogurt, *400 g × 3* is the cheapest per gram, at ₹637 for 1.2 kg. Ranking by what it costs to cover 500 g picks *85 g × 6* (510 g, ₹328). Ranking by price per piece also lets apple cider vinegar gummies (15 for ₹249) beat real apples, which is why direct results come before suggestions.
+
+## Step 4: packs, counts and the budget
+
+Instamart describes a pack as free text. `packs.py` reads the formats in the recorded data: `"85 g x 6"`, `"1 kg x 3"`, `"7 Pieces x 2"`, `"150 ml"`, `"1 ltr"`, `"1 pc (approx 500 g)"`. Anything it can't read (`"1 Combo"`, `"1 Large"`) becomes one pack with a *check quantity* flag, never a guess.
+
+The pack count is the fewest packs that cover the suggested quantity, capped at Swiggy's per-order limit. If the cap stops it short, the line says so.
+
+Over budget, the cart:
+1. drops optional items (garnishes) first;
+2. then switches lines to their cheapest option, with a flag saying what it was before;
+3. then, if it's still over, says by how much.
+
+Carts under Instamart's ₹99 minimum get flagged.
+
+**A bug a screenshot caught.** My first end-to-end UI test had a ₹200 budget. The cart "fit" by switching 500 g of Greek yogurt to *one* 400 g tub of dahi, because that product allows one per order. Every unit test passed; the picture was obviously wrong. The fix: a budget swap now prefers an option that actually covers the quantity (two 400 g tubs of curd for ₹104).
+
+## Honesty rules
+
+- **A failed search isn't "not sold".** If the rate limit cuts searches short, those items show as *not checked*, not *not found on Instamart*.
+- **The address never leaves one object.** `InstamartCaller` adds the address to each request; it isn't in notes, logs, evidence or fixtures.
+- **Your usual items are used to rank, and never stored.** The test fixture for them is synthetic.
+- **The app stops at the first 429.** Swiggy's docs ask for backoff, not retry loops. A rate limit at connect time gives a one-line message, not a traceback.
+
+## The rate limit shaped everything
+
+Swiggy's limit applies to the whole account, across all four servers. After Plan My Night's 164-call run, even the Instamart handshake got 429 for most of a day. So:
+
+- Recipe Cart costs roughly 2 + N calls per dish (address, usual items, one search per ingredient), with N capped at 10.
+- A **demo mode** (`RECIPE_CART_REPLAY=1`) serves recorded, scrubbed Instamart results. The UI, the screenshots and both end-to-end flows run without a login.
+- The live eval runs 10 dishes and stops at the first 429.
+
+## The app
+
+![Recipe Cart: tight budget, cheaper swap flagged](../img/ui_flow2_demo.png)
+
+A Streamlit page:
+- a compact header and three one-tap example dishes;
+- total, product count and budget tiles, with a budget bar;
+- one card per product, with badges: amber for information such as a swap, red for something to check;
+- chips for items not found and pantry items skipped;
+- a footer with the call count and *"Nothing is added to your Swiggy cart."*
+
+I ran a design-critique pass on the first version. The hero was pushing the cart below the fold, and a correct cart looked broken because every flag was red. Both are fixed.
+
+## Testing
+
+- **146 unit and integration tests**, all on recorded data. They cover pack parsing, matching, the budget steps, the dish step with a fake Groq, the caller (address injection, 429 stop, write tools refused), the pipeline with a fake Instamart, and the page through Streamlit's AppTest.
+- **2 end-to-end UI flows** in Chromium against the real app: a typed list becomes a priced cart, and a tight budget forces a flagged swap. They check what a person would see, and save the screenshots in this post.
+
+## Live results
+
+> **LIVE RESULTS PENDING.** To be filled from `docs/eval/cart_eval_*.md`: carts built out of 10, products per cart, median seconds, Swiggy calls per dish, wrong picks found and fixed.
+
+## What's still rough
+
+- **Recorded coverage is thin.** Only four searches are recorded (apple, banana, yogurt, dark chocolate). Staples like paneer, cream, rice and onion will meet the matching rules for the first time on the live run.
+- **Quantities are suggestions.** The recipe book is my own guesses at home quantities, and Groq's are shakier.
+- **No ordering, by design.** Adding to a real cart would mean write tools and a confirmation step. It's a deliberate non-goal for now.
+- **Groq's free tier allows 100 requests a day per model.** Fine for one person; the recipe book covers the rest.
+
+## What I'd tell someone starting on Swiggy's MCP stack
+
+Start with **one server and a question you can answer for sure**. Spend your AI budget on the step that's genuinely language: dish → ingredients. Spend your engineering on the step that's genuinely messy: search results. Make every number traceable to a tool result. And look at screenshots: the worst bug this week passed every unit test.
+
+*Code: the `recipe_cart/` package. Powered by Instamart.*
