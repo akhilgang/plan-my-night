@@ -1,5 +1,6 @@
 """Pure HTML helpers for the Streamlit page."""
 
+from app import ui  # noqa: E402
 from app.ui import cost_bar_html, pills_html, timeline_html
 from tests.test_solver import req, solve
 
@@ -32,3 +33,18 @@ def test_cost_bar_segments_sum_to_total_share():
 def test_pills_show_request():
     h = pills_html(req(vibe=["stand-up comedy"]))
     assert "Indiranagar" in h and "Sat 19 Dec" in h and "2 people" in h and "₹5,000" in h and "stand-up comedy" in h
+
+
+def test_dessert_after_midnight_says_next_day():
+    import datetime as _dt
+    from tests.test_solver import at, event, solve, DAY
+    p = solve(events=[event(start=at(21), end=at(23, 50))], tables=[]).plans[0]
+    assert p.timeline[1].kind == "dessert" and p.timeline[1].start.date() > DAY
+    assert "12:10 AM (next day)" in ui.stops_html(p)
+
+
+def test_eventless_plan_renders():
+    from tests.test_solver import at, req, solve, table
+    p = solve(r=req(want_event=False), events=[], tables=[table(slots=(at(20),))]).plans[0]
+    html = ui.timeline_html(p) + ui.stops_html(p)
+    assert "Resto r1" in html and "from Indiranagar" in html

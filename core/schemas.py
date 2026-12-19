@@ -42,6 +42,7 @@ class NightRequest(_M):
     vibe: list[str] = []           # e.g. ["stand-up comedy"]
     dinner_prefs: list[str] = []   # e.g. ["italian", "rooftop"]
     dessert_prefs: list[str] = []  # e.g. ["gelato"]
+    want_event: bool = True
     want_dinner: bool = True
     want_dessert: bool = True
 
@@ -231,7 +232,7 @@ class CostLine(_M):
 
 
 class Plan(_M):
-    event: EventOption
+    event: EventOption | None = None   # optional: no event fits, or none wanted
     table: TableOption | None = None
     slot: TableSlot | None = None
     dessert: DeliveryOption | None = None
@@ -242,6 +243,7 @@ class Plan(_M):
     budget: int
     slack: int
     party_size: int = 1
+    area: str | None = None            # the requested area (dinner distance is from here when there is no event)
     travel_km: float | None = None     # dinner -> venue
     event_km: float | None = None      # requested area -> venue
     vibe_score: float = 0.0

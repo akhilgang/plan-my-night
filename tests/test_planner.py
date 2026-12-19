@@ -20,6 +20,16 @@ REQ = NightRequest(date=dt.date(2026, 12, 20), area="Indiranagar", area_lat=12.9
 from core.demo import all_responses  # noqa: E402
 
 
+def _open_tables():
+    """Every restaurant the finder opens has the recorded slots (the fixture only has slots for one)."""
+    from core.demo import fx
+    slots, details = fx("dineout_slots"), fx("dineout_details")
+    return all_responses({
+        ("dineout", "get_available_slots"): lambda a: {**slots, "restaurantId": a.get("restaurantId")},
+        ("dineout", "get_restaurant_details"): lambda a: {**details, "restaurantId": a.get("restaurantId")},
+    })
+
+
 async def test_plan_night_end_to_end_fixtures():
     res = await plan_night(REQ, FakeMCP(all_responses()), CTX, SETTINGS, BASKET, groq=None)
     assert res.no_plan is None and res.plans
@@ -37,11 +47,28 @@ async def test_food_server_error_still_plans():
     assert "no dessert found" in res.plans[0].flags
 
 
-async def test_scenes_error_gives_no_events():
-    res = await plan_night(REQ, FakeMCP(all_responses({("scenes", "discover_events"): TimeoutError("slow")})),
-                           CTX, SETTINGS, BASKET)
-    assert res.plans == [] and res.no_plan.reason == "no_events"
+async def test_scenes_error_still_plans_without_event():
+    r = _open_tables()
+    r[("scenes", "discover_events")] = TimeoutError("slow")
+    res = await plan_night(REQ, FakeMCP(r), CTX, SETTINGS, BASKET)
+    assert res.plans and all(p.event is None for p in res.plans)
+    assert "no event found" in res.plans[0].flags
     assert any(n.startswith("scenes:") for n in res.notes)
+
+
+async def test_no_event_wanted_skips_scenes():
+    mcp = FakeMCP(_open_tables())
+    res = await plan_night(REQ.model_copy(update={"want_event": False}), mcp, CTX, SETTINGS, BASKET)
+    assert res.plans and all(p.event is None for p in res.plans)
+    assert "scenes" not in {s for s, _, _ in mcp.calls}
+
+
+async def test_event_over_budget_searches_dinner_near_the_area():
+    mcp = FakeMCP(_open_tables())
+    res = await plan_night(REQ.model_copy(update={"budget_inr": 2200}), mcp, CTX, SETTINGS, BASKET)
+    searches = [(a["latitude"], a["longitude"]) for s, n, a in mcp.calls if n == "search_restaurants_dineout"]
+    assert (REQ.area_lat, REQ.area_lng) in searches
+    assert res.plans and res.plans[0].event is None
 
 
 async def test_skips_dinner_and_dessert_when_not_wanted():

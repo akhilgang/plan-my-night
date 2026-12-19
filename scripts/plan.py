@@ -27,6 +27,7 @@ load_dotenv()
 
 from core.intent import IntentDraft, parse_sentence, validate_draft  # noqa: E402
 from core.llm import optional_groq  # noqa: E402
+from core.narrator import plan_title  # noqa: E402
 from core.planner import friendly_error, run_plan  # noqa: E402
 from core.schemas import PlanResult  # noqa: E402
 
@@ -43,7 +44,7 @@ def show(res: PlanResult) -> None:
     if res.no_plan:
         print(f"No plan: {res.no_plan.reason} — {res.no_plan.detail}")
     for i, p in enumerate(res.plans, 1):
-        print(f"\n━━ Plan {i}: {p.event.title} ━━  ₹{p.total:,} of ₹{p.budget:,} (₹{p.slack:,} left)")
+        print(f"\n━━ Plan {i}: {plan_title(p)} ━━  ₹{p.total:,} of ₹{p.budget:,} (₹{p.slack:,} left)")
         print(f"   {p.why}")
         for t in p.timeline:
             when = t.start.strftime("%a %I:%M %p").replace(" 0", " ")
@@ -67,6 +68,7 @@ async def main() -> int:
     ap.add_argument("--vibe", nargs="*", default=[])
     ap.add_argument("--dinner", nargs="*", default=[])
     ap.add_argument("--dessert", nargs="*", default=[])
+    ap.add_argument("--no-event", action="store_true")
     ap.add_argument("--no-dinner", action="store_true")
     ap.add_argument("--no-dessert", action="store_true")
     a = ap.parse_args()
@@ -78,7 +80,7 @@ async def main() -> int:
         req, draft, problems = await parse_sentence(a.sentence, today, groq, SETTINGS.get("groq_text_models", []))
     else:
         draft = IntentDraft(area=a.area, date=a.date, party_size=a.party, budget_inr=a.budget, vibe=a.vibe,
-                            dinner_prefs=a.dinner, dessert_prefs=a.dessert, want_dinner=not a.no_dinner,
+                            dinner_prefs=a.dinner, dessert_prefs=a.dessert, want_event=not a.no_event, want_dinner=not a.no_dinner,
                             want_dessert=not a.no_dessert)
         req, problems = validate_draft(draft, "", today)
     if req is None:

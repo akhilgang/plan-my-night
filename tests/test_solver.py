@@ -163,8 +163,14 @@ def test_top3_distinct_events():
 
 # ----------------------------------------------------------------------------- nothing fits
 
-def test_no_events():
-    res = solve(events=[])
+def test_no_events_gives_plan_without_event():
+    res = solve(events=[], tables=[table(slots=(at(20),))])
+    p = res.plans[0]
+    assert p.event is None and p.table is not None and "no event found" in p.flags
+
+
+def test_no_events_and_nothing_else_fits_is_no_plan():
+    res = solve(r=req(budget_inr=100), events=[])
     assert res.plans == [] and res.no_plan.reason == "no_events"
 
 
@@ -233,3 +239,68 @@ def test_vibe_beats_a_small_travel_difference():
     near_jazz, comedy = event("j", title="Jazz"), event("c", title="Comedy Club", lat=VENUE[0] + 0.0027)
     res = solve(events=[near_jazz, comedy], tables=[t])
     assert res.plans[0].event.id == "c"
+
+
+# ----------------------------------------------------------------------------- event optional
+
+def test_event_over_budget_falls_back_to_dinner_plan():
+    res = solve(r=req(budget_inr=3000), events=[event(price=5000)], tables=[table(slots=(at(20),))])
+    p = res.plans[0]
+    assert p.event is None and p.table.restaurant_id == "r1" and p.dessert is not None
+    assert "no event fits" in p.flags and p.total <= 3000
+    assert [t.kind for t in p.timeline] == ["dinner", "dessert", "breakfast"]
+    dinner, dessert_item = p.timeline[0], p.timeline[1]
+    assert dessert_item.start == dinner.end + dt.timedelta(minutes=20)
+
+
+def test_event_plans_win_when_one_fits():
+    res = solve(events=[event()], tables=[table()])
+    assert all(p.event is not None for p in res.plans)
+
+
+def test_want_event_false_plans_without_event():
+    res = solve(r=req(want_event=False), events=[event()], tables=[table(slots=(at(20),))])
+    p = res.plans[0]
+    assert p.event is None and "no event fits" not in p.flags and "no event found" not in p.flags
+
+
+def test_eventless_dinner_slot_nearest_default_time_in_window():
+    t = table(slots=(at(12), at(19, 30), at(21)))
+    res = solve(r=req(want_event=False), events=[], tables=[t])
+    assert res.plans[0].slot.time == at(19, 30)
+
+
+def test_eventless_ignores_tables_measured_from_a_venue():
+    far = table(lat=None, lng=None).model_copy(update={"search_origin": "12.93,77.62"})
+    res = solve(r=req(want_event=False), events=[], tables=[far])
+    assert res.plans == []   # no comparable table, and a no-event fallback needs dinner
+
+
+def test_eventless_plans_use_distinct_restaurants():
+    res = solve(r=req(want_event=False), events=[], tables=[table("a", slots=(at(20),)), table("b", slots=(at(20),))])
+    assert [p.table.restaurant_id for p in res.plans] == ["a", "b"]
+
+
+# ----------------------------------------------------------------------------- deferred minors
+
+def test_unknown_distance_is_flagged_unknown_not_estimated():
+    t = table(lat=None, lng=None, dist_area=None)
+    p = solve(tables=[t]).plans[0]
+    assert p.table is not None and "distance unknown" in p.flags and "distance estimated" not in p.flags
+
+
+def test_missing_cost_for_two_is_flagged():
+    p = solve(tables=[table(cost_for_two=None)]).plans[0]
+    assert p.table is not None and "dinner cost unknown" in p.flags
+
+
+def test_booking_line_says_discount_is_not_counted():
+    p = solve().plans[0]
+    label = next(c.label for c in p.costs if c.server == "dineout")
+    assert "booking fee" in label.lower() and "discount" in label.lower()
+
+
+def test_party_of_five_costs():
+    p = solve(r=req(party_size=5, budget_inr=20000)).plans[0]
+    assert next(c for c in p.costs if c.server == "scenes").amount == 500 * 5
+    assert next(c for c in p.costs if "cost for two" in c.label).amount == 1000 * 3

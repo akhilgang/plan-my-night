@@ -25,6 +25,7 @@ import yaml  # noqa: E402
 from core.agents.specialists import resolve_context  # noqa: E402
 from core.intent import parse_sentence  # noqa: E402
 from core.llm import optional_groq  # noqa: E402
+from core.narrator import plan_title  # noqa: E402
 from core.mcp_clients import SwiggyMCP  # noqa: E402
 from core.planner import friendly_error, plan_night  # noqa: E402
 
@@ -74,7 +75,7 @@ async def main() -> int:
                     row.update(
                         plans=len(res.plans), no_plan=res.no_plan.reason if res.no_plan else None,
                         complete=sum(1 for p in res.plans if p.table and (p.dessert or not req.want_dessert)),
-                        top=p0 and {"event": p0.event.title, "dinner": p0.table.name if p0.table else None,
+                        top=p0 and {"event": p0.event.title if p0.event else None, "title": plan_title(p0), "dinner": p0.table.name if p0.table else None,
                                     "dessert": p0.dessert.restaurant if p0.dessert else None, "total": p0.total,
                                     "budget": p0.budget, "flags": p0.flags, "why": p0.why},
                         swiggy_calls=counted.calls, notes=res.notes)
@@ -83,7 +84,7 @@ async def main() -> int:
                 rows.append(row)
                 print(f"[{i}] parsed={row['parsed']} plans={row.get('plans')} complete={row.get('complete')} "
                       f"no_plan={row.get('no_plan')} swiggy={row.get('swiggy_calls')} groq={row['groq_requests']} "
-                      f"{row['latency_s']}s  {(row.get('top') or {}).get('event', '')}", flush=True)
+                      f"{row['latency_s']}s  {(row.get('top') or {}).get('title', '')}", flush=True)
                 if rate_limited(row.get("notes") or []):
                     row["rate_limited"] = True
                     print("Swiggy started rate-limiting mid-run; stopping here (this prompt's result is partial).")
@@ -98,7 +99,7 @@ async def main() -> int:
     for r in rows:
         t = r.get("top") or {}
         print(f"| {r['prompt_id']} | {'yes' if r['parsed'] else 'no'} | {r.get('plans', '-')} | {r.get('complete', '-')} | "
-              f"{t.get('event', r.get('no_plan') or '-')} | {t.get('total', '-')} / {t.get('budget', '-')} | "
+              f"{t.get('title', r.get('no_plan') or '-')} | {t.get('total', '-')} / {t.get('budget', '-')} | "
               f"{r.get('swiggy_calls', '-')} | {r['groq_requests']} | {r['latency_s']} s |")
     print(f"\nresults: {out.relative_to(ROOT)}")
     return 0 if rows else 1

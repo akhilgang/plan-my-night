@@ -17,13 +17,22 @@ def _clock(t: dt.datetime) -> str:
     return t.strftime("%I:%M %p").lstrip("0")
 
 
+def plan_title(plan: Plan) -> str:
+    if plan.event:
+        return plan.event.title
+    return f"Dinner at {plan.table.name}" if plan.table else "Dessert and breakfast"
+
+
 def template_why(plan: Plan) -> str:
     e = plan.event
-    parts = [f"{e.title} at {e.venue or 'the venue'}, {_clock(e.start)}"]
+    parts = [f"{e.title} at {e.venue or 'the venue'}, {_clock(e.start)}"] if e else []
     if plan.table and plan.slot:
         dist = f", {plan.travel_km:.1f} km away" if plan.travel_km is not None else ""
-        when = "before" if plan.slot.time < e.start else "after"
-        parts.append(f"dinner at {plan.table.name} {when} the show ({_clock(plan.slot.time)}{dist})")
+        if e:
+            when = "before" if plan.slot.time < e.start else "after"
+            parts.append(f"dinner at {plan.table.name} {when} the show ({_clock(plan.slot.time)}{dist})")
+        else:
+            parts.append(f"Dinner at {plan.table.name} at {_clock(plan.slot.time)}{dist}")
     if plan.dessert:
         parts.append(f"dessert from {plan.dessert.restaurant} when you get home")
     return "; ".join(parts) + f". Breakfast is sorted for tomorrow, and ₹{plan.slack:,} stays under budget."
@@ -48,7 +57,7 @@ def _allowed(plan: Plan) -> set[str]:
         add_time(item.end)
     if plan.travel_km is not None:
         nums.update({f"{plan.travel_km:.1f}", f"{plan.travel_km:g}", f"{plan.travel_km:.2f}"})
-    names = [plan.event.title, plan.event.venue, plan.event.ticket_name]
+    names = [plan.event.title, plan.event.venue, plan.event.ticket_name] if plan.event else []
     if plan.table:
         names.append(plan.table.name)
     if plan.dessert:
@@ -64,7 +73,9 @@ def numbers_ok(text: str, plan: Plan) -> bool:
 
 
 def _facts(plan: Plan) -> dict:
-    return {"event": plan.event.title, "venue": plan.event.venue, "event_time": _clock(plan.event.start),
+    e = plan.event
+    return {"event": e.title if e else None, "venue": e.venue if e else None,
+            "event_time": _clock(e.start) if e else None,
             "dinner": plan.table.name if plan.table else None,
             "dinner_time": _clock(plan.slot.time) if plan.slot else None, "dinner_km": plan.travel_km,
             "dessert": plan.dessert.restaurant if plan.dessert else None,

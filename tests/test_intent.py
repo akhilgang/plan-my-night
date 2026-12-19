@@ -96,3 +96,11 @@ def test_window_past_midnight_ends_at_end_of_day():
                     time_window=TimeWindow(start=_dt.time(21), end=_dt.time(1)))
     r, problems = validate_draft(d, "9pm till 1am", today)
     assert problems == {} and r.time_window.start == _dt.time(21) and r.time_window.end == _dt.time(23, 59)
+
+
+def test_want_event_flows_into_request():
+    import datetime as _dt
+    today = _dt.date(2026, 12, 18)
+    d = IntentDraft(area="Indiranagar", date=today, party_size=2, budget_inr=2000, want_event=False)
+    r, _ = validate_draft(d, "just dinner", today)
+    assert r.want_event is False

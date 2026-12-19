@@ -5,6 +5,7 @@ import json
 import httpx
 
 from core import llm
+from core import narrator  # noqa: E402
 from core.narrator import narrate, numbers_ok, template_why
 from tests.test_solver import solve
 
@@ -65,3 +66,11 @@ async def test_narrator_never_sees_internal_flags():
     from tests.test_solver import req
     p = solve(r=req(want_dinner=True), tables=[]).plans[0]
     assert "no table fits" in p.flags and "no table fits" not in json.dumps(_facts(p))
+
+
+def test_template_for_plan_without_event():
+    from tests.test_solver import at, req, solve, table
+    p = solve(r=req(want_event=False), events=[], tables=[table(slots=(at(20),))]).plans[0]
+    why = narrator.template_why(p)
+    assert "Resto r1" in why and "8:00 PM" in why and numbers_ok(why, p)
+    assert narrator.plan_title(p) == "Dinner at Resto r1"

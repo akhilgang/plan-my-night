@@ -24,6 +24,7 @@ class IntentDraft(BaseModel):
     vibe: list[str] = []
     dinner_prefs: list[str] = []
     dessert_prefs: list[str] = []
+    want_event: bool = True
     want_dinner: bool = True
     want_dessert: bool = True
 
@@ -56,7 +57,7 @@ def validate_draft(draft: IntentDraft, raw: str, today: dt.date) -> tuple[NightR
         party_size=draft.party_size, budget_inr=draft.budget_inr,
         time_window=window,
         vibe=draft.vibe, dinner_prefs=draft.dinner_prefs, dessert_prefs=draft.dessert_prefs,
-        want_dinner=draft.want_dinner, want_dessert=draft.want_dessert,
+        want_event=draft.want_event, want_dinner=draft.want_dinner, want_dessert=draft.want_dessert,
     ), {}
 
 
@@ -66,7 +67,7 @@ Known areas: {areas}. Use the user's words for the area; code matches spellings.
 Return a JSON object with only the keys the user actually gave:
   area (string), date (YYYY-MM-DD), party_size (integer), budget_inr (integer, total for the evening),
   time_window ({{"start": "HH:MM", "end": "HH:MM"}}), vibe (list of event interests),
-  dinner_prefs (list of cuisines or dining styles), dessert_prefs (list), want_dinner (bool), want_dessert (bool).
+  dinner_prefs (list of cuisines or dining styles), dessert_prefs (list), want_event (bool), want_dinner (bool), want_dessert (bool).
 Omit anything the user didn't say. Never guess a budget or party size."""
 
 

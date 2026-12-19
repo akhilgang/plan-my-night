@@ -16,6 +16,8 @@ One sentence in, 2–3 complete evening plans out. Built on the four Swiggy MCP 
    breakfast basket (your usual brands first). Every price/time/slot comes from a tool result (`core/hydrate.py`).
 3. **Solver** (`core/solver.py`): dinner ≥ 30 min before or ≥ 15 min after the event, ≤ 2 km from the venue,
    dessert when you get home, basket always included, total ≤ budget (dessert goes first, then dinner).
+   The event is optional: if none fits the date or budget, or you turn it off (`--no-event`, the form's
+   "An event" box), the plan is dinner near your area + dessert + breakfast, flagged "no event fits".
 4. **Why-lines** (`core/narrator.py`): Groq, fact-checked against the plan; template otherwise.
 
 ## Setup

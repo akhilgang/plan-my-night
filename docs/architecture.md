@@ -28,7 +28,7 @@ flowchart TB
     end
     S & D & FD & IM --> H
 
-    H --> SOLV["3 · Solver (pure code)<br/>dinner ≥30 min before / ≥15 min after<br/>≤ 2 km from venue · total ≤ budget<br/>drop dessert, then dinner, never breakfast<br/>rank: complete → travel → vibe → money left"]
+    H --> SOLV["3 · Solver (pure code)<br/>dinner ≥30 min before / ≥15 min after<br/>≤ 2 km from venue · total ≤ budget<br/>drop dessert, then dinner, never breakfast<br/>no event fits → dinner near the area instead<br/>rank: complete → travel band → vibe → money left"]
     SOLV --> N["4 · Why-lines<br/>Groq, rejected if it adds a number<br/>not in the plan → template"]
     N --> OUT["Up to 3 plan cards<br/>timeline · budget bar · basket<br/>Powered by Swiggy / Dineout / Instamart"]
 
@@ -48,6 +48,12 @@ flowchart TB
 | Works with no LLM key | `core/intent.py` form fallback, `core/narrator.py` template |
 | LLM text can't invent numbers | `core/narrator.py` `numbers_ok` |
 | Gentle on Swiggy's gateway | `core/planner.py` `Throttled` (4 in flight), one session, address resolved once |
+| One slow server can't sink a plan | `core/finders/base.py` `Caller` and `core/planner.py` `_safe` catch errors; that part is left out and noted |
+
+**Slow servers.** A Swiggy read call that hangs waits `swiggy.request_timeout_s` (30 s) and is retried up to
+5 times with backoff, holding one of the 4 throttle slots meanwhile. So a server that hangs outright can add
+about 3 minutes before the plan comes back without that part. A server that errors fails fast. Groq calls are
+capped at 15 s per model.
 
 ## What it replaced
 

@@ -26,6 +26,7 @@ from app.ui import CSS, HOW_IT_WORKS, cost_bar_html, flags_html, pills_html, sto
 from core import demo, intent, planner  # noqa: E402
 from core.areas import AREAS, resolve_area  # noqa: E402
 from core.llm import optional_groq  # noqa: E402
+from core.narrator import plan_title  # noqa: E402
 from core.schemas import Plan, PlanResult, TimeWindow  # noqa: E402
 
 SETTINGS = yaml.safe_load((ROOT / "config" / "settings.yaml").read_text())
@@ -72,7 +73,8 @@ def basket_lines(p: Plan) -> list[str]:
 def card(i: int, p: Plan) -> None:
     with st.container(border=True):
         st.markdown(f'<span class="rank">{"Best match" if i == 1 else f"Option {i}"}</span>', unsafe_allow_html=True)
-        title = p.event.title if len(p.event.title) <= 60 else p.event.title[:57].rstrip() + "…"
+        full = plan_title(p)
+        title = full if len(full) <= 60 else full[:57].rstrip() + "…"
         st.markdown(f"#### Plan {i}: {title}")
         st.markdown(f'<div class="why">{escape(p.why)}</div>', unsafe_allow_html=True)
         st.markdown(timeline_html(p), unsafe_allow_html=True)
@@ -135,16 +137,17 @@ def form(draft: intent.IntentDraft, problems: dict[str, str]) -> None:
         dinner = c6.text_input("Dinner preferences", ", ".join(draft.dinner_prefs), key="f_dinner")
         dessert = c7.text_input("Dessert preferences", ", ".join(draft.dessert_prefs), key="f_dessert")
         win = draft.time_window or TimeWindow()
-        c8, c9, c10, c11 = st.columns(4)
+        c8, c9, c10, c11, c12 = st.columns(5)
         start = c8.time_input("From", win.start, key="f_start")
         end = c9.time_input("Until", win.end, key="f_end")
-        want_dinner = c10.checkbox("Dinner out", draft.want_dinner, key="f_want_dinner")
-        want_dessert = c11.checkbox("Dessert at home", draft.want_dessert, key="f_want_dessert")
+        want_event = c10.checkbox("An event", draft.want_event, key="f_want_event")
+        want_dinner = c11.checkbox("Dinner out", draft.want_dinner, key="f_want_dinner")
+        want_dessert = c12.checkbox("Dessert at home", draft.want_dessert, key="f_want_dessert")
         if st.form_submit_button("Plan my night", key="f_submit", type="primary"):
             split = lambda s: [x.strip() for x in s.split(",") if x.strip()]  # noqa: E731
             d = intent.IntentDraft(area=area, date=date, party_size=int(party), budget_inr=int(budget), vibe=split(vibe),
                                    dinner_prefs=split(dinner), dessert_prefs=split(dessert),
-                                   time_window=TimeWindow(start=start, end=end), want_dinner=want_dinner,
+                                   time_window=TimeWindow(start=start, end=end), want_event=want_event, want_dinner=want_dinner,
                                    want_dessert=want_dessert)
             req, probs = intent.validate_draft(d, st.session_state.get("sentence", ""), today_ist())
             if req is None:
@@ -166,7 +169,10 @@ sample = b2.button("Try a sample night", key="sample", use_container_width=True)
 st.caption("Try: " + " · ".join(f"“{e}”" for e in EXAMPLES[1:]) + ". The sample night uses recorded Swiggy data, "
            "no login needed.")
 
-if go:
+if go and not st.session_state.sentence.strip():   # nothing to read: straight to the form, no Groq request
+    st.session_state.result = None
+    st.session_state.form_draft = (intent.IntentDraft(), {})
+elif go:
     req, draft, problems = asyncio.run(intent.parse_sentence(st.session_state.sentence, today_ist(), optional_groq(),
                                                              SETTINGS.get("groq_text_models", [])))
     st.session_state.result = None

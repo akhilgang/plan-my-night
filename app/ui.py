@@ -53,9 +53,10 @@ def pills_html(req: NightRequest) -> str:
 
 def timeline_html(p: Plan) -> str:
     day = [t for t in p.timeline if t.kind != "breakfast"]
-    t0 = min([t.start for t in day] + [p.event.start.replace(hour=17, minute=0)])
+    ref = day[0].start if day else p.timeline[0].start
+    t0 = min([t.start for t in day] + [ref.replace(hour=17, minute=0)])
     t0 = t0.replace(minute=0)
-    t1 = max([(t.end or t.start) for t in day] + [p.event.start.replace(hour=23, minute=59)])
+    t1 = max([(t.end or t.start) for t in day] + [ref.replace(hour=23, minute=59)])
     span = (t1 - t0).total_seconds() or 1
     pos = lambda t: 100 * (t - t0).total_seconds() / span  # noqa: E731
     parts = []
@@ -90,14 +91,19 @@ def cost_bar_html(p: Plan) -> str:
 
 def stops_html(p: Plan) -> str:
     rows = []
+    evening = min(t.start.date() for t in p.timeline)
     for t in p.timeline:
-        when = f"Tomorrow {clock(t.start)}" if t.kind == "breakfast" else clock(t.start)
+        if t.kind == "breakfast":
+            when = f"Tomorrow {clock(t.start)}"
+        else:
+            when = clock(t.start) + (" (next day)" if t.start.date() > evening else "")
         badge = f'<span class="badge">{BADGE[t.server]}</span>' if t.server in BADGE else ""
         extra = ""
-        if t.kind == "event":
+        if t.kind == "event" and p.event:
             extra = f" · {escape(p.event.venue)}" + (f", {escape(p.event.area)}" if p.event.area else "")
         if t.kind == "dinner" and p.travel_km is not None:
-            extra = f" · {p.travel_km:.1f} km from the venue"
+            where = "the venue" if p.event else escape(p.area or "your area")
+            extra = f" · {p.travel_km:.1f} km from {where}"
         rows.append(f'<div class="stop"><b>{when}</b> <span style="color:{COLOR[t.server]}">●</span> '
                     f'{LABEL[t.server]}: {escape(t.title)}{extra}{badge}</div>')
     return "".join(rows)
@@ -115,7 +121,7 @@ HOW_IT_WORKS = """
 3. <b>Swiggy Dineout</b>: tables near each venue, 30 min before or 15 min after the show.<br>
 4. <b>Swiggy Food</b>: a dessert from one restaurant, timed for when you get home.<br>
 5. <b>Instamart</b>: tomorrow's breakfast, your usual brands first.<br>
-6. <b>Solver</b>: fits time, distance and budget; drops dessert before breakfast if money is tight.<br>
+6. <b>Solver</b>: fits time, distance and budget; drops dessert before breakfast if money is tight; if no event fits, plans dinner near you instead.<br>
 <span style="color:#888">Every price, time and slot comes from Swiggy's own results.</span>
 </div>
 """

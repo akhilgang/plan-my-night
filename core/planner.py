@@ -73,15 +73,23 @@ async def plan_night(req: NightRequest, mcp, ctx: dict, settings: dict, basket_c
     mcp = Throttled(mcp, int((settings.get("swiggy") or {}).get("max_concurrent_calls", DEFAULT_MAX_CONCURRENT)))
     notes: list[str] = []
     models = settings.get("groq_text_models", [])
-    scenes = asyncio.ensure_future(_safe("scenes", run_finder("scenes", req, mcp, ctx, cfg, groq=groq, models=models),
-                                         notes))
+    scenes = asyncio.ensure_future(
+        _safe("scenes", run_finder("scenes", req, mcp, ctx, cfg, groq=groq, models=models), notes) if req.want_event
+        else _none("scenes"))
     basket_t = _safe("instamart", run_finder("instamart", req, mcp, ctx, basket_cfg), notes)
     food_t = _safe("food", run_finder("food", req, mcp, ctx, cfg), notes) if req.want_dessert else None
     dine_t = _dinner_near_venues(req, scenes, mcp, ctx, cfg, notes) if req.want_dinner else None
     ev, basket_r, food, dine = await asyncio.gather(scenes, basket_t, food_t or _none("food"), dine_t or _none("dineout"))
 
     basket = basket_r.options[0] if basket_r.options else None
-    result = solve(req, ev.options, dine.options, food.options, basket, cfg)
+    tables = list(dine.options)
+    result = solve(req, ev.options, tables, food.options, basket, cfg)
+    if (req.want_dinner and basket is not None and not any(p.event for p in result.plans)
+            and not any(t.search_origin is None for t in tables)):
+        # no event plan, and every table was measured from a venue: search near the requested area and re-solve
+        area = await _safe("dineout", run_finder("dineout", req, mcp, ctx, cfg), notes)
+        tables += area.options   # same restaurant may appear twice: once measured from a venue, once from the area
+        result = solve(req, ev.options, tables, food.options, basket, cfg)
     result.notes = notes
     if result.plans:
         await narrate(result.plans, groq, settings.get("groq_text_models", []))

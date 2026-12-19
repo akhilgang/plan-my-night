@@ -120,3 +120,25 @@ def test_form_keeps_no_dinner_and_time_window(fakes, monkeypatch):
     r = fakes["run"]
     assert not r.want_dinner and r.want_dessert
     assert (r.time_window.start, r.time_window.end) == (dt.time(21), dt.time(23, 30))
+
+
+def test_empty_sentence_opens_form_without_groq(fakes):
+    at = AppTest.from_file(APP, default_timeout=10).run()
+    at.button(key="go").click().run()
+    assert "parse" not in fakes and not at.exception
+    assert at.selectbox(key="f_area") is not None and at.checkbox(key="f_want_event").value is True
+
+
+def test_eventless_plan_card(fakes, monkeypatch):
+    from tests.test_solver import at as t_at, table
+
+    async def run(r, settings, basket, groq=None):
+        res = solve(r=req(want_event=False), events=[], tables=[table(slots=(t_at(20),))])
+        for p in res.plans:
+            p.why = "Why dinner"
+        return res
+    monkeypatch.setattr(planner, "run_plan", run)
+    at = AppTest.from_file(APP, default_timeout=10).run()
+    at.text_input(key="sentence").input("just dinner in Indiranagar").run()
+    at.button(key="go").click().run()
+    assert not at.exception and "Dinner at Resto r1" in text(at)
