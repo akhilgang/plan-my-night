@@ -32,6 +32,11 @@ SETTINGS = yaml.safe_load((ROOT / "config" / "settings.yaml").read_text())
 BASKET = yaml.safe_load((ROOT / "config" / "morning_basket.yaml").read_text())
 
 
+def rate_limited(notes: list[str]) -> bool:
+    """A finder swallowed a 429: stop the run rather than send more calls into a blocked gateway."""
+    return any("429" in n or "Too Many Requests" in n for n in notes)
+
+
 class Counting:
     def __init__(self, mcp):
         self.mcp, self.calls = mcp, 0
@@ -79,6 +84,10 @@ async def main() -> int:
                 print(f"[{i}] parsed={row['parsed']} plans={row.get('plans')} complete={row.get('complete')} "
                       f"no_plan={row.get('no_plan')} swiggy={row.get('swiggy_calls')} groq={row['groq_requests']} "
                       f"{row['latency_s']}s  {(row.get('top') or {}).get('event', '')}", flush=True)
+                if rate_limited(row.get("notes") or []):
+                    row["rate_limited"] = True
+                    print("Swiggy started rate-limiting mid-run; stopping here (this prompt's result is partial).")
+                    break
     except (Exception, asyncio.CancelledError) as e:
         print(friendly_error(e))
     out = ROOT / "traces" / f"planner-eval-{dt.datetime.now():%Y%m%d-%H%M%S}.json"
