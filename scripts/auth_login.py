@@ -30,7 +30,7 @@ from dotenv import load_dotenv  # noqa: E402
 
 load_dotenv()
 
-from core.auth import (  # noqa: E402
+from recipe_cart.swiggy.auth import (  # noqa: E402
     AuthError,
     TokenStore,
     finish_authorization,

@@ -22,10 +22,10 @@ from mcp import ClientSession
 from mcp.client.streamable_http import streamable_http_client
 from mcp.shared.exceptions import McpError
 
-from core import tool_registry as reg
-from core.auth import SwiggyAuth, TokenStore, base_url
-from core.tool_results import read_tool_data
-from core.tracer import NULL_TRACER, Tracer, scrub
+from recipe_cart.swiggy import registry as reg
+from recipe_cart.swiggy.auth import SwiggyAuth, TokenStore, base_url
+from recipe_cart.swiggy.results import read_tool_data
+from recipe_cart.tracer import NULL_TRACER, Tracer, scrub
 
 PATHS: dict[str, str] = {"food": "/food", "instamart": "/im", "dineout": "/dineout", "scenes": "/scenes"}
 
@@ -54,7 +54,7 @@ class TTLCache:
 class SwiggyMCP:
     """Async context manager holding a session per server."""
 
-    def __init__(self, servers: tuple[str, ...] = reg.SERVERS, tracer: Tracer = NULL_TRACER,
+    def __init__(self, servers: tuple[str, ...] = ("instamart",), tracer: Tracer = NULL_TRACER,
                  timeout_s: float = 30, cache_ttl_s: float = 300):
         self.servers = servers
         self.tracer = tracer
@@ -95,7 +95,7 @@ class SwiggyMCP:
 
     async def call(self, server: str, name: str, args: dict | None = None, *, allow_write: bool = False,
                    use_cache: bool = True) -> Any:
-        """Call a tool and return its machine-readable data (see core.tool_results)."""
+        """Call a tool and return its machine-readable data (see recipe_cart.swiggy.results)."""
         args = args or {}
         write = reg.is_write(server, name)  # type: ignore[arg-type]
         if write and not allow_write:

@@ -1,8 +1,8 @@
 import base64
 import hashlib
 
-from core.auth import Tokens, make_pkce
-from core.tracer import scrub
+from recipe_cart.swiggy.auth import Tokens, make_pkce
+from recipe_cart.tracer import scrub
 
 
 def test_pkce_s256():
