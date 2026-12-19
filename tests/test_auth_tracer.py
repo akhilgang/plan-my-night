@@ -20,3 +20,10 @@ def test_scrub_hashes_ids_and_coords():
     out = scrub({"addressId": "a1", "query": "gelato", "items": [{"lat": 12.9, "spinId": "x"}]})
     assert out["query"] == "gelato" and out["addressId"].startswith("h:")
     assert out["items"][0]["lat"].startswith("h:") and out["items"][0]["spinId"] == "x"
+
+
+def test_secrets_dir_is_at_repo_root():
+    from pathlib import Path
+
+    from recipe_cart.swiggy import auth
+    assert auth.SECRETS_DIR == Path(__file__).resolve().parent.parent / ".secrets"

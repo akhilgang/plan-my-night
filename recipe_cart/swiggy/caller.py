@@ -17,6 +17,8 @@ SERVER = "instamart"
 
 
 def is_rate_limit(e: BaseException) -> bool:
+    if isinstance(e, BaseExceptionGroup):
+        return any(is_rate_limit(x) for x in e.exceptions)
     status = getattr(getattr(e, "response", None), "status_code", None)
     text = str(e).lower()
     return status == 429 or "429" in text or "rate limit" in text or "too many requests" in text

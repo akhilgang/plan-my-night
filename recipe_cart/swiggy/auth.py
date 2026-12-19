@@ -24,7 +24,7 @@ from pathlib import Path
 
 import httpx
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]  # repo root
 SECRETS_DIR = ROOT / ".secrets"
 CLIENT_FILE = SECRETS_DIR / "client.json"
 TOKEN_FILE = SECRETS_DIR / "tokens.json"

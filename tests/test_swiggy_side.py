@@ -90,3 +90,36 @@ async def test_go_to_spins():
 
 async def test_go_to_failure_is_empty():
     assert await go_to_spins(caller(FakeInstamart(fail={"your_go_to_items"}))) == frozenset()
+
+
+def test_rate_limit_detected_inside_exception_group():
+    import httpx
+
+    from recipe_cart.swiggy.caller import is_rate_limit
+    req = httpx.Request("POST", "https://mcp.swiggy.com/im")
+    err = httpx.HTTPStatusError("x", request=req, response=httpx.Response(429, request=req))
+    assert is_rate_limit(BaseExceptionGroup("unhandled errors", [ValueError("a"), err]))
+    assert not is_rate_limit(BaseExceptionGroup("unhandled errors", [ValueError("a")]))
+
+
+async def test_cli_reports_rate_limit_at_connect(monkeypatch, capsys):
+    import importlib.util
+    from pathlib import Path
+
+    import httpx
+    spec = importlib.util.spec_from_file_location(
+        "cart_cli", Path(__file__).resolve().parent.parent / "scripts" / "cart.py")
+    cli = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(cli)
+
+    class Limited:
+        def __init__(self, *a, **k): ...
+        async def __aenter__(self):
+            req = httpx.Request("POST", "https://mcp.swiggy.com/im")
+            raise BaseExceptionGroup("unhandled errors", [httpx.HTTPStatusError(
+                "429", request=req, response=httpx.Response(429, request=req))])
+        async def __aexit__(self, *a): ...
+
+    monkeypatch.setattr(cli, "SwiggyMCP", Limited)
+    assert await cli.main(["poha for 2", "--no-groq"]) == 2
+    assert "rate limit" in capsys.readouterr().out.lower()

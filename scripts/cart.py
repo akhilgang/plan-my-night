@@ -24,6 +24,7 @@ load_dotenv()
 from recipe_cart.llm import optional_groq  # noqa: E402
 from recipe_cart.pipeline import plan_cart  # noqa: E402
 from recipe_cart.render import render_text  # noqa: E402
+from recipe_cart.swiggy.caller import is_rate_limit  # noqa: E402
 from recipe_cart.swiggy.client import SwiggyMCP  # noqa: E402
 
 SETTINGS = yaml.safe_load((ROOT / "config" / "settings.yaml").read_text())
@@ -44,6 +45,11 @@ async def main(argv: list[str] | None = None) -> int:
                                 models=SETTINGS["groq_text_models"], include_pantry=a.include_pantry,
                                 max_in_flight=SETTINGS["swiggy"]["max_concurrent_calls"],
                                 max_items=SETTINGS["cart"]["max_ingredients"])
+    except BaseException as e:  # noqa: BLE001
+        if not is_rate_limit(e):
+            raise
+        print("Swiggy rate limit (429) on this account right now; try again later.")
+        return 2
     finally:
         if groq:
             await groq.aclose()
