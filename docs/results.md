@@ -30,10 +30,37 @@ Ten fixed prompts (`scripts/baseline_single_agent.py: PROMPTS`) covering Indiran
 
 ## Rule-based planner
 
-⟨Live run pending. Swiggy's gateway returned 429 on every request, including the session handshake, from about 19:00 UTC on 18 Dec, after a day of debugging runs. `scripts/run_planner_eval.py --pause 15` fills this table.⟩
+### Live happy flow (19 Dec, 00:02 UTC)
 
-| Prompt | Plans | Top plan | Total / budget | Swiggy calls | Groq requests | Latency |
-|---|---|---|---|---|---|---|
+`scripts/plan.py "Date night Sunday in Indiranagar, 2 people, ₹3000 total, we like stand-up comedy"`, with Groq parsing the sentence and writing the why-line:
+
+```
+Indiranagar · Sun 20 Dec · 2 people · ₹3,000 · stand-up comedy
+
+━━ Plan 1: Middle Room ━━  ₹2,281 of ₹3,000 (₹719 left)
+     Sun 7:00 PM  event     Middle Room  [scenes]
+     Sun 9:50 PM  dessert   Food@149  [food]
+     Mon 8:00 AM  breakfast Breakfast basket  [instamart]
+   ₹ 1,780  Standing Pass × 2
+   ₹   225~ Dessert from Food@149 (before fees)
+   ₹   276  Breakfast basket
+   ⚑ dinner dropped to fit budget
+(16.0s)
+```
+
+- **Done end to end in 16 s.** All four servers were used, and every price came from a Swiggy tool result.
+- **Dinner was dropped:** tickets took ₹1,780 of the ₹3,000, and no table near the venue fit the remaining ₹1,220.
+- **Dineout returned no payload from `get_available_slots`** for some restaurants. Those restaurants are skipped and reported in the notes, not shown.
+
+### Why there's no 10-prompt table
+
+Swiggy's gateway rate-limits this account hard, with no `Retry-After` header:
+
+- From about 19:00 UTC on 18 Dec, after a day of debugging runs, it returned 429 on every request, including the session handshake.
+- It cleared at about 00:00 UTC, roughly 5 hours later.
+- One probe plus the single plan above (around 30 calls) was enough to trigger it again.
+
+Running ten prompts back to back isn't possible on this account. `scripts/run_planner_eval.py --pause 15` is ready for an account with a larger quota.
 
 ### What was verified so far
 

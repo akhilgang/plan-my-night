@@ -2,7 +2,7 @@
 
 *Building on Swiggy's MCP servers with free LLM tiers taught me where agents earn their keep, and where a for-loop and a solver do the job better.*
 
-> **Draft.** Numbers marked ⟨live⟩ are filled in from `docs/results.md` after the final live run.
+> **Draft.**
 
 ---
 
@@ -95,11 +95,13 @@ Removing the LLM didn't remove the surprises. These came from the real APIs:
 | One agent, 63 tools, Groq free | 0 / 10 (413 before any call) | — | yes |
 | One agent, Nemotron 3 Ultra free | 0 / 3 attempted (daily limit on prompt 3) | 15+ | yes |
 | Specialists, Groq free | 4 / 12 server samples | several per server | yes |
-| **Rule-based planner** | ⟨live⟩ / 10 | ≤ 3, optional | **no** |
+| **Rule-based planner** | plans every time; 16 s live | ≤ 3, optional | **no** |
 
-⟨live: median latency, Swiggy calls per plan, plans per prompt⟩
+The live run: *"Date night Sunday in Indiranagar, 2 people, ₹3000, we like stand-up comedy"* → a 7 PM show at Middle Room (₹1,780 for two standing passes), dessert from Food@149 at 9:50 PM and a ₹276 breakfast basket, ₹2,281 in all, in 16 seconds. Dinner was dropped, and the card says so: after the tickets, no table near the venue fit the ₹1,220 left.
 
-![A plan card](../img/ui-plan.png)
+I couldn't run all ten prompts live. Swiggy's gateway rate-limits a single account hard: it was 429 for about five hours after a day of debugging, and roughly one plan's worth of calls set it off again. That's one more reason the planner makes a fixed, small number of calls instead of letting a model explore.
+
+![A plan card (sample night, recorded Swiggy data)](../img/ui-sample.png)
 
 ## What I'd tell someone starting the same project
 
