@@ -9,19 +9,24 @@ from tests.fake_instamart import FakeInstamart
 def run(text, typed, include_pantry):
     return asyncio.run(plan_cart(text, FakeInstamart(), typed=typed, include_pantry=include_pantry))
 
-render_page(run)
+render_page(run, demo={demo})
 """
 
 
-def app():
-    return AppTest.from_string(SCRIPT, default_timeout=10).run()
+def app(demo=False):
+    return AppTest.from_string(SCRIPT.format(demo=demo), default_timeout=10).run()
 
 
-def test_page_loads_with_examples():
+def html(at):
+    return " ".join(m.value for m in at.markdown)
+
+
+def test_page_loads_with_hero_and_examples():
     at = app()
     assert not at.exception
-    assert at.title[0].value == "Recipe Cart"
+    assert "Recipe Cart" in html(at)
     assert at.button(key="go")
+    assert at.button(key="ex0")
 
 
 def test_typed_list_builds_cart():
@@ -31,11 +36,27 @@ def test_typed_list_builds_cart():
     at.text_area(key="items").input("banana 6 pcs\nyogurt 500 g\nsaffron 1 g\nsalt 5 g")
     at.button(key="go").click().run()
     assert not at.exception
-    md = " ".join(m.value for m in at.markdown)
+    md = html(at)
     assert "Yelakki Banana" in md and "Epigamia Greek Yogurt - Natural" in md
-    assert "₹368" in md and "₹500" in md
+    assert "₹368" in md and "₹500" in md and "₹132" in md   # total, budget, left
+    assert "rc-line" in md and "your usual" in md
     assert "saffron" in md and "salt" in md
     assert "Nothing is added to your Swiggy cart" in md
+
+
+def test_names_are_escaped():
+    at = app()
+    at.toggle(key="own_list").set_value(True).run()
+    at.text_area(key="items").input("<b>banana</b> 6 pcs")
+    at.button(key="go").click().run()
+    assert "<b>banana</b>" not in html(at)
+
+
+def test_example_chip_runs_that_dish():
+    at = app()
+    at.button(key="ex1").click().run()
+    assert not at.exception
+    assert "Dal tadka" in html(at)
 
 
 def test_unknown_dish_shows_message():
@@ -44,3 +65,8 @@ def test_unknown_dish_shows_message():
     at.button(key="go").click().run()
     assert not at.exception
     assert any("recipe book" in w.value for w in at.warning)
+
+
+def test_demo_banner():
+    assert "demo data" in html(app(demo=True)).lower()
+    assert "demo data" not in html(app()).lower()

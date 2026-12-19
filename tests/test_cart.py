@@ -80,3 +80,12 @@ def test_within_budget_keeps_first_choice():
 def test_skipped_pantry_carried_through():
     c = cart([(ing("paneer"), [opt("P", 90)])], skipped_pantry=[ing("salt", 5)])
     assert [i.name for i in c.skipped_pantry] == ["salt"]
+
+
+def test_budget_swap_prefers_option_that_covers_quantity():
+    picks = [(ing("curd", 500), [opt("PREMIUM", 328, "85 g x 6"),
+                                 opt("CAPPED", 70, "400 g", max_q=1),   # cheapest, but only 400 g
+                                 opt("COVERS", 52, "400 g")])]          # 2 x 52 = 104 for 800 g
+    c = cart(picks, budget=200)
+    (line,) = c.lines
+    assert (line.product.spin_id, line.packs, line.line_total) == ("COVERS", 2, 104)

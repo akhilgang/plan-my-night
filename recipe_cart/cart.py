@@ -56,7 +56,7 @@ def build_cart(dish: str, servings: int,
             if total() <= budget:
                 break
             cheapest = min((_line(l.ingredient, o) for o in options[id(l)]),
-                           key=lambda c: (c.line_total, "check quantity" in c.flags))
+                           key=lambda c: (bool(c.flags), c.line_total))  # covering lines first
             if cheapest.line_total < l.line_total:
                 cheapest.flags.append(f"switched to cheaper option (was {l.product.name}, ₹{_fmt(l.line_total)})")
                 lines[i] = cheapest
