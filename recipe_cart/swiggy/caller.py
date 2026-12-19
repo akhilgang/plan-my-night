@@ -60,5 +60,12 @@ class InstamartCaller:
             else:
                 self.notes.append(f"{what} failed: {type(e).__name__}: {str(e)[:120]}")
             return None
+        except BaseException as e:  # a 429 hit inside the MCP library surfaces as a cancellation
+            watch = getattr(self.mcp, "rate_watch", None)
+            if not (watch and watch.hit) or isinstance(e, (KeyboardInterrupt, SystemExit)):
+                raise
+            self.rate_limited = True
+            self.notes.append(f"Swiggy rate limit hit at {tool}; stopped making calls")
+            return None
         self.evidence.add(tool, args, data)
         return data

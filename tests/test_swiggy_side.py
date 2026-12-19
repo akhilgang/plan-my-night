@@ -141,3 +141,52 @@ def test_rate_limit_detected_in_exception_context_chain():
     assert is_rate_limit(last)
     loop = RuntimeError("x"); loop.__context__ = loop     # cycles don't hang
     assert not is_rate_limit(loop)
+
+
+async def test_rate_limit_watch_turns_startup_failure_into_rate_limited():
+    import asyncio
+
+    import httpx
+
+    from recipe_cart.swiggy.caller import is_rate_limit
+    from recipe_cart.swiggy.client import RateLimited, RateLimitWatch
+    watch = RateLimitWatch()
+    req = httpx.Request("POST", "https://mcp.swiggy.com/im")
+    await watch.on_response(httpx.Response(200, request=req))
+    assert watch.startup_error(asyncio.CancelledError()) is None      # not ours to explain
+    await watch.on_response(httpx.Response(429, request=req))
+    err = watch.startup_error(asyncio.CancelledError("Cancelled via cancel scope"))
+    assert isinstance(err, RateLimited) and is_rate_limit(err)
+
+
+async def test_caller_treats_cancellation_after_429_as_rate_limit():
+    import asyncio
+
+    from recipe_cart.swiggy.client import RateLimitWatch
+
+    class Hidden429(FakeInstamart):
+        def __init__(self):
+            super().__init__()
+            self.rate_watch = RateLimitWatch()
+
+        async def call(self, server, name, args=None, **kw):
+            self.calls.append((server, name, dict(args or {})))
+            self.rate_watch.hit = True
+            raise asyncio.CancelledError("Cancelled via cancel scope")
+
+    c = caller(Hidden429())
+    assert await c.call("search_products", {"query": "banana"}) is None
+    assert c.rate_limited
+
+
+async def test_caller_lets_real_cancellation_through():
+    import asyncio
+
+    import pytest
+
+    class Cancelled(FakeInstamart):
+        async def call(self, *a, **k):
+            raise asyncio.CancelledError()
+
+    with pytest.raises(asyncio.CancelledError):
+        await caller(Cancelled()).call("search_products", {"query": "banana"})

@@ -32,6 +32,25 @@ PATHS: dict[str, str] = {"food": "/food", "instamart": "/im", "dineout": "/dineo
 RETRYABLE_RPC = {-32000, -32603}  # too-many-requests / internal
 
 
+class RateLimited(RuntimeError):
+    """Swiggy answered 429 (too many requests); the limit is account-wide."""
+
+
+class RateLimitWatch:
+    """Notes any 429 on the client's own HTTP traffic. The MCP library hits it in a background
+    task and only a bare cancellation reaches the caller, so we can't see it any other way."""
+
+    def __init__(self) -> None:
+        self.hit = False
+
+    async def on_response(self, response: httpx.Response) -> None:
+        if response.status_code == 429:
+            self.hit = True
+
+    def startup_error(self, exc: BaseException) -> RateLimited | None:
+        return RateLimited("Swiggy rate limit (429) on this account") if self.hit else None
+
+
 class ToolNotAllowed(PermissionError):
     pass
 
@@ -63,12 +82,27 @@ class SwiggyMCP:
         self.sessions: dict[str, ClientSession] = {}
         self.server_info: dict[str, Any] = {}
         self._stack = AsyncExitStack()
+        self.rate_watch = RateLimitWatch()
 
     async def __aenter__(self) -> "SwiggyMCP":
+        try:
+            return await self._open()
+        except BaseException as e:  # noqa: BLE001 - a 429 at startup arrives as a bare cancellation
+            limited = self.rate_watch.startup_error(e)
+            if limited is None:
+                raise
+            try:
+                await self._stack.aclose()
+            except BaseException:  # noqa: BLE001 - the library's teardown is already broken here
+                pass
+            raise limited from None
+
+    async def _open(self) -> "SwiggyMCP":
         auth = SwiggyAuth(TokenStore())
         for s in self.servers:  # sequential on purpose (docs: rate-limits)
             http = await self._stack.enter_async_context(
-                httpx.AsyncClient(auth=auth, timeout=httpx.Timeout(self.timeout_s, read=60))
+                httpx.AsyncClient(auth=auth, timeout=httpx.Timeout(self.timeout_s, read=60),
+                                  event_hooks={"response": [self.rate_watch.on_response]})
             )
             read, write, _ = await self._stack.enter_async_context(
                 streamable_http_client(base_url() + PATHS[s], http_client=http)
