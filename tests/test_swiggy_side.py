@@ -1,0 +1,92 @@
+import pytest
+
+from recipe_cart.evidence import Evidence
+from recipe_cart.schemas import Ingredient
+from recipe_cart.search import go_to_spins, search_all
+from recipe_cart.swiggy.caller import InstamartCaller
+from recipe_cart.swiggy.client import ToolNotAllowed
+from recipe_cart.swiggy.session import resolve_address
+from tests.fake_instamart import ADDRESS, FakeInstamart
+
+
+def caller(fake, address=ADDRESS):
+    return InstamartCaller(fake, Evidence("instamart"), address)
+
+
+async def test_caller_injects_address_and_records_evidence():
+    fake = FakeInstamart()
+    c = caller(fake)
+    data = await c.call("search_products", {"query": "banana"})
+    assert data["products"]
+    assert fake.calls == [("instamart", "search_products", {"query": "banana", "addressId": ADDRESS})]
+    (rec,) = c.evidence.records
+    assert rec.tool == "search_products" and "addressId" not in rec.args
+    assert c.calls == 1
+
+
+async def test_caller_turns_errors_into_notes_without_address():
+    c = caller(FakeInstamart(fail={"banana"}))
+    assert await c.call("search_products", {"query": "banana"}) is None
+    assert len(c.notes) == 1 and "banana" in c.notes[0] and ADDRESS not in c.notes[0]
+
+
+async def test_caller_stops_after_rate_limit():
+    fake = FakeInstamart(rate_limit_after=1)
+    c = caller(fake)
+    assert await c.call("search_products", {"query": "banana"})
+    assert await c.call("search_products", {"query": "apple"}) is None
+    assert c.rate_limited
+    assert await c.call("search_products", {"query": "yogurt"}) is None
+    assert len(fake.calls) == 2  # third call never sent
+    assert any("rate limit" in n.lower() for n in c.notes)
+
+
+async def test_caller_refuses_write_tools():
+    with pytest.raises(ToolNotAllowed):
+        await caller(FakeInstamart()).call("update_cart", {})
+
+
+async def test_resolve_address_uses_swiggy_default():
+    fake = FakeInstamart()
+    c = InstamartCaller(fake, Evidence("instamart"))
+    choice = await resolve_address(c)
+    assert choice.address_id == ADDRESS and not choice.needs_confirmation
+    assert c.address_id == ADDRESS
+    assert fake.calls[0] == ("instamart", "get_addresses", {})
+
+
+async def test_resolve_address_flags_ambiguous_choice():
+    fake = FakeInstamart(addresses={"addresses": [{"id": "a"}, {"id": "b"}],
+                                    "resolution": {"defaultAddressId": "a",
+                                                   "resolutionSource": "ranked_saved_address"}})
+    choice = await resolve_address(InstamartCaller(fake, Evidence("instamart")))
+    assert choice.address_id == "a" and choice.needs_confirmation
+
+
+async def test_resolve_address_none_saved():
+    fake = FakeInstamart(addresses={"addresses": []})
+    choice = await resolve_address(InstamartCaller(fake, Evidence("instamart")))
+    assert choice.address_id is None
+
+
+async def test_search_all_one_call_per_ingredient_and_throttled():
+    fake = FakeInstamart()
+    items = [Ingredient(name=n, qty=1, unit="pcs") for n in ("banana", "apple", "yogurt", "banana")]
+    out = await search_all(caller(fake), items, max_in_flight=2)
+    assert set(out) == {"banana", "apple", "yogurt"}
+    assert sum(1 for _, n, _ in fake.calls if n == "search_products") == 3
+
+
+async def test_search_all_marks_failed_as_none():
+    out = await search_all(caller(FakeInstamart(fail={"apple"})),
+                           [Ingredient(name=n, qty=1, unit="pcs") for n in ("banana", "apple")])
+    assert out["apple"] is None and out["banana"]
+
+
+async def test_go_to_spins():
+    spins = await go_to_spins(caller(FakeInstamart()))
+    assert "B4APYWDWMY" in spins
+
+
+async def test_go_to_failure_is_empty():
+    assert await go_to_spins(caller(FakeInstamart(fail={"your_go_to_items"}))) == frozenset()
