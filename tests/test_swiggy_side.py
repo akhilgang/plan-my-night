@@ -123,3 +123,21 @@ async def test_cli_reports_rate_limit_at_connect(monkeypatch, capsys):
     monkeypatch.setattr(cli, "SwiggyMCP", Limited)
     assert await cli.main(["poha for 2", "--no-groq"]) == 2
     assert "rate limit" in capsys.readouterr().out.lower()
+
+
+def test_rate_limit_detected_in_exception_context_chain():
+    import asyncio
+
+    import httpx
+
+    from recipe_cart.swiggy.caller import is_rate_limit
+    req = httpx.Request("POST", "https://mcp.swiggy.com/im")
+    limited = BaseExceptionGroup("unhandled errors", [httpx.HTTPStatusError(
+        "429", request=req, response=httpx.Response(429, request=req))])
+    outer = RuntimeError("Attempted to exit cancel scope in a different task")
+    outer.__context__ = limited
+    last = asyncio.CancelledError("Cancelled via cancel scope")
+    last.__context__ = outer
+    assert is_rate_limit(last)
+    loop = RuntimeError("x"); loop.__context__ = loop     # cycles don't hang
+    assert not is_rate_limit(loop)
