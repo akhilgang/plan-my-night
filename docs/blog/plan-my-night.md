@@ -95,11 +95,13 @@ Removing the LLM didn't remove the surprises. These came from the real APIs:
 | One agent, 63 tools, Groq free | 0 / 10 (413 before any call) | — | yes |
 | One agent, Nemotron 3 Ultra free | 0 / 3 attempted (daily limit on prompt 3) | 15+ | yes |
 | Specialists, Groq free | 4 / 12 server samples | several per server | yes |
-| **Rule-based planner** | plans every time; 16 s live | ≤ 3, optional | **no** |
+| **Rule-based planner** | 10 / 10 ran · 6 plans · 0 with dinner | ≤ 3, optional | **no** |
 
 The live run: *"Date night Sunday in Indiranagar, 2 people, ₹3000, we like stand-up comedy"* → a 7 PM show at Middle Room (₹1,780 for two standing passes), dessert from Food@149 at 9:50 PM and a ₹276 breakfast basket, ₹2,281 in all, in 16 seconds. Dinner was dropped, and the card says so: after the tickets, no table near the venue fit the ₹1,220 left.
 
-I couldn't run all ten prompts live. Swiggy's gateway rate-limits a single account hard: it was 429 for about five hours after a day of debugging, and roughly one plan's worth of calls set it off again. That's one more reason the planner makes a fixed, small number of calls instead of letting a model explore.
+All ten prompts then ran live in a median 7.3 seconds, with 10–24 Swiggy calls each, every sentence parsed, and no invented numbers. The results were honest but thin. Six prompts got a plan, none of them with dinner, and four came back over budget. Every plan was the same show. Called with just a location, `discover_events` returns only eight featured events for the next two weeks, so most dates have a single candidate. The data was there behind genre chips (`get_events_collection`). My finder just never asked. That's the price of rules: an agent might have browsed the chips; my for-loop does exactly what I wrote.
+
+Swiggy's gateway also rate-limits a single account hard. It was 429 for about five hours after a day of debugging, and roughly one plan's worth of calls set it off again. That's one more reason the planner makes a fixed, small number of calls instead of letting a model explore.
 
 ![A plan card (sample night, recorded Swiggy data)](../img/ui-sample.png)
 
