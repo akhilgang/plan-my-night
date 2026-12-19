@@ -16,6 +16,8 @@ from core.schemas import EventPick, EventSelection, NightRequest
 ON_SALE = "ENTITIES_DISCOVERY_STATE_ON_SALE"
 MAX_EVENTS_TO_OPEN = 5
 MAX_PICKS = 3
+MAX_SEARCHES = 2   # one search_events per interest: the featured list alone has only ~8 events for two weeks
+_CITY = re.compile(r"bangalore|bengaluru", re.I)
 _SPECIAL_TICKET = re.compile(r"kid|child|\(\d+\s*guests?\)|group|couple|table for", re.I)
 _DATE = re.compile(r"(\d{1,2})\s+([A-Za-z]{3})")
 
@@ -71,7 +73,17 @@ async def rank_by_vibe(events: list[dict], vibe: list[str], client, models: list
 
 async def find_events(req: NightRequest, caller: Caller, cfg: dict, groq=None, models: list[str] = ()) -> EventSelection:
     data = await caller.call("discover_events", {}) or {}
-    rows = [e for e in data.get("events") or [] if e.get("eventId") and _row_may_include(e.get("date", ""), req.date)]
+    found = list(data.get("events") or [])
+    searches = await asyncio.gather(*(caller.call("search_events", {"query": v}) for v in req.vibe[:MAX_SEARCHES]))
+    for s in searches:   # search is city-agnostic: keep Bengaluru suggestions only
+        found += [e for e in (s or {}).get("suggestions") or [] if _CITY.search(e.get("location") or "")]
+    seen: set[str] = set()
+    rows = []
+    for e in found:
+        eid = str(e.get("eventId") or "")
+        if eid and eid not in seen and _row_may_include(e.get("date", ""), req.date):
+            seen.add(eid)
+            rows.append(e)
     scores = {str(e["eventId"]): keyword_score(e.get("eventName", ""), req.vibe) for e in rows}
     if req.vibe and groq is not None and rows and not any(scores.values()):
         scores = await rank_by_vibe(rows, req.vibe, groq, list(models))

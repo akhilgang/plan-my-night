@@ -222,3 +222,36 @@ async def test_find_events_uses_llm_only_without_keyword_hits():
     r2 = req(vibe=["brunch"])
     await find_events(r2, Caller(FakeMCP(scenes_responses()), "scenes", r2, CTX), {}, groq=llm2, models=["m"])
     assert llm2.calls == []
+
+
+# ----------------------------------------------------------------------------- Scenes: search by interest
+
+def _search_only_responses():
+    """The fixture event is missing from the featured list and only reachable through search_events."""
+    r = scenes_responses()
+    r[("scenes", "discover_events")] = {"events": [], "collectionChips": []}
+    r[("scenes", "search_events")] = lambda a: {"suggestions": [
+        {"eventId": "999", "eventName": "Brunch Party Hyderabad", "location": "Madhapur, Hyderabad"},
+        {"eventId": "100116232", "eventName": "Brunch Ka Scene", "location": "Jollygunj, Bangalore"},
+    ]} if a.get("query") == "brunch" else {"suggestions": []}
+    return r
+
+
+async def test_scenes_searches_each_interest_and_keeps_bengaluru():
+    mcp = FakeMCP(_search_only_responses())
+    res = await run_finder("scenes", req(vibe=["brunch", "jazz", "comedy"]), mcp, CTX, {})
+    assert [o.id for o in res.options] == ["100116232"]
+    assert [a["query"] for s, n, a in mcp.calls if n == "search_events"] == ["brunch", "jazz"]   # at most 2
+    opened = [a["eventId"] for s, n, a in mcp.calls if n == "list_event_shows"]
+    assert "999" not in opened
+
+
+async def test_searched_event_gets_locality_from_location():
+    res = await run_finder("scenes", req(vibe=["brunch"]), FakeMCP(_search_only_responses()), CTX, {})
+    assert res.options[0].area == "Jollygunj"
+
+
+async def test_no_interests_means_no_search():
+    mcp = FakeMCP(scenes_responses())
+    await run_finder("scenes", req(), mcp, CTX, {})
+    assert not [n for s, n, a in mcp.calls if n == "search_events"]
