@@ -87,3 +87,21 @@ def test_cart_shows_where_the_money_goes():
     assert "Vegetables &amp; fruit" in md and "Dairy" in md
     assert "How it works" not in md                        # steps give way to the cart
     assert 'class="rc-icon"' in md and "<svg" in md.split('class="rc-icon"')[1][:200]
+
+
+def test_product_photo_sits_over_the_drawing():
+    from app.ui import _line
+    from recipe_cart.packs import parse_pack
+    from recipe_cart.schemas import CartLine, Ingredient, ProductOption
+    url = "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/a-1.png"
+    o = ProductOption(spin_id="S", name="Onion (Pyaz)", brand="", pack_text="1 kg", pack=parse_pack("1 kg"),
+                      price=58, mrp=79, rating=None, max_quantity=5, in_stock=True, image_url=url)
+    line = CartLine(ingredient=Ingredient(name="onion", qty=500, unit="g"), product=o, packs=1,
+                    line_total=58, flags=[])
+    out = _line(line)
+    assert "<svg" in out                                       # drawing stays as the fallback
+    assert 'class="rc-photo"' in out and "w_96,h_96" in out and "background-image:url(" in out
+    assert 'aria-label="Onion (Pyaz)"' in out and "<img" not in out
+    no_photo = _line(CartLine(ingredient=line.ingredient, product=ProductOption(
+        **{**o.__dict__, "image_url": None}), packs=1, line_total=58, flags=[]))
+    assert "rc-photo" not in no_photo

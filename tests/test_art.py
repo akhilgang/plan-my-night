@@ -51,3 +51,11 @@ def test_spend_split_empty():
 def test_svgs_are_well_formed(svg):
     root = ET.fromstring(svg)
     assert root.tag.endswith("svg") and root.get("viewBox")
+
+
+def test_thumbnail_asks_swiggy_for_a_small_image():
+    from app.art import thumb_url
+    url = "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/a-1.png"
+    assert thumb_url(url) == ("https://media-assets.swiggy.com/swiggy/image/upload/"
+                              "fl_lossy,f_auto,q_auto,w_96,h_96,c_pad,b_white/NI_CATALOG/IMAGES/CIW/a-1.png")
+    assert thumb_url(None) is None

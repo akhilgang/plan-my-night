@@ -28,7 +28,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 5,
-     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order."
+     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order.",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/11/0cc2517c-af20-42f2-8ec9-9d1e4d25ab52_BYM8C5167H_1.jpg"
     }
    ],
    "productId": "XC3J58DTKQ",
@@ -61,7 +62,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 5,
-     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order."
+     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order.",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/8/23/7dad4062-ef56-4321-b92f-92d4dc4d62e0_9418_2.png"
     }
    ],
    "productId": "XU3WG7463P",
@@ -94,7 +96,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 2,
-     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+     "maxQuantityMessage": "That’s all we have in stock at the moment!",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/11/988e6ca2-f906-4c75-ba24-2c132b38dd4f_SPTUC142PW_1.jpg"
     },
     {
      "spinId": "SPTUC142PW",
@@ -116,7 +119,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 4,
-     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+     "maxQuantityMessage": "That’s all we have in stock at the moment!",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/11/988e6ca2-f906-4c75-ba24-2c132b38dd4f_SPTUC142PW_1.jpg"
     }
    ],
    "productId": "VPVUBXX6J2",
@@ -149,7 +153,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 3,
-     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+     "maxQuantityMessage": "That’s all we have in stock at the moment!",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/11/d15d5317-eb6b-4a1b-b5d3-79a01f81fb12_6ZO1QRS8O3_1.jpg"
     },
     {
      "spinId": "6ZO1QRS8O3",
@@ -171,7 +176,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 5,
-     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order."
+     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order.",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/11/d15d5317-eb6b-4a1b-b5d3-79a01f81fb12_6ZO1QRS8O3_1.jpg"
     }
    ],
    "productId": "X7L4VSY9CN",
@@ -261,7 +267,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 5,
-     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order."
+     "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order.",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/25/e5c52ce7-7f06-419a-a34f-f55757c12537_11485_1.png"
     }
    ],
    "productId": "E1I7154VT4",
@@ -348,7 +355,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 3,
-     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+     "maxQuantityMessage": "That’s all we have in stock at the moment!",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/12/20e8d570-5198-4f54-b049-0a5019be75ef_347394_1.png"
     }
    ],
    "productId": "NDVKDPBW26",
@@ -379,7 +387,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 1,
-     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+     "maxQuantityMessage": "That’s all we have in stock at the moment!",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/14/21a7a736-909a-41ee-9aaf-a8020f15b3a9_NPI-165594_1_20260914_053755.png"
     }
    ],
    "productId": "OWU2JAXD8M",
@@ -443,7 +452,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 3,
-     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+     "maxQuantityMessage": "That’s all we have in stock at the moment!",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/2/033d1980-fec8-4298-b7f2-7141981bee6c_NPI-141358_1_20260602_052933.png"
     }
    ],
    "productId": "XM1JLB33ND",
@@ -474,7 +484,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 1,
-     "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+     "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order.",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/14/4f2cf5e3-5504-4664-adab-604364dfc4fa_NPI-165585_1_20260914_051653.png"
     }
    ],
    "productId": "DHK20XBE6D",
@@ -510,7 +521,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 1,
-     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+     "maxQuantityMessage": "That’s all we have in stock at the moment!",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/30/6f262118-c0e3-4629-96f9-5f5251c6939a_192781-1.png"
     },
     {
      "spinId": "0PQVLLLND3",
@@ -535,7 +547,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 2,
-     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+     "maxQuantityMessage": "That’s all we have in stock at the moment!",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/30/6f262118-c0e3-4629-96f9-5f5251c6939a_192781-1.png"
     },
     {
      "spinId": "TOD00MN6M8",
@@ -560,7 +573,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 5,
-     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+     "maxQuantityMessage": "That’s all we have in stock at the moment!",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/30/6f262118-c0e3-4629-96f9-5f5251c6939a_192781-1.png"
     },
     {
      "spinId": "H64AIGVRUX",
@@ -583,7 +597,8 @@
       "value": "12",
       "unit": "MINS"
      },
-     "vegClassifier": "VEG_CLASSIFIER_INVALID"
+     "vegClassifier": "VEG_CLASSIFIER_INVALID",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/30/6f262118-c0e3-4629-96f9-5f5251c6939a_192781-1.png"
     }
    ],
    "productId": "BYTAZCXHKE",
@@ -733,7 +748,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 6,
-     "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+     "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order.",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/22/3f202b3f-38ba-42ef-882f-7f2d9a602800_NPI-143316_1_20260612_124648.png"
     }
    ],
    "productId": "7VDH0J0F7O",
@@ -776,7 +792,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 1,
-     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+     "maxQuantityMessage": "That’s all we have in stock at the moment!",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/5/8fa4a374-cb80-4b8c-a85f-a40e9fec9c10_0_Hero_MN_5e7e8a82-6fc1-41d6-9e39-b7526db0107b.png"
     },
     {
      "spinId": "ZG23UQYTZT",
@@ -801,7 +818,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 2,
-     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+     "maxQuantityMessage": "That’s all we have in stock at the moment!",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/5/8fa4a374-cb80-4b8c-a85f-a40e9fec9c10_0_Hero_MN_5e7e8a82-6fc1-41d6-9e39-b7526db0107b.png"
     },
     {
      "spinId": "ZVP2BM03A1",
@@ -826,7 +844,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 3,
-     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+     "maxQuantityMessage": "That’s all we have in stock at the moment!",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/5/8fa4a374-cb80-4b8c-a85f-a40e9fec9c10_0_Hero_MN_5e7e8a82-6fc1-41d6-9e39-b7526db0107b.png"
     },
     {
      "spinId": "1PYHJ1F6NQ",
@@ -851,7 +870,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 6,
-     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+     "maxQuantityMessage": "That’s all we have in stock at the moment!",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/5/8fa4a374-cb80-4b8c-a85f-a40e9fec9c10_0_Hero_MN_5e7e8a82-6fc1-41d6-9e39-b7526db0107b.png"
     }
    ],
    "productId": "MK5RZL3ODI",
@@ -919,7 +939,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 1,
-     "maxQuantityMessage": "That’s all we have in stock at the moment!"
+     "maxQuantityMessage": "That’s all we have in stock at the moment!",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/bd0498a3-c2c2-4443-9619-bdc94ebb075a_8AB343QI3W_MN_11022026.png"
     }
    ],
    "productId": "SV3BTBSKM8",
@@ -1106,7 +1127,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 3,
-     "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+     "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order.",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/16/101c4b41-e015-4d4b-83e8-3cc90a697031_224007-1.png"
     },
     {
      "spinId": "2CL6FLHUYY",
@@ -1131,7 +1153,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 6,
-     "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+     "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order.",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/16/101c4b41-e015-4d4b-83e8-3cc90a697031_224007-1.png"
     }
    ],
    "productId": "DFF2HZ02MX",
@@ -1174,7 +1197,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 1,
-     "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+     "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order.",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/ccb7c401-2c7b-49f0-9788-66a849d710d6_8Y6ZTLZUNZ_MN_11022026.png"
     },
     {
      "spinId": "Q1TPKRWODH",
@@ -1199,7 +1223,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 1,
-     "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+     "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order.",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/ccb7c401-2c7b-49f0-9788-66a849d710d6_8Y6ZTLZUNZ_MN_11022026.png"
     },
     {
      "spinId": "4FGCZYPM0U",
@@ -1224,7 +1249,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 3,
-     "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+     "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order.",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/ccb7c401-2c7b-49f0-9788-66a849d710d6_8Y6ZTLZUNZ_MN_11022026.png"
     },
     {
      "spinId": "8Y6ZTLZUNZ",
@@ -1249,7 +1275,8 @@
      },
      "vegClassifier": "VEG_CLASSIFIER_INVALID",
      "maxQuantity": 6,
-     "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+     "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order.",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/ccb7c401-2c7b-49f0-9788-66a849d710d6_8Y6ZTLZUNZ_MN_11022026.png"
     }
    ],
    "productId": "VFG8V8CM66",

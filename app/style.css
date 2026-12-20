@@ -120,3 +120,7 @@ div.stButton > button[kind="primary"]:hover { background: var(--green-dark); col
   .rc-hero-art { opacity: .25; right: -30px; }
   .rc-steps-grid { grid-template-columns: 1fr; }
 }
+
+/* Instamart photo over the drawing; if it can't load, the drawing shows through. */
+.rc-icon { position: relative; overflow: hidden; }
+.rc-photo { position: absolute; inset: 0; border-radius: 12px; background: center / contain no-repeat; }

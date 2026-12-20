@@ -53,6 +53,7 @@ class ProductOption:
     in_stock: bool
     similar: bool = False   # came from Swiggy's "similarProducts", not a direct hit
     go_to: bool = False     # one of the user's usual items
+    image_url: str | None = None   # Instamart's product photo, only from Swiggy's own image host
 
 
 @dataclass

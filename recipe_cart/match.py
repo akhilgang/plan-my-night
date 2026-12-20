@@ -113,6 +113,19 @@ def _float(x):
         return None
 
 
+_IMAGE = re.compile(r"https://media-assets\.swiggy\.com/swiggy/image/upload/[A-Za-z0-9/_.,-]+")
+
+
+def _image(url) -> str | None:
+    """Keep a photo only if it's on Swiggy's image host and safe to put in a page as-is."""
+    return url if isinstance(url, str) and _IMAGE.fullmatch(url) else None
+
+
+def _product_image(p: dict) -> str | None:
+    """Pack sizes of one product share a photo: use a sibling pack's when this one has none."""
+    return next((u for u in (_image(v.get("imageUrl")) for v in p.get("variations") or []) if u), None)
+
+
 def options_from_search(data: dict, go_to: frozenset[str] = frozenset()) -> list[ProductOption]:
     seen, out = set(), []
     for v, p, similar in _variations(data):
@@ -135,6 +148,7 @@ def options_from_search(data: dict, go_to: frozenset[str] = frozenset()) -> list
             in_stock=bool(v.get("isInStockAndAvailable")),
             similar=similar,
             go_to=sid in go_to,
+            image_url=_image(v.get("imageUrl")) or _product_image(p),
         ))
     return out
 

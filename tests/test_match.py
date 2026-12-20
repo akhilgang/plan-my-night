@@ -246,3 +246,35 @@ def test_peanuts_are_not_a_namkeen_snack():
     raw = _opt("Tata Sampann Peanuts (Moongphali)", "500 g", 110)
     snack = _opt("Bikano Tasty Peanut", "400 g", 96)
     assert [o.name for o in rank(ing, [snack, raw], rules)] == [raw.name]
+
+
+def _one(image):
+    v = {"spinId": "S1", "displayName": "Onion (Pyaz)", "quantityDescription": "1 kg",
+         "price": {"offerPrice": 58, "mrp": 79}, "isInStockAndAvailable": True}
+    if image is not None:
+        v["imageUrl"] = image
+    return {"products": [{"displayName": "Onion (Pyaz)", "variations": [v]}]}
+
+
+def test_product_image_is_kept_from_swiggys_image_host():
+    url = "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/15/ab-1.png"
+    (o,) = options_from_search(_one(url))
+    assert o.image_url == url
+
+
+@pytest.mark.parametrize("bad", [None, "", "http://media-assets.swiggy.com/swiggy/image/upload/x.png",
+                                 "https://evil.example/x.png",
+                                 "https://media-assets.swiggy.com/swiggy/image/upload/x.png');background:url(1",
+                                 "https://media-assets.swiggy.com.evil.example/x.png"])
+def test_other_image_urls_are_dropped(bad):
+    (o,) = options_from_search(_one(bad))
+    assert o.image_url is None
+
+
+def test_a_pack_without_a_photo_uses_its_sibling_packs_photo():
+    url = "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/masti-1.png"
+    base = {"displayName": "Amul Masti Dahi", "price": {"offerPrice": 37}, "isInStockAndAvailable": True}
+    data = {"products": [{"displayName": "Amul Masti Dahi", "variations": [
+        {**base, "spinId": "A", "quantityDescription": "380 g x 2"},
+        {**base, "spinId": "B", "quantityDescription": "380 g", "imageUrl": url}]}]}
+    assert [o.image_url for o in options_from_search(data)] == [url, url]

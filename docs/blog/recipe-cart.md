@@ -135,18 +135,20 @@ A Streamlit page:
 - before the first search, three illustrated "how it works" cards; they give way to the cart once there is one;
 - total, product count and budget tiles, with a budget bar;
 - **"Where the money goes"**: one bar split by category (vegetables & fruit, dairy, grains & dal, eggs & meat, pantry), with every amount in the legend;
-- one card per product, each with a small illustration of the ingredient and a coloured square linking it to its category in the bar. Badges are amber for information such as a swap, red for something to check;
+- one card per product, with Instamart's own product photo (or a small drawing of the ingredient when there's no photo) and a coloured square linking it to its category in the bar. Badges are amber for information such as a swap, red for something to check;
 - chips for items not found and pantry items skipped;
 - a footer with the call count and *"Nothing is added to your Swiggy cart."*
 
-All the art is about 25 flat SVG drawings in one Python file (`app/art.py`): onion, tomato, paneer, a bowl of curd, a sack of rice, a jar for anything ground or pasted, and so on. Each ingredient name maps to a drawing with a small set of rules. The product type wins over what's in its name, so "ginger garlic paste" gets the jar, not a ginger root. There are no image licences and no extra hosts to load from, and every icon looks the same on every phone, which emoji don't.
+All the art is about 25 flat SVG drawings in one Python file (`app/art.py`): onion, tomato, paneer, a bowl of curd, a sack of rice, a jar for anything ground or pasted, and so on. Each ingredient name maps to a drawing with a small set of rules. The product type wins over what's in its name, so "ginger garlic paste" gets the jar, not a ginger root. Every icon looks the same on every phone, which emoji don't.
+
+The product photos come from the `imageUrl` Instamart returns with each pack size. The original images are 26–300 KB PNGs, but Swiggy's image server resizes on request: asking for a 96 px version returns about 1.7 KB of WebP. A ten-item cart adds roughly 17 KB. Each photo sits as a background layer over the drawing, so if it fails to load you see the onion drawing instead of a broken image. URLs are accepted only from Swiggy's image host, so search data can't inject anything else into the page.
 
 I ran two design-critique passes. The first found that the hero pushed the cart below the fold, and that a correct cart looked broken because every flag was red. The second found that the page had no real imagery, relying on emoji that render differently on each phone, and nothing visual about the cart as a whole. Both rounds are fixed. The spend bar uses a colour palette that was checked with a colour-blindness validator, and because some of its colours are light, every amount is also printed as text.
 
 ## Testing
 
-- **217 unit and integration tests**, all on recorded data. They cover pack parsing, matching, the budget steps, the dish step with a fake Groq, the caller (address injection, 429 stop, write tools refused), the pipeline with a fake Instamart, and the page through Streamlit's AppTest.
-- **3 end-to-end UI checks** in Chromium against the real app: the first screen shows its illustrated steps, a typed list becomes a priced cart, and a tight budget forces a flagged swap. They check what a person would see, and save the screenshots in this post.
+- **227 unit and integration tests**, all on recorded data. They cover pack parsing, matching, the budget steps, the dish step with a fake Groq, the caller (address injection, 429 stop, write tools refused), the pipeline with a fake Instamart, and the page through Streamlit's AppTest.
+- **3 end-to-end UI checks** in Chromium against the real app: the first screen shows its illustrated steps, a typed list becomes a priced cart with product photos, and a tight budget forces a flagged swap. They check what a person would see, and save the screenshots in this post.
 
 ## Live results
 

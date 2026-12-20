@@ -8,7 +8,7 @@ from typing import Callable
 
 import streamlit as st
 
-from app.art import EMBLEM, HERO, STEPS, category, category_color, ingredient_svg, spend_split
+from app.art import EMBLEM, HERO, STEPS, thumb_url, category, category_color, ingredient_svg, spend_split
 from recipe_cart.cart import _fmt
 
 EXAMPLES = ["Paneer butter masala for 4, under ₹600", "Dal tadka for 2", "Egg fried rice for 2"]
@@ -95,7 +95,11 @@ def _line(l) -> str:
                 else f'<span class="rc-badge flag">⚠ {escape(f)}</span>' for f in l.flags)
     each = f"<small>₹{_fmt(l.product.price)} each</small>" if l.packs > 1 else ""
     name = l.ingredient.name
-    return (f'<div class="rc-line"><div class="rc-icon">{ingredient_svg(name)}</div>'
+    thumb = thumb_url(l.product.image_url)
+    # A background layer, not an <img>: if the photo can't load, nothing covers the drawing.
+    photo = (f'<span class="rc-photo" role="img" aria-label="{escape(l.product.name)}" '
+             f"style=\"background-image:url('{escape(thumb)}')\"></span>" if thumb else "")
+    return (f'<div class="rc-line"><div class="rc-icon">{ingredient_svg(name)}{photo}</div>'
             f'<div><div class="rc-ing"><i style="background:{category_color(name)}" title="{escape(category(name))}">'
             f'</i>{escape(name)}</div>'
             f'<div class="rc-prod">{escape(l.product.name)}</div>'

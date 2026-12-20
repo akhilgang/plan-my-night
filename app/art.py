@@ -204,3 +204,15 @@ STEPS = [
       'fill="#1F6F50"/><circle cx="100" cy="20" r="14" fill="#F2A33A"/><text x="100" y="26" text-anchor="middle" '
       'font-size="17" font-weight="700" fill="#FFFFFF" font-family="sans-serif">₹</text></svg>',
 ]
+
+
+_UPLOAD = "/swiggy/image/upload/"
+# ~1.6 KB WebP instead of a ~26 KB PNG: resized and padded on Swiggy's side (2x for a 48 px tile).
+_THUMB = "fl_lossy,f_auto,q_auto,w_96,h_96,c_pad,b_white/"
+
+
+def thumb_url(url: str | None) -> str | None:
+    if not url or _UPLOAD not in url:
+        return None
+    head, tail = url.split(_UPLOAD, 1)
+    return f"{head}{_UPLOAD}{_THUMB}{tail}"

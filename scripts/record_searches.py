@@ -26,7 +26,7 @@ from recipe_cart.swiggy.session import resolve_address  # noqa: E402
 OUT = ROOT / "tests" / "fixtures"
 P_KEYS = ("displayName", "brand", "inStock", "isAvail", "productId")
 V_KEYS = ("spinId", "skuId", "quantityDescription", "displayName", "brandName", "price",
-          "isInStockAndAvailable", "variantInStock", "rating", "maxQuantity")
+          "isInStockAndAvailable", "variantInStock", "rating", "maxQuantity", "imageUrl")
 
 
 def trim(data: dict, query: str) -> dict:

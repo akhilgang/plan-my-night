@@ -21,7 +21,8 @@
      },
      "isInStockAndAvailable": true,
      "variantInStock": true,
-     "maxQuantity": 1
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ynrkmpohlgsf24jrp3ih"
     }
    ]
   }
@@ -47,7 +48,8 @@
      },
      "isInStockAndAvailable": true,
      "variantInStock": true,
-     "maxQuantity": 5
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/3/ffdcb8d6-f764-461d-bb4a-ceb7be53280f_3795_1.png"
     },
     {
      "spinId": "410ACHP4RV",
@@ -62,7 +64,8 @@
      },
      "isInStockAndAvailable": true,
      "variantInStock": true,
-     "maxQuantity": 5
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/2/be4fa084-8471-4c07-ade1-7685cfd5ad59_3795.png"
     }
    ]
   },
@@ -86,7 +89,8 @@
      },
      "isInStockAndAvailable": true,
      "variantInStock": true,
-     "maxQuantity": 5
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/blzaxv7vyii7zdalpy9z"
     }
    ]
   },
@@ -110,7 +114,8 @@
      },
      "isInStockAndAvailable": true,
      "variantInStock": true,
-     "maxQuantity": 5
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2024/11/12/8cdecde1-9b3b-45a9-ba4b-6b41c7553211_8688.png"
     }
    ]
   },
@@ -134,7 +139,8 @@
      },
      "isInStockAndAvailable": true,
      "variantInStock": true,
-     "maxQuantity": 1
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/3ff8d618-af98-4556-9c20-6288652ad4e8_Y2K9ZDI2S4_MN_18122025.png"
     },
     {
      "spinId": "U8UR633DXI",
@@ -148,7 +154,8 @@
       "unitLevelPrice": "8.2/100 g"
      },
      "isInStockAndAvailable": true,
-     "variantInStock": false
+     "variantInStock": false,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/3ff8d618-af98-4556-9c20-6288652ad4e8_Y2K9ZDI2S4_MN_18122025.png"
     }
    ]
   },
@@ -172,7 +179,8 @@
      },
      "isInStockAndAvailable": true,
      "variantInStock": true,
-     "maxQuantity": 1
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/7a7827a2-568e-47f4-9855-9432fc53345d_1T8DU85GPH_MN_18122025.png"
     },
     {
      "spinId": "JHRMPYBFKF",
@@ -186,7 +194,8 @@
       "unitLevelPrice": "8.2/100 g"
      },
      "isInStockAndAvailable": true,
-     "variantInStock": false
+     "variantInStock": false,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/7a7827a2-568e-47f4-9855-9432fc53345d_1T8DU85GPH_MN_18122025.png"
     }
    ]
   },
@@ -210,7 +219,8 @@
      },
      "isInStockAndAvailable": true,
      "variantInStock": true,
-     "maxQuantity": 1
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/blzaxv7vyii7zdalpy9z"
     },
     {
      "spinId": "SWKMAPUSAM",
@@ -225,7 +235,8 @@
      },
      "isInStockAndAvailable": true,
      "variantInStock": true,
-     "maxQuantity": 3
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/blzaxv7vyii7zdalpy9z"
     }
    ]
   },
@@ -248,7 +259,8 @@
      },
      "isInStockAndAvailable": true,
      "variantInStock": true,
-     "maxQuantity": 3
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2024/10/8/9a7d1225-1306-4ae6-abb2-51914f6ee9e9_824341.png"
     }
    ]
   },
@@ -276,7 +288,8 @@
       "value": "4.6",
       "count": "2.6k"
      },
-     "maxQuantity": 3
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/5/17/8214d32b-e07a-479c-94de-08ccc226249a_217_1.png"
     },
     {
      "spinId": "1JV88RZ1JD",
@@ -295,7 +308,8 @@
       "value": "4.6",
       "count": "2.6k"
      },
-     "maxQuantity": 6
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/5/17/8214d32b-e07a-479c-94de-08ccc226249a_217_1.png"
     }
    ]
   },
@@ -322,7 +336,8 @@
       "value": "4.5",
       "count": "1k"
      },
-     "maxQuantity": 3
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/0347188d-7d9f-431e-9b8d-b2f9c5b9e753_30M1YNRLFD_MN_18122025.png"
     }
    ]
   },
@@ -374,7 +389,8 @@
       "value": "4.5",
       "count": "24k"
      },
-     "maxQuantity": 2
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/26/3cc1d2d9-3ac6-440c-98b0-2eee6f3b2e5d_89986_1.png"
     },
     {
      "spinId": "5RV4DNBMGO",
@@ -393,7 +409,8 @@
       "value": "4.5",
       "count": "24k"
      },
-     "maxQuantity": 6
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/26/3cc1d2d9-3ac6-440c-98b0-2eee6f3b2e5d_89986_1.png"
     },
     {
      "spinId": "NPOQRZAWFA",
@@ -412,7 +429,8 @@
       "value": "4.5",
       "count": "24k"
      },
-     "maxQuantity": 12
+     "maxQuantity": 12,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/26/3cc1d2d9-3ac6-440c-98b0-2eee6f3b2e5d_89986_1.png"
     }
    ]
   },
@@ -463,7 +481,8 @@
       "value": "4.6",
       "count": "15.9k"
      },
-     "maxQuantity": 8
+     "maxQuantity": 8,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/91df47ff-7033-4f43-935d-1747ce92f9fe_9INOABBQ19_MN_18122025.png"
     }
    ]
   },
@@ -491,7 +510,8 @@
       "value": "4.0",
       "count": "4.9k"
      },
-     "maxQuantity": 1
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/21/342dd8a5-d940-4e7f-b58e-dc7a2c07dfda_635899_1.png"
     },
     {
      "spinId": "TCCKOQ51N7",
@@ -510,7 +530,8 @@
       "value": "4.0",
       "count": "4.9k"
      },
-     "maxQuantity": 3
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/21/342dd8a5-d940-4e7f-b58e-dc7a2c07dfda_635899_1.png"
     },
     {
      "spinId": "2F0KFGL2DI",
@@ -529,7 +550,8 @@
       "value": "4.0",
       "count": "4.9k"
      },
-     "maxQuantity": 6
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/21/342dd8a5-d940-4e7f-b58e-dc7a2c07dfda_635899_1.png"
     }
    ]
   },
@@ -621,7 +643,8 @@
       "value": "4.5",
       "count": "11.4k"
      },
-     "maxQuantity": 1
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/5/85a628f0-47ae-4cae-8f6b-de570a804913_0_Hero_MN_2197e41e-4c84-48d6-931a-9a34849235d4.png"
     },
     {
      "spinId": "KLRNDLXCWR",
@@ -640,7 +663,8 @@
       "value": "4.5",
       "count": "11.4k"
      },
-     "maxQuantity": 3
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/5/85a628f0-47ae-4cae-8f6b-de570a804913_0_Hero_MN_2197e41e-4c84-48d6-931a-9a34849235d4.png"
     },
     {
      "spinId": "URI73PVAXA",
@@ -659,7 +683,8 @@
       "value": "4.5",
       "count": "11.4k"
      },
-     "maxQuantity": 6
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/5/85a628f0-47ae-4cae-8f6b-de570a804913_0_Hero_MN_2197e41e-4c84-48d6-931a-9a34849235d4.png"
     }
    ]
   },

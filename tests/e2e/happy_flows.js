@@ -62,6 +62,7 @@ async function shot(page, name) {
     return Math.max(el.scrollHeight, document.body.scrollHeight);
   });
   await page.setViewportSize({ width: 900, height: Math.min(h + 40, 6000) });
+  await page.waitForLoadState('networkidle', { timeout: 15000 }).catch(() => {});
   await page.waitForTimeout(500);
   await page.screenshot({ path: path.join(SHOTS, `${name}_${tag}.png`), fullPage: true });
 }
@@ -73,6 +74,7 @@ async function flow1(browser) {
   await ownList(page, 'banana 6 pcs\nyogurt 500 g\napple 4 pcs\nsalt 5 g');
   await buildCart(page);
   const lines = await page.locator('.rc-line').count();
+  check(await page.locator('.rc-photo').count() >= 1, 'Instamart product photos on the cart lines');
   check(lines >= 2, `cart has product lines (${lines})`);
   const body = await page.locator('body').innerText();
   check(/Cart total/i.test(body) && /₹\d/.test(body), 'total shown in rupees');
@@ -118,7 +120,16 @@ async function home(browser) {
   let browser;
   try {
     await waitForServer();
-    browser = await chromium.launch();
+    // Product photos come from Swiggy's image host; route the browser through the machine's proxy if it has one.
+    const proxyUrl = process.env.HTTPS_PROXY || process.env.https_proxy;
+    let proxy;
+    if (proxyUrl) {
+      const u = new globalThis.URL(proxyUrl);
+      proxy = { server: `${u.protocol}//${u.host}`, bypass: 'localhost,127.0.0.1',
+                username: decodeURIComponent(u.username) || undefined,
+                password: decodeURIComponent(u.password) || undefined };
+    }
+    browser = await chromium.launch(proxy ? { proxy } : {});
     await home(browser);
     await flow1(browser);
     await flow2(browser);
