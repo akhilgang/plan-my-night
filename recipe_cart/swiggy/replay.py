@@ -13,6 +13,7 @@ from recipe_cart.swiggy.client import ToolNotAllowed
 
 FIXTURES = Path(__file__).resolve().parents[2] / "tests" / "fixtures"
 DEMO_ADDRESS = "demo-address"
+_DEMO_CART: list[dict] = []   # a pretend Instamart cart for demo mode; the real one is never touched
 
 
 class ReplayInstamart:
@@ -26,9 +27,15 @@ class ReplayInstamart:
         return None
 
     async def call(self, server: str, name: str, args: dict | None = None, **kw):
+        args = args or {}
+        if name == "update_cart" and kw.get("allow_write"):
+            _DEMO_CART[:] = [{"spinId": i["spinId"], "skuId": i.get("skuId"), "quantity": i["quantity"]}
+                             for i in args.get("items", [])]
+            return {"success": True}
         if reg.is_write(server, name):
             raise ToolNotAllowed(f"{server}.{name} is a write tool")
-        args = args or {}
+        if name == "get_cart":
+            return {"cart": {"items": [dict(i) for i in _DEMO_CART]}}
         if name == "get_addresses":
             return {"addresses": [{"id": DEMO_ADDRESS}], "resolution": {"defaultAddressId": DEMO_ADDRESS}}
         if name == "your_go_to_items":

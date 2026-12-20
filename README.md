@@ -16,7 +16,7 @@ Design: `docs/superpowers/specs/2026-12-19-recipe-cart-design.md`.
 4. **Match and price (pure code).** Name must contain the ingredient, no snacks or flavoured swaps, in stock;
    cheapest per unit; pack count from the pack size. Every price and pack size comes from a tool result.
 
-Read-only: nothing is added to your Swiggy cart or ordered. Powered by Instamart.
+Nothing is added to your Swiggy cart unless you review and confirm it in the app; checkout and payment stay in the Swiggy app. Powered by Instamart.
 
 ## Setup
 
@@ -38,7 +38,7 @@ Blog draft: `docs/blog/recipe-cart.md` · UI critique: `docs/design/ui-critique.
 ## Layout
 - `recipe_cart/` — `dishes.py` (request → ingredients), `search.py`, `match.py` (pick products),
   `packs.py` (pack sizes), `cart.py` (pack counts, budget), `pipeline.py`, `render.py`;
-  `swiggy/` (OAuth, MCP client, read-only registry, `caller.py`, `session.py`), `llm.py` (optional Groq)
+  `swiggy/` (OAuth, MCP client, read/write registry, `caller.py` for read-only search, `cart_writer.py` for confirmed add-to-cart, `session.py`), `llm.py` (optional Groq)
 - `config/` — `settings.yaml`, `recipes.yaml` (22 dishes), `pantry.yaml`, `match.yaml` (exclusions, aliases)
 - `app/` — Streamlit page
 - `scripts/` — `cart.py`, `run_cart_eval.py`, `auth_login.py`, `list_tools.py`, `groq_models.py`, `build_fixtures.py`

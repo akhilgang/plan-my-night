@@ -54,6 +54,7 @@ class ProductOption:
     similar: bool = False   # came from Swiggy's "similarProducts", not a direct hit
     go_to: bool = False     # one of the user's usual items
     image_url: str | None = None   # Instamart's product photo, only from Swiggy's own image host
+    sku_id: str | None = None      # passed to update_cart with spin_id when adding to the cart
 
 
 @dataclass

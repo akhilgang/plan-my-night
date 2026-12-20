@@ -102,6 +102,26 @@ async function flow2(browser) {
   await page.close();
 }
 
+async function flow3(browser) {
+  // Demo only: the automated test never writes to a real Swiggy cart.
+  console.log('\nFlow 3: add to cart -> review -> confirm (demo cart)');
+  const page = await freshPage(browser);
+  await typeDish(page, 'Banana yogurt bowl for 2');
+  await ownList(page, 'banana 6 pcs\nyogurt 500 g');
+  await buildCart(page);
+  await page.getByRole('button', { name: /Add to my Instamart cart/ }).click();
+  await page.waitForSelector('.rc-review', { timeout: 30000 });
+  const review = await page.locator('.rc-review').innerText();
+  check(/Review before adding/i.test(review) && /Yelakki Banana/.test(review), 'review lists what will be added');
+  check(/Nothing changes until you confirm/.test(review), 'review says nothing changes until confirm');
+  await shot(page, 'ui_flow3_review');
+  await page.getByRole('button', { name: /Confirm: add to cart/ }).click();
+  await page.waitForSelector('.rc-done', { timeout: 30000 });
+  check(/Added to your demo cart/.test(await page.locator('.rc-done').innerText()), 'confirmation shown after adding');
+  await shot(page, 'ui_flow3_done');
+  await page.close();
+}
+
 async function home(browser) {
   console.log('\nFirst screen: what the app does, before any search');
   const page = await browser.newPage({ viewport: { width: 900, height: 1000 }, deviceScaleFactor: 2 });
@@ -133,6 +153,7 @@ async function home(browser) {
     await home(browser);
     await flow1(browser);
     await flow2(browser);
+    if (!process.env.LIVE) await flow3(browser);
     console.log('\nall flows passed');
   } catch (e) {
     console.error(String(e)); process.exitCode = 1;

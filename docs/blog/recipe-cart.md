@@ -26,7 +26,7 @@ You're cooking tonight. You know the dish, not the shopping list. And even with 
 
 > *Paneer butter masala for 4, under ₹600* → paneer, tomatoes, onions, butter, cream… each matched to an Instamart product, with the right pack count, Swiggy's own price, a total against your budget, and a clear list of what it couldn't find.
 
-One server (Instamart), three read tools, about 10 calls per dish. It never adds anything to your cart. You check the list, then order in the app.
+One server (Instamart), three read tools, about 10 calls per dish. If you like the list, it can add the items to your Instamart cart, but only after showing you exactly what will change and waiting for you to confirm. Checkout and payment stay in the Swiggy app.
 
 ![Architecture](../img/architecture.png)
 
@@ -34,7 +34,7 @@ One server (Instamart), three read tools, about 10 calls per dish. It never adds
 
 - **At most one AI request per dish.** The AI is optional; the app works without a key.
 - **Every price and pack size comes from a Swiggy tool result.** The AI never produces a number the user pays.
-- **Read-only.** Write tools (`update_cart`, `checkout`…) are blocked in the tool registry, not just unused.
+- **Nothing changes without a confirm.** Searching is read-only. The one write the app can make is `update_cart`, behind a review-and-confirm step. `checkout`, `clear_cart` and the payment tools are blocked in the code, not just unused.
 - **No silent swaps.** If the cart changes your product to fit the budget, it says so.
 - **About 10 calls per dish,** because the rate limit is shared across the whole account.
 
@@ -116,6 +116,23 @@ Carts under Instamart's ₹99 minimum get flagged.
 - **Your usual items are used to rank, and never stored.** The test fixture for them is synthetic.
 - **The app stops at the first 429.** Swiggy's docs ask for backoff, not retry loops. A rate limit at connect time gives a one-line message, not a traceback.
 
+## Adding to your cart, with a confirmation
+
+The first version stopped at a priced list: you opened the Swiggy app and added everything yourself. Adding to the cart is the obvious next step, and Instamart has a tool for it, `update_cart`. Its description has one catch: *"Supply the complete desired grocery item list… Omit a grocery item to remove it."* It doesn't add items, it **replaces the cart**. Call it with just the recipe and whatever was already in your cart disappears.
+
+So adding to the cart takes four steps, and only one of them writes:
+
+1. **Read.** "Add to my Instamart cart" calls `get_cart`, nothing else.
+2. **Review.** The app merges the recipe into what's already there and shows you the result: each item as *new · ×1* or *already in cart · 1 → 2*, a warning where Swiggy's per-order limit stops short of what the recipe needs, and the items it will leave as they are. Nothing has changed yet.
+3. **Confirm.** Only the Confirm button reaches the one write. The app reads the cart again first, and if it changed since your review (say you added something in the Swiggy app meanwhile), it stops and asks you to review again. Then `update_cart` gets the full merged list.
+4. **Check.** It reads the cart once more and compares. Any quantity Swiggy didn't accept is listed, not hidden.
+
+A 429 on the write itself means Swiggy refused it, so the app says the cart wasn't changed. A 429 on the check afterwards says the items were sent and asks you to look in the app. Writing code is its own small class, `CartWriter`, which can call exactly two tools, `get_cart` and `update_cart`. The search code still can't write at all, and `checkout` is refused everywhere.
+
+![Add to cart: the review before anything changes (demo cart)](../img/ui_flow3_review_demo.png)
+
+In demo mode the same flow runs against a pretend cart, and the page says so. I haven't yet run it against my real Instamart cart, because Swiggy's rate limit came back before I could. That test is next: one cheap item, added and then removed.
+
 ## The rate limit shaped everything
 
 Swiggy's limit applies to the whole account, across all four servers. After Plan My Night's 164-call run, even the Instamart handshake got 429 for most of a day. So:
@@ -135,7 +152,8 @@ A Streamlit page:
 - **"Where the money goes"**: one bar split by category (vegetables & fruit, dairy, grains & dal, eggs & meat, pantry), with every amount in the legend;
 - one card per product, with Instamart's own product photo (or a small drawing of the ingredient when there's no photo) and a coloured square linking it to its category in the bar. Badges are amber for information such as a swap, red for something to check;
 - chips for items not found and pantry items skipped;
-- a footer with the call count and *"Nothing is added to your Swiggy cart."*
+- an **"Add to my Instamart cart"** button, with a review and a Confirm button (next section);
+- a footer with the call count and *"Nothing is added to your Swiggy cart unless you confirm."*
 
 All the art is about 25 flat SVG drawings in one Python file (`app/art.py`): onion, tomato, paneer, a bowl of curd, a sack of rice, a jar for anything ground or pasted, and so on. Each ingredient name maps to a drawing with a small set of rules. The product type wins over what's in its name, so "ginger garlic paste" gets the jar, not a ginger root. Every icon looks the same on every phone, which emoji don't.
 
@@ -145,8 +163,8 @@ I ran two design-critique passes. The first found that the hero pushed the cart 
 
 ## Testing
 
-- **227 unit and integration tests**, all on recorded data. They cover pack parsing, matching, the budget steps, the dish step with a fake Groq, the caller (address injection, 429 stop, write tools refused), the pipeline with a fake Instamart, and the page through Streamlit's AppTest.
-- **3 end-to-end UI checks** in Chromium against the real app: the first screen shows its illustrated steps, a typed list becomes a priced cart with product photos, and a tight budget forces a flagged swap. They check what a person would see, and save the screenshots in this post.
+- **242 unit and integration tests**, all on recorded data. They cover pack parsing, matching, the budget steps, the dish step with a fake Groq, the caller (address injection, 429 stop, write tools refused), the cart writer (merge, per-order caps, a cart that changed after review, a 429 before and after the write), the pipeline with a fake Instamart, and the page through Streamlit's AppTest.
+- **4 end-to-end UI checks** in Chromium against the real app: the first screen shows its illustrated steps, a typed list becomes a priced cart with product photos, a tight budget forces a flagged swap, and add-to-cart goes through review and confirm. The add-to-cart check uses a pretend cart; automated tests never write to a real one. They check what a person would see, and save the screenshots in this post.
 
 ## Live results
 
@@ -193,7 +211,7 @@ Both UI flows also passed against live Instamart. The screenshot above is the ti
 - **Matching is still rules plus a growing list of exceptions.** It now has 15 recorded searches, from staples to the odd ones, but every new dish can turn up a new kind of wrong product. The fix is to keep reading carts.
 - **Ambiguous names stay ambiguous.** "Coriander" can mean leaves or seeds, and only the recipe knows which.
 - **Quantities are suggestions.** The recipe book is my own guesses at home quantities, and Groq's are shakier.
-- **No ordering, by design.** Adding to a real cart would mean write tools and a confirmation step. It's a deliberate non-goal for now.
+- **No checkout, by design.** The app can fill your cart after a confirm; paying stays in the Swiggy app.
 - **Groq's free tier allows 100 requests a day per model.** Fine for one person; the recipe book covers the rest.
 
 ## What I'd tell someone starting on Swiggy's MCP stack

@@ -124,3 +124,15 @@ div.stButton > button[kind="primary"]:hover { background: var(--green-dark); col
 /* Instamart photo over the drawing; if it can't load, the drawing shows through. */
 .rc-icon { position: relative; overflow: hidden; }
 .rc-photo { position: absolute; inset: 0; border-radius: 12px; background: center / contain no-repeat; }
+
+/* add to cart: review and result */
+.rc-review { background: var(--card); border: 2px solid var(--green); border-radius: 14px; padding: 14px 16px;
+  margin: 6px 0 10px; }
+.rc-review-h { font-weight: 700; margin-bottom: 6px; }
+.rc-review ul { margin: 0 0 6px; padding-left: 18px; } .rc-review li { margin: 2px 0; }
+.rc-review li span { color: var(--muted); font-size: .88rem; }
+.rc-kept { color: var(--muted); font-size: .88rem; margin: 4px 0; }
+.rc-review-f { font-size: .86rem; color: var(--ink); border-top: 1px solid var(--line); padding-top: 8px;
+  margin-top: 6px; }
+.rc-done { background: #E6F1EC; color: var(--green-dark); border-radius: 12px; padding: 12px 14px;
+  font-weight: 600; }

@@ -149,6 +149,7 @@ def options_from_search(data: dict, go_to: frozenset[str] = frozenset()) -> list
             similar=similar,
             go_to=sid in go_to,
             image_url=_image(v.get("imageUrl")) or _product_image(p),
+            sku_id=v.get("skuId"),
         ))
     return out
 

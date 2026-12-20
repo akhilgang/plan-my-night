@@ -12,10 +12,11 @@ from dotenv import load_dotenv  # noqa: E402
 
 load_dotenv()
 
-from app.ui import render_page  # noqa: E402
+from app.ui import CartActions, render_page  # noqa: E402
 from recipe_cart.llm import optional_groq  # noqa: E402
 from recipe_cart.pipeline import CartResult, plan_cart  # noqa: E402
 from recipe_cart.swiggy.caller import is_rate_limit  # noqa: E402
+from recipe_cart.swiggy.cart_writer import ApplyResult, apply_add, preview_add  # noqa: E402
 from recipe_cart.swiggy.client import SwiggyMCP  # noqa: E402
 from recipe_cart.swiggy.replay import ReplayInstamart  # noqa: E402
 
@@ -41,4 +42,34 @@ async def _live(text, typed, include_pantry):
             await groq.aclose()
 
 
-render_page(lambda text, typed, pantry: asyncio.run(_live(text, typed, pantry)), demo=DEMO)
+RATE_LIMITED = "Swiggy rate limit (429) on this account right now; your cart was not changed. Try again later."
+
+
+def _session():
+    return ReplayInstamart() if DEMO else SwiggyMCP(servers=("instamart",))
+
+
+async def _preview(lines):
+    try:
+        async with _session() as mcp:
+            return await preview_add(mcp, lines)
+    except BaseException as e:  # noqa: BLE001
+        if not is_rate_limit(e):
+            raise
+        return None, [RATE_LIMITED]
+
+
+async def _apply(plan):
+    try:
+        async with _session() as mcp:
+            return await apply_add(mcp, plan)
+    except BaseException as e:  # noqa: BLE001
+        if not is_rate_limit(e):
+            raise
+        return ApplyResult(False, notes=["Swiggy rate limit (429) hit; check your Swiggy app to see what's in "
+                                         "your cart before trying again."])
+
+
+render_page(lambda text, typed, pantry: asyncio.run(_live(text, typed, pantry)), demo=DEMO,
+            cart=CartActions(preview=lambda lines: asyncio.run(_preview(lines)),
+                             apply=lambda plan: asyncio.run(_apply(plan))))

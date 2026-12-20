@@ -105,3 +105,63 @@ def test_product_photo_sits_over_the_drawing():
     no_photo = _line(CartLine(ingredient=line.ingredient, product=ProductOption(
         **{**o.__dict__, "image_url": None}), packs=1, line_total=58, flags=[]))
     assert "rc-photo" not in no_photo
+
+
+CART_SCRIPT = """
+import asyncio
+import tests.fake_instamart as f
+from app.ui import render_page, CartActions
+from recipe_cart.pipeline import plan_cart
+from recipe_cart.swiggy.cart_writer import apply_add, preview_add
+
+if not hasattr(f, "APP_FAKE"):
+    f.APP_FAKE = f.FakeInstamart(cart=[{"spinId": "Z", "skuId": "z1", "displayName": "Dish soap", "quantity": 1}])
+fake = f.APP_FAKE
+
+def run(text, typed, include_pantry):
+    return asyncio.run(plan_cart(text, fake, typed=typed, include_pantry=include_pantry))
+
+cart = CartActions(preview=lambda lines: asyncio.run(preview_add(fake, lines)),
+                   apply=lambda plan: asyncio.run(apply_add(fake, plan)))
+render_page(run, cart=cart)
+"""
+
+
+def cart_app():
+    import tests.fake_instamart as f
+    if hasattr(f, "APP_FAKE"):
+        del f.APP_FAKE
+    at = AppTest.from_string(CART_SCRIPT, default_timeout=10).run()
+    at.toggle(key="own_list").set_value(True).run()
+    at.text_area(key="items").input("banana 6 pcs")
+    at.button(key="go").click().run()
+    return at, f
+
+
+def test_add_to_cart_shows_a_review_before_anything_changes():
+    at, f = cart_app()
+    assert at.button(key="cart_add")
+    at.button(key="cart_add").click().run()
+    assert not at.exception
+    md = html(at)
+    assert "Yelakki Banana" in md and "Dish soap" in md          # added, and kept as it is
+    assert f.APP_FAKE.writes == []                               # nothing written yet
+    assert at.button(key="cart_confirm") and at.button(key="cart_cancel")
+
+
+def test_confirm_adds_to_the_cart_and_says_so():
+    at, f = cart_app()
+    at.button(key="cart_add").click().run()
+    at.button(key="cart_confirm").click().run()
+    assert not at.exception
+    assert len(f.APP_FAKE.writes) == 1
+    assert {i["spinId"] for i in f.APP_FAKE.cart} >= {"Z"} and len(f.APP_FAKE.cart) == 2
+    md = html(at)
+    assert "Added to your Instamart cart" in md and "check out" in md
+
+
+def test_cancel_writes_nothing():
+    at, f = cart_app()
+    at.button(key="cart_add").click().run()
+    at.button(key="cart_cancel").click().run()
+    assert f.APP_FAKE.writes == [] and at.button(key="cart_add")
