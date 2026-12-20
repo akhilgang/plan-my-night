@@ -1,8 +1,6 @@
-# I scrapped my AI evening planner and built a recipe-to-cart app instead. The AI makes one request; plain rules do the rest.
+# I scrapped my AI evening planner and built a recipe-to-cart app instead
 
-*Type "paneer butter masala for 4, under ₹600" and get a priced Instamart cart in seconds. The hard part wasn't the AI. It was a search box that answers "apple" with an iPhone.*
-
-> **Draft.** The live-results section is filled in from `docs/eval/` once Swiggy's rate limit lets the 10-dish run through. Everything else is measured on recorded Instamart data.
+*The AI makes one request; plain rules do the rest. Type "paneer butter masala for 4, under ₹600" and get a priced Instamart cart in seconds. The hard part wasn't the AI. It was a search box that answers "apple" with an iPhone.*
 
 ---
 
@@ -123,7 +121,7 @@ Carts under Instamart's ₹99 minimum get flagged.
 Swiggy's limit applies to the whole account, across all four servers. After Plan My Night's 164-call run, even the Instamart handshake got 429 for most of a day. So:
 
 - Recipe Cart costs roughly 2 + N calls per dish (address, usual items, one search per ingredient), with N capped at 10.
-- A **demo mode** (`RECIPE_CART_REPLAY=1`) serves recorded, scrubbed Instamart results. The UI, the screenshots and both end-to-end flows run without a login.
+- A **demo mode** (`RECIPE_CART_REPLAY=1`) serves recorded, scrubbed Instamart results. The UI, the screenshots and all three end-to-end UI checks run without a login.
 - The live eval runs 10 dishes and stops at the first 429.
 
 ## The app
