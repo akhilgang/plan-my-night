@@ -165,7 +165,7 @@ I ran two design-critique passes. The first found that the hero pushed the cart 
 
 ## Testing
 
-- **242 unit and integration tests**, all on recorded data. They cover pack parsing, matching, the budget steps, the dish step with a fake Groq, the caller (address injection, 429 stop, write tools refused), the cart writer (merge, per-order caps, a cart that changed after review, a 429 before and after the write), the pipeline with a fake Instamart, and the page through Streamlit's AppTest.
+- **245 unit and integration tests**, all on recorded data. They cover pack parsing, matching, the budget steps, the dish step with a fake Groq, the caller (address injection, 429 stop, write tools refused), the cart writer (merge, per-order caps, a cart that changed after review, a 429 before and after the write), the pipeline with a fake Instamart, and the page through Streamlit's AppTest.
 - **4 end-to-end UI checks** in Chromium against the real app: the first screen shows its illustrated steps, a typed list becomes a priced cart with product photos, a tight budget forces a flagged swap, and add-to-cart goes through review and confirm. The add-to-cart check uses a pretend cart; automated tests never write to a real one. They check what a person would see, and save the screenshots in this post.
 
 ## Live results
