@@ -102,6 +102,15 @@ async function flow2(browser) {
   await page.close();
 }
 
+// A tighter shot for the blog: from the cart heading down to `bottomSel`.
+async function focusShot(page, bottomSel, name) {
+  const top = await page.locator('.rc-dish').boundingBox();
+  const bottom = await page.locator(bottomSel).last().boundingBox();
+  const width = page.viewportSize().width;
+  await page.screenshot({ path: path.join(SHOTS, `${name}_${tag}.png`),
+    clip: { x: 0, y: Math.max(0, top.y - 24), width, height: bottom.y + bottom.height - top.y + 48 } });
+}
+
 async function flow3(browser) {
   // Demo only: the automated test never writes to a real Swiggy cart.
   console.log('\nFlow 3: add to cart -> review -> confirm (demo cart)');
@@ -115,10 +124,12 @@ async function flow3(browser) {
   check(/Review before adding/i.test(review) && /Yelakki Banana/.test(review), 'review lists what will be added');
   check(/Nothing changes until you confirm/.test(review), 'review says nothing changes until confirm');
   await shot(page, 'ui_flow3_review');
+  await focusShot(page, 'button:has-text("Cancel")', 'ui_cart_review');
   await page.getByRole('button', { name: /Confirm: add to cart/ }).click();
   await page.waitForSelector('.rc-done', { timeout: 30000 });
   check(/Added to your demo cart/.test(await page.locator('.rc-done').innerText()), 'confirmation shown after adding');
   await shot(page, 'ui_flow3_done');
+  await focusShot(page, '.rc-done', 'ui_cart_done');
   await page.close();
 }
 

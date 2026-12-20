@@ -89,7 +89,8 @@ user:   paneer butter masala for 4
 <li><strong>Check.</strong> It reads the cart once more and compares. Any quantity Swiggy didn't accept is listed, not hidden.</li>
 </ol>
 <p>A 429 on the write itself means Swiggy refused it, so the app says the cart wasn't changed. A 429 on the check afterwards says the items were sent and asks you to look in the app. Writing code is its own small class, <code>CartWriter</code>, which can call exactly two tools, <code>get_cart</code> and <code>update_cart</code>. The search code still can't write at all, and <code>checkout</code> is refused everywhere.</p>
-<p><strong>IMAGE 3: img/03-ui_flow3_review_demo.png</strong> (Add to cart: the review before anything changes (demo cart))</p>
+<p><strong>IMAGE 3: img/03-ui_cart_review_demo.png</strong> (Add to cart: the review before anything changes (demo cart))</p>
+<p><strong>IMAGE 4: img/04-ui_cart_done_demo.png</strong> (After Confirm: the cart was written and checked (demo cart))</p>
 <p>In demo mode the same flow runs against a pretend cart, and the page says so. I haven't yet run it against my real Instamart cart, because Swiggy's rate limit came back before I could. That test is next: one cheap item, added and then removed.</p>
 <h2>The rate limit shaped everything</h2>
 <p>Swiggy's limit applies to the whole account, across all four servers. After Plan My Night's 164-call run, even the Instamart handshake got 429 for most of a day. So:</p>
@@ -99,7 +100,7 @@ user:   paneer butter masala for 4
 <li>The live eval runs 10 dishes and stops at the first 429.</li>
 </ul>
 <h2>The app</h2>
-<p><strong>IMAGE 4: img/04-ui_home_demo.png</strong> (Recipe Cart's first screen: hero illustration and three "how it works" cards)</p>
+<p><strong>IMAGE 5: img/05-ui_home_demo.png</strong> (Recipe Cart's first screen: hero illustration and three "how it works" cards)</p>
 <p>A Streamlit page:
 - a header with a hand-drawn grocery bag, and three one-tap example dishes;
 - before the first search, three illustrated "how it works" cards; they give way to the cart once there is one;
@@ -135,10 +136,10 @@ user:   paneer butter masala for 4
 - Pantry checks ignore <em>powder</em>, <em>seeds</em> and <em>ground</em>.
 - An ingredient listed twice becomes one line.</p>
 <p><strong>Run 2</strong>, with the same 10 dishes:</p>
-<p><strong>IMAGE 5: img/05-table2.png</strong> (Table 2)</p>
+<p><strong>IMAGE 6: img/06-table2.png</strong> (Table 2)</p>
 <p>Run 2 also found two new mistakes, and they're the best argument for reading every cart. "fresh cream (optional)" matched a <strong>NIVEA face cream</strong> that was sold in 50 ml and listed as a "Face Cream", and "peanuts" matched a namkeen snack. Both now have tests and exclusions: face, moisturiser, lotion, skin, hair and the like. A grocery matcher apparently needs a list of things that aren't food.</p>
 <p>Some items are still honestly missing: fresh coriander leaves, mint, chicken, pav buns and moong dal. They didn't appear in search results this run, and the app says "not found" rather than guessing. In the masala omelette, "coriander" still picks coriander <em>seeds</em>: the request doesn't say whether it means leaves or spice, so I left it as a known gap.</p>
-<p><strong>IMAGE 6: img/06-ui_flow2_live.png</strong> (Recipe Cart, live: a ₹200 budget forces a swap to Amul Masti Dahi, flagged)</p>
+<p><strong>IMAGE 7: img/07-ui_flow2_live.png</strong> (Recipe Cart, live: a ₹200 budget forces a swap to Amul Masti Dahi, flagged)</p>
 <p>Both UI flows also passed against live Instamart. The screenshot above is the tight-budget flow: Milky Mist Greek yogurt cost ₹230 for 500 g, so the app switched to Amul Masti Dahi at ₹74 and said so. The total was ₹115 of ₹200, from 4 Swiggy calls in 4.2 seconds.</p>
 <h2>What's still rough</h2>
 <ul>

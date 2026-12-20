@@ -129,7 +129,9 @@ So adding to the cart takes four steps, and only one of them writes:
 
 A 429 on the write itself means Swiggy refused it, so the app says the cart wasn't changed. A 429 on the check afterwards says the items were sent and asks you to look in the app. Writing code is its own small class, `CartWriter`, which can call exactly two tools, `get_cart` and `update_cart`. The search code still can't write at all, and `checkout` is refused everywhere.
 
-![Add to cart: the review before anything changes (demo cart)](../img/ui_flow3_review_demo.png)
+![Add to cart: the review before anything changes (demo cart)](../img/ui_cart_review_demo.png)
+
+![After Confirm: the cart was written and checked (demo cart)](../img/ui_cart_done_demo.png)
 
 In demo mode the same flow runs against a pretend cart, and the page says so. I haven't yet run it against my real Instamart cart, because Swiggy's rate limit came back before I could. That test is next: one cheap item, added and then removed.
 
