@@ -141,16 +141,53 @@ I ran a design-critique pass on the first version. The hero was pushing the cart
 
 ## Testing
 
-- **146 unit and integration tests**, all on recorded data. They cover pack parsing, matching, the budget steps, the dish step with a fake Groq, the caller (address injection, 429 stop, write tools refused), the pipeline with a fake Instamart, and the page through Streamlit's AppTest.
+- **165 unit and integration tests**, all on recorded data. They cover pack parsing, matching, the budget steps, the dish step with a fake Groq, the caller (address injection, 429 stop, write tools refused), the pipeline with a fake Instamart, and the page through Streamlit's AppTest.
 - **2 end-to-end UI flows** in Chromium against the real app: a typed list becomes a priced cart, and a tight budget forces a flagged swap. They check what a person would see, and save the screenshots in this post.
 
 ## Live results
 
-> **LIVE RESULTS PENDING.** To be filled from `docs/eval/cart_eval_*.md`: carts built out of 10, products per cart, median seconds, Swiggy calls per dish, wrong picks found and fixed.
+Swiggy's rate limit finally cleared just after midnight, and I ran the 10-dish eval twice: once to find problems, once after fixing them. Groq wrote every ingredient list.
+
+**Run 1** built a cart for all 10 dishes. The median was 3.7 seconds, with 8 to 12 Swiggy calls per dish. Reading the carts line by line showed what the four recorded searches had never tested:
+
+- "onion" picked **Spring Onion With Flower**, which was cheaper per pack than a 1 kg bag of onions. "tomato" picked a green, unripe tomato.
+- "lemon juice" picked **7UP Nimbooz**, and "corn" picked a peri-peri snack.
+- "green chili" found nothing, because Instamart spells it *chilli*. "garlic cloves", "heavy cream" and "curd (plain yogurt)" also found nothing, because the extra words had to appear in the product name.
+- "chili powder" and "garam masala powder" went into the cart, because the pantry list said *chilli powder* and *garam masala*.
+- Coriander appeared twice, once for the curry and once as a garnish, so it was bought twice.
+
+Each of these became a failing test first, using searches recorded during the run, and then a rule:
+- Spring onion, green tomato, Malabar spinach, "peri" and "salted" are excluded unless you ask for them, and combo packs are skipped.
+- Spellings are normalised (chili → chilli).
+- Descriptor words like *cloves*, *heavy*, *cooked* and *dried* no longer have to match, and a name in brackets counts as a name.
+- Grams and millilitres count as the same thing when working out how many packs to buy.
+- Pantry checks ignore *powder*, *seeds* and *ground*.
+- An ingredient listed twice becomes one line.
+
+**Run 2**, with the same 10 dishes:
+
+| | Run 1 | Run 2 |
+|---|---|---|
+| Carts with products | 10/10 | 10/10 |
+| Median time | 3.7 s | 3.7 s |
+| Swiggy calls per dish | 8–12 | 7–12 |
+| Onion | Spring onion ✗ | Onion (Pyaz) 1 kg, ₹58 ✓ |
+| Tomato | Green tomato ✗ | Hybrid Tomato 500 g, ₹20 ✓ |
+| Green chili | not found | Green Chilli 100 g, ₹9 ✓ |
+| Paneer butter masala, under ₹600 | ₹246, 2 items missing | ₹565 of ₹600, nothing missing |
+
+Run 2 also found two new mistakes, and they're the best argument for reading every cart. "fresh cream (optional)" matched a **NIVEA face cream** that was sold in 50 ml and listed as a "Face Cream", and "peanuts" matched a namkeen snack. Both now have tests and exclusions: face, moisturiser, lotion, skin, hair and the like. A grocery matcher apparently needs a list of things that aren't food.
+
+Some items are still honestly missing: fresh coriander leaves, mint, chicken, pav buns and moong dal. They didn't appear in search results this run, and the app says "not found" rather than guessing. In the masala omelette, "coriander" still picks coriander *seeds*: the request doesn't say whether it means leaves or spice, so I left it as a known gap.
+
+![Recipe Cart, live: a ₹200 budget forces a swap to Amul Masti Dahi, flagged](../img/ui_flow2_live.png)
+
+Both UI flows also passed against live Instamart. The screenshot above is the tight-budget flow: Milky Mist Greek yogurt cost ₹230 for 500 g, so the app switched to Amul Masti Dahi at ₹74 and said so. The total was ₹115 of ₹200, from 4 Swiggy calls in 4.2 seconds.
 
 ## What's still rough
 
-- **Recorded coverage is thin.** Only four searches are recorded (apple, banana, yogurt, dark chocolate). Staples like paneer, cream, rice and onion will meet the matching rules for the first time on the live run.
+- **Matching is still rules plus a growing list of exceptions.** It now has 15 recorded searches, from staples to the odd ones, but every new dish can turn up a new kind of wrong product. The fix is to keep reading carts.
+- **Ambiguous names stay ambiguous.** "Coriander" can mean leaves or seeds, and only the recipe knows which.
 - **Quantities are suggestions.** The recipe book is my own guesses at home quantities, and Groq's are shakier.
 - **No ordering, by design.** Adding to a real cart would mean write tools and a confirmation step. It's a deliberate non-goal for now.
 - **Groq's free tier allows 100 requests a day per model.** Fine for one person; the recipe book covers the rest.

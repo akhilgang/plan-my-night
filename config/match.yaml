@@ -64,6 +64,18 @@ exclude:
   - cherry tomato
   - full cream
   - malabar spinach
+  - tasty
+  - face
+  - moisturizer
+  - moisturiser
+  - lotion
+  - skin
+  - body
+  - hair
+  - shampoo
+  - soap
+  - serum
+  - sunscreen
 # Other names Instamart uses for the same thing. A match on the ingredient's own
 # name ranks above a match on an alias.
 aliases:

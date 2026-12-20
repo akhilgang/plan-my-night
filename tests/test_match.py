@@ -221,3 +221,28 @@ def test_lemon_juice_means_lemons_not_a_soft_drink():
 def test_curd_for_curd_is_not_mishti_doi():
     ranked = rank(Ingredient(name="curd", qty=500, unit="g"), options_from_search(load("curd")), MatchRules.load())
     assert ranked and not any("doi" in o.name.lower() for o in ranked)
+
+
+def _opt(name, pack="100 g", price=50.0):
+    from recipe_cart.packs import parse_pack
+    from recipe_cart.schemas import ProductOption
+    return ProductOption(spin_id=name, name=name, brand="", pack_text=pack, pack=parse_pack(pack),
+                         price=price, mrp=price, rating=None, max_quantity=5, in_stock=True,
+                         similar=False, go_to=False)
+
+
+def test_cream_is_never_a_face_cream():
+    from recipe_cart.schemas import Ingredient
+    rules = MatchRules.load()
+    ing = Ingredient(name="fresh cream (optional)", qty=100, unit="ml", optional=True)
+    face = _opt("NIVEA Soft Gel Face Moisturizer, Hyaluron & Niacinamide, Face Cream", "50 ml", 144)
+    assert rank(ing, [face], rules) == []
+
+
+def test_peanuts_are_not_a_namkeen_snack():
+    from recipe_cart.schemas import Ingredient
+    rules = MatchRules.load()
+    ing = Ingredient(name="peanuts", qty=50, unit="g")
+    raw = _opt("Tata Sampann Peanuts (Moongphali)", "500 g", 110)
+    snack = _opt("Bikano Tasty Peanut", "400 g", 96)
+    assert [o.name for o in rank(ing, [snack, raw], rules)] == [raw.name]

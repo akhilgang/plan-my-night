@@ -79,7 +79,8 @@ class MatchRules:
         adds a word the name doesn't have ("spinach" searched as "palak"); otherwise the name is
         the more specific of the two ("fresh coriander leaves" vs "coriander")."""
         core = _PARENS.sub(" ", ing.name)
-        terms = [core] + [m for m in _PARENS.findall(ing.name) if m.strip()]
+        notes = {"optional", "garnish", "for", "to", "taste"}   # "(optional)" is a note, not a name
+        terms = [core] + [m for m in _PARENS.findall(ing.name) if set(_tokens(m)) - notes]
         name_words = set(_tokens(ing.name))
         if not set(_tokens(_PARENS.sub(" ", ing.search))) <= name_words:
             terms.append(_PARENS.sub(" ", ing.search))
