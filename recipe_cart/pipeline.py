@@ -9,10 +9,23 @@ from recipe_cart.dishes import (MAX_ITEMS, DishNotFound, ingredients_for, parse_
                                 parse_typed, split_pantry)
 from recipe_cart.evidence import Evidence
 from recipe_cart.match import MatchRules, options_from_search, rank
-from recipe_cart.schemas import CartProposal, DishRequest
+from recipe_cart.schemas import CartProposal, DishRequest, Ingredient
 from recipe_cart.search import go_to_spins, search_all
 from recipe_cart.swiggy.caller import InstamartCaller
 from recipe_cart.swiggy.session import resolve_address
+
+
+def _merge(items: list[Ingredient]) -> list[Ingredient]:
+    """One line per (search, unit): LLMs sometimes list an item twice (e.g. as a garnish)."""
+    out: dict[tuple[str, str], Ingredient] = {}
+    for i in items:
+        key = (i.search, i.unit)
+        if key in out:
+            prev = out[key]
+            out[key] = prev.model_copy(update={"qty": prev.qty + i.qty, "optional": prev.optional and i.optional})
+        else:
+            out[key] = i
+    return list(out.values())
 
 
 @dataclass
@@ -43,7 +56,7 @@ async def plan_cart(text: str, mcp, *, typed: str | None = None, groq=None,
         except DishNotFound as e:
             return CartResult(None, None, [str(e)], seconds=time.perf_counter() - t0)
 
-    buy, skipped = split_pantry(request.items, include_pantry)
+    buy, skipped = split_pantry(_merge(request.items), include_pantry)
 
     caller = InstamartCaller(mcp)
     done = lambda proposal, **kw: CartResult(  # noqa: E731

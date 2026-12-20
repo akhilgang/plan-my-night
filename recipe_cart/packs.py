@@ -51,7 +51,9 @@ def parse_pack(text: str | None) -> Pack | None:
 def packs_needed(pack: Pack | None, qty: float, unit: str,
                  max_quantity: int | None = None) -> int | None:
     """Fewest packs covering qty; None when the units can't be compared."""
-    if pack is None or pack.unit != unit or pack.total <= 0:
+    if pack is None or pack.total <= 0:
+        return None
+    if pack.unit != unit and {pack.unit, unit} != {"g", "ml"}:  # 1 ml ≈ 1 g is fine for cooking
         return None
     n = max(1, math.ceil(qty / pack.total - 1e-9))
     return min(n, max_quantity) if max_quantity else n

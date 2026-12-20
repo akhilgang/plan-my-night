@@ -129,3 +129,10 @@ async def test_cap_drops_pantry_items_before_real_ones():
         + [{"name": f"thing{n}", "qty": 1, "unit": "pcs"} for n in range(10)]})
     req = await ingredients_for("x for 2", groq=g, models=["m"], max_items=10)
     assert {i.name for i in req.items} == {f"thing{n}" for n in range(10)}
+
+
+def test_pantry_matches_spelling_and_powder_variants():
+    names = ["chili powder", "garam masala powder", "black pepper powder", "cumin powder", "paneer",
+             "sesame oil"]
+    buy, skipped = split_pantry([Ingredient(name=n, qty=5, unit="g") for n in names])
+    assert [i.name for i in buy] == ["paneer", "sesame oil"]

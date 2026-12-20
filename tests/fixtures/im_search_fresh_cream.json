@@ -1,0 +1,1124 @@
+{
+ "query": "fresh cream",
+ "products": [
+  {
+   "displayName": "Amul Fresh Cream",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "M58SWWL0OC",
+   "variations": [
+    {
+     "spinId": "M92TQ86MH5",
+     "skuId": "5AN73WO22C",
+     "quantityDescription": "1 ltr",
+     "displayName": "Amul Fresh Cream",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 250,
+      "offerPrice": 250,
+      "unitLevelPrice": "25/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "9.8k"
+     },
+     "maxQuantity": 1
+    }
+   ]
+  }
+ ],
+ "similarProducts": [
+  {
+   "displayName": "Dabur Hommade Coconut Milk",
+   "brand": "Dabur",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "ETKDS79WYS",
+   "variations": [
+    {
+     "spinId": "DASU1M1Z00",
+     "skuId": "PL4HNJIYFY",
+     "quantityDescription": "200 ml x 2",
+     "displayName": "Dabur Hommade Coconut Milk",
+     "brandName": "Dabur",
+     "price": {
+      "mrp": 178,
+      "offerPrice": 160
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.7",
+      "count": "16.9k"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "YSK19C6NNG",
+     "skuId": "FVWAHCU657",
+     "quantityDescription": "200 ml",
+     "displayName": "Dabur Hommade Coconut Milk",
+     "brandName": "Dabur",
+     "price": {
+      "mrp": 89,
+      "offerPrice": 80
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.7",
+      "count": "16.9k"
+     },
+     "maxQuantity": 15
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Fresh Paneer",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "IX8H30PL2E",
+   "variations": [
+    {
+     "spinId": "KHSF7TL2EE",
+     "skuId": "65ZH0BG7FP",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Amul Fresh Paneer",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 190,
+      "offerPrice": 190,
+      "unitLevelPrice": "47.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "188k"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "2C6V5PBANE",
+     "skuId": "RO1BYIQ68H",
+     "quantityDescription": "200 g",
+     "displayName": "Amul Fresh Paneer",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 95,
+      "offerPrice": 95,
+      "unitLevelPrice": "47.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "188k"
+     },
+     "maxQuantity": 40
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Gold Pasteurised Full Cream Milk",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "71KUIARPTF",
+   "variations": [
+    {
+     "spinId": "W899J8TO1Z",
+     "skuId": "0OHGX4VQH9",
+     "quantityDescription": "500 ml x 4",
+     "displayName": "Amul Gold Pasteurised Full Cream Milk",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 152,
+      "offerPrice": 152,
+      "unitLevelPrice": "7.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "573.6k"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "M0VSHJT23N",
+     "skuId": "7DXX9U27OG",
+     "quantityDescription": "500 ml x 3",
+     "displayName": "Amul Gold Pasteurised Full Cream Milk",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 114,
+      "offerPrice": 114,
+      "unitLevelPrice": "7.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "573.6k"
+     },
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "DLV3XR3ALT",
+     "skuId": "R0D468UCYP",
+     "quantityDescription": "500 ml x 2",
+     "displayName": "Amul Gold Pasteurised Full Cream Milk",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 76,
+      "offerPrice": 76,
+      "unitLevelPrice": "7.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "573.6k"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "TYF3262KU8",
+     "skuId": "DXUTHXDIIW",
+     "quantityDescription": "500 ml",
+     "displayName": "Amul Gold Pasteurised Full Cream Milk",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 38,
+      "offerPrice": 38,
+      "unitLevelPrice": "7.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "573.6k"
+     },
+     "maxQuantity": 20
+    }
+   ]
+  },
+  {
+   "displayName": "Mother Dairy Fresh Paneer",
+   "brand": "Mother Dairy",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "BNMU4BIUIA",
+   "variations": [
+    {
+     "spinId": "BCIQ0WPVXH",
+     "skuId": "WMRVB2UYSJ",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Mother Dairy Fresh Paneer",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 190,
+      "offerPrice": 190,
+      "unitLevelPrice": "47.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "37k"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "SIN3I7HTTZ",
+     "skuId": "J2JWJXIF8C",
+     "quantityDescription": "200 g",
+     "displayName": "Mother Dairy Fresh Paneer",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 95,
+      "offerPrice": 95,
+      "unitLevelPrice": "47.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "37k"
+     },
+     "maxQuantity": 40
+    }
+   ]
+  },
+  {
+   "displayName": "Adya dairy Fresh Malai paneer 200gm",
+   "brand": "Adya dairy",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "CNBIHHXLIX",
+   "variations": [
+    {
+     "spinId": "D997YLPPGQ",
+     "skuId": "3UTXGABU42",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Adya dairy Fresh Malai paneer 200gm",
+     "brandName": "Adya dairy",
+     "price": {
+      "mrp": 190,
+      "offerPrice": 175,
+      "unitLevelPrice": "43.8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "3.7k"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "KRGK8GS6KY",
+     "skuId": "AS71TS0JX3",
+     "quantityDescription": "200 g",
+     "displayName": "Adya dairy Fresh Malai paneer 200gm",
+     "brandName": "Adya dairy",
+     "price": {
+      "mrp": 95,
+      "offerPrice": 88,
+      "unitLevelPrice": "44/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "3.7k"
+     },
+     "maxQuantity": 6
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Unsalted Butter",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "YESNN6C8XJ",
+   "variations": [
+    {
+     "spinId": "KKDI60WZ2V",
+     "skuId": "P5QQN0JUD9",
+     "quantityDescription": "100 g",
+     "displayName": "Amul Unsalted Butter",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 70,
+      "offerPrice": 70,
+      "unitLevelPrice": "70/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "23.2k"
+     },
+     "maxQuantity": 1
+    }
+   ]
+  },
+  {
+   "displayName": "Keventer Paneer",
+   "brand": "Keventers",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "WQ8G70V94X",
+   "variations": [
+    {
+     "spinId": "YSMHYLISSQ",
+     "skuId": "3D0W59DH0H",
+     "quantityDescription": "200 g x 3",
+     "displayName": "Keventer Paneer",
+     "brandName": "Keventers",
+     "price": {
+      "mrp": 285,
+      "offerPrice": 270,
+      "unitLevelPrice": "45/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "1.3k"
+     },
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "CJ1IZFS77D",
+     "skuId": "R9MZ44A47X",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Keventer Paneer",
+     "brandName": "Keventers",
+     "price": {
+      "mrp": 190,
+      "offerPrice": 165,
+      "unitLevelPrice": "41.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "1.3k"
+     },
+     "maxQuantity": 4
+    },
+    {
+     "spinId": "8IT56XL47R",
+     "skuId": "ZCJMKY2R61",
+     "quantityDescription": "200 g",
+     "displayName": "Keventer Paneer",
+     "brandName": "Keventers",
+     "price": {
+      "mrp": 95,
+      "offerPrice": 90,
+      "unitLevelPrice": "45/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "1.3k"
+     },
+     "maxQuantity": 8
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Malai Paneer Dice",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "9VR8IL46ZM",
+   "variations": [
+    {
+     "spinId": "LH5VM11Q42",
+     "skuId": "IUTIR3HRX7",
+     "quantityDescription": "200 g x 4",
+     "displayName": "Amul Malai Paneer Dice",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 396,
+      "offerPrice": 396,
+      "unitLevelPrice": "49.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "14.7k"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "AGZV690A4X",
+     "skuId": "P9TNZLCSXB",
+     "quantityDescription": "200 g",
+     "displayName": "Amul Malai Paneer Dice",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 99,
+      "offerPrice": 99,
+      "unitLevelPrice": "49.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "14.7k"
+     },
+     "maxQuantity": 12
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Frozen Khoa",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "5RRRYD3U06",
+   "variations": [
+    {
+     "spinId": "Y92J8OXWHB",
+     "skuId": "VQZUXWZ78A",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Amul Frozen Khoa",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 210,
+      "offerPrice": 210,
+      "unitLevelPrice": "52.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "6.6k"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "SPUUUU48NH",
+     "skuId": "TQF9JKU1Z8",
+     "quantityDescription": "200 g",
+     "displayName": "Amul Frozen Khoa",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 105,
+      "offerPrice": 105,
+      "unitLevelPrice": "52.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "6.6k"
+     },
+     "maxQuantity": 15
+    }
+   ]
+  },
+  {
+   "displayName": "Delicious Fat Spread",
+   "brand": "Delicious",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "XDND5ECKUO",
+   "variations": [
+    {
+     "spinId": "AFHWQ087F3",
+     "skuId": "L1V83UXUHT",
+     "quantityDescription": "100 g x 2",
+     "displayName": "Delicious Fat Spread",
+     "brandName": "Delicious",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 50,
+      "unitLevelPrice": "25/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "23.9k"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "N78F4JQKIW",
+     "skuId": "UKDNBP3B9F",
+     "quantityDescription": "100 g",
+     "displayName": "Delicious Fat Spread",
+     "brandName": "Delicious",
+     "price": {
+      "mrp": 25,
+      "offerPrice": 25,
+      "unitLevelPrice": "25/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "23.9k"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "JPDMW37HVG",
+     "skuId": "10USGF8WXY",
+     "quantityDescription": "100 g x 5",
+     "displayName": "Delicious Fat Spread",
+     "brandName": "Delicious",
+     "price": {
+      "mrp": 125,
+      "offerPrice": 125,
+      "unitLevelPrice": "25/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.4",
+      "count": "23.9k"
+     }
+    }
+   ]
+  },
+  {
+   "displayName": "Mother Dairy Malai Paneer",
+   "brand": "Mother Dairy",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "EZJVH3HYRS",
+   "variations": [
+    {
+     "spinId": "QLWSGSI1PJ",
+     "skuId": "7M5SFV7ZY5",
+     "quantityDescription": "200 g x 3",
+     "displayName": "Mother Dairy Malai Paneer",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 297,
+      "offerPrice": 267,
+      "unitLevelPrice": "44.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "261"
+     },
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "9JF6M45EWN",
+     "skuId": "M1RQYHV3GW",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Mother Dairy Malai Paneer",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 198,
+      "offerPrice": 178,
+      "unitLevelPrice": "44.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "261"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "4MOTPURM8E",
+     "skuId": "ALF70GTL3M",
+     "quantityDescription": "200 g",
+     "displayName": "Mother Dairy Malai Paneer",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 99,
+      "offerPrice": 89,
+      "unitLevelPrice": "44.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "261"
+     },
+     "maxQuantity": 6
+    }
+   ]
+  },
+  {
+   "displayName": "iD Fresh High Protein Paneer (56g Protein)",
+   "brand": "iD Fresh",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "MCIU52GXWH",
+   "variations": [
+    {
+     "spinId": "ZB127WJ3P0",
+     "skuId": "PD3PAA4FOU",
+     "quantityDescription": "200 g x 3",
+     "displayName": "iD Fresh High Protein Paneer (56g Protein)",
+     "brandName": "iD Fresh",
+     "price": {
+      "mrp": 525,
+      "offerPrice": 483,
+      "unitLevelPrice": "80.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "6k"
+     },
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "EFNBZ7RJY0",
+     "skuId": "72OQOIFD4U",
+     "quantityDescription": "200 g x 2",
+     "displayName": "iD Fresh High Protein Paneer (56g Protein)",
+     "brandName": "iD Fresh",
+     "price": {
+      "mrp": 350,
+      "offerPrice": 304,
+      "unitLevelPrice": "76/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "6k"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "6HKWY63IA4",
+     "skuId": "M57C67ROMH",
+     "quantityDescription": "200 g",
+     "displayName": "iD Fresh High Protein Paneer (56g Protein)",
+     "brandName": "iD Fresh",
+     "price": {
+      "mrp": 175,
+      "offerPrice": 161,
+      "unitLevelPrice": "80.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "6k"
+     },
+     "maxQuantity": 6
+    }
+   ]
+  },
+  {
+   "displayName": "Country Harvest Creamy Bun",
+   "brand": "Country Harvest",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "KDH4QPV0CE",
+   "variations": [
+    {
+     "spinId": "5A5R1781BV",
+     "skuId": "1IR268DK9U",
+     "quantityDescription": "70 g x 4",
+     "displayName": "Country Harvest Creamy Bun",
+     "brandName": "Country Harvest",
+     "price": {
+      "mrp": 40,
+      "offerPrice": 40,
+      "unitLevelPrice": "14.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "899"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "USH353AI15",
+     "skuId": "ZZV4VOWNJ3",
+     "quantityDescription": "70 g x 3",
+     "displayName": "Country Harvest Creamy Bun",
+     "brandName": "Country Harvest",
+     "price": {
+      "mrp": 30,
+      "offerPrice": 30,
+      "unitLevelPrice": "14.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "899"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "GSR15UKJLV",
+     "skuId": "SBUQLHP1XW",
+     "quantityDescription": "70 g x 2",
+     "displayName": "Country Harvest Creamy Bun",
+     "brandName": "Country Harvest",
+     "price": {
+      "mrp": 20,
+      "offerPrice": 20,
+      "unitLevelPrice": "14.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "899"
+     },
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "DUQC2M4P0M",
+     "skuId": "17BTWL4B07",
+     "quantityDescription": "70 g",
+     "displayName": "Country Harvest Creamy Bun",
+     "brandName": "Country Harvest",
+     "price": {
+      "mrp": 10,
+      "offerPrice": 10,
+      "unitLevelPrice": "14.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "899"
+     },
+     "maxQuantity": 4
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Shakti Milk",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "X9HLW8LZCB",
+   "variations": [
+    {
+     "spinId": "AJJ8WU58DL",
+     "skuId": "AY6YRP4HJ9",
+     "quantityDescription": "500 ml x 2",
+     "displayName": "Amul Shakti Milk",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 70,
+      "offerPrice": 70,
+      "unitLevelPrice": "7/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "78.9k"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "K3LMXCQ8RL",
+     "skuId": "1FBX90CKL8",
+     "quantityDescription": "500 ml",
+     "displayName": "Amul Shakti Milk",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 35,
+      "offerPrice": 35,
+      "unitLevelPrice": "7/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "78.9k"
+     },
+     "maxQuantity": 7
+    }
+   ]
+  },
+  {
+   "displayName": "Milky Mist Paneer",
+   "brand": "Milky Mist",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "QCQAEZEP5J",
+   "variations": [
+    {
+     "spinId": "I3VZVOJGA2",
+     "skuId": "YKKGO1JRZR",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Milky Mist Paneer",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 286,
+      "offerPrice": 234,
+      "unitLevelPrice": "58.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "65.8k"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "UYVXDKB0SY",
+     "skuId": "AVG9FMMI60",
+     "quantityDescription": "200 g",
+     "displayName": "Milky Mist Paneer",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 143,
+      "offerPrice": 117,
+      "unitLevelPrice": "58.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "65.8k"
+     },
+     "maxQuantity": 7
+    }
+   ]
+  },
+  {
+   "displayName": "D'lecta Cheese Spread",
+   "brand": "D'lecta",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "TUP2ZMLLUF",
+   "variations": [
+    {
+     "spinId": "BM6D6DO69C",
+     "skuId": "LKAMHQ74KI",
+     "quantityDescription": "150 g",
+     "displayName": "D'lecta Cheese Spread",
+     "brandName": "D'lecta",
+     "price": {
+      "mrp": 119,
+      "offerPrice": 59,
+      "unitLevelPrice": "39.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "10.5k"
+     },
+     "maxQuantity": 15
+    }
+   ]
+  },
+  {
+   "displayName": "Milky Mist High Protein Low Fat Paneer",
+   "brand": "Milky Mist",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "VTU7V6QIUL",
+   "variations": [
+    {
+     "spinId": "J4H6T336HN",
+     "skuId": "LW0KK98P37",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Milky Mist High Protein Low Fat Paneer",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 336,
+      "offerPrice": 200,
+      "unitLevelPrice": "50/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "37.8k"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "3VJIVWSGN3",
+     "skuId": "WIT1TFVLLK",
+     "quantityDescription": "200 g",
+     "displayName": "Milky Mist High Protein Low Fat Paneer",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 168,
+      "offerPrice": 108,
+      "unitLevelPrice": "54/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "37.8k"
+     },
+     "maxQuantity": 6
+    }
+   ]
+  },
+  {
+   "displayName": "Joi Farm A2 Creamy Paneer",
+   "brand": "Joi Farm",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "B374Z6OI2G",
+   "variations": [
+    {
+     "spinId": "Z85ZOVF6LM",
+     "skuId": "IO3QW5N2YG",
+     "quantityDescription": "180 g x 3",
+     "displayName": "Joi Farm A2 Creamy Paneer",
+     "brandName": "Joi Farm",
+     "price": {
+      "mrp": 297,
+      "offerPrice": 297,
+      "unitLevelPrice": "55/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.7",
+      "count": "963"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "1Z7LH1Y9Z4",
+     "skuId": "51SLXMMSI2",
+     "quantityDescription": "180 g x 2",
+     "displayName": "Joi Farm A2 Creamy Paneer",
+     "brandName": "Joi Farm",
+     "price": {
+      "mrp": 198,
+      "offerPrice": 198,
+      "unitLevelPrice": "55/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.7",
+      "count": "963"
+     },
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "79ZV8U8F1J",
+     "skuId": "ONQZSDA51Q",
+     "quantityDescription": "180 g",
+     "displayName": "Joi Farm A2 Creamy Paneer",
+     "brandName": "Joi Farm",
+     "price": {
+      "mrp": 99,
+      "offerPrice": 99,
+      "unitLevelPrice": "55/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.7",
+      "count": "963"
+     },
+     "maxQuantity": 4
+    }
+   ]
+  },
+  {
+   "displayName": "D'lecta Cream Cheese Spread",
+   "brand": "D'lecta",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "CVW0NLTENN",
+   "variations": [
+    {
+     "spinId": "54Q2G3S6ZQ",
+     "skuId": "SZX940Y4DI",
+     "quantityDescription": "150 g x 2",
+     "displayName": "D'lecta Cream Cheese Spread",
+     "brandName": "D'lecta",
+     "price": {
+      "mrp": 378,
+      "offerPrice": 310,
+      "unitLevelPrice": "103.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "3.6k"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "DDX3Q857B4",
+     "skuId": "O2SLK6Y24R",
+     "quantityDescription": "150 g",
+     "displayName": "D'lecta Cream Cheese Spread",
+     "brandName": "D'lecta",
+     "price": {
+      "mrp": 189,
+      "offerPrice": 155,
+      "unitLevelPrice": "103.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "3.6k"
+     },
+     "maxQuantity": 3
+    }
+   ]
+  },
+  {
+   "displayName": "Nestle Milkmaid Tin",
+   "brand": "Nestle",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "5T1CPD73MG",
+   "variations": [
+    {
+     "spinId": "6QWQJC0L9Q",
+     "skuId": "V4KM7S9R36",
+     "quantityDescription": "380 g x 3",
+     "displayName": "Nestle Milkmaid Tin",
+     "brandName": "Nestle",
+     "price": {
+      "mrp": 447,
+      "offerPrice": 447,
+      "unitLevelPrice": "39.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "6.9k"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "2FVH4W3KI1",
+     "skuId": "39O5T9FGN6",
+     "quantityDescription": "380 g x 2",
+     "displayName": "Nestle Milkmaid Tin",
+     "brandName": "Nestle",
+     "price": {
+      "mrp": 298,
+      "offerPrice": 298,
+      "unitLevelPrice": "39.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "6.9k"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "HNZ7FXJMP4",
+     "skuId": "PLZH5DO6R0",
+     "quantityDescription": "380 g",
+     "displayName": "Nestle Milkmaid Tin",
+     "brandName": "Nestle",
+     "price": {
+      "mrp": 149,
+      "offerPrice": 149,
+      "unitLevelPrice": "39.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "6.9k"
+     },
+     "maxQuantity": 3
+    }
+   ]
+  }
+ ]
+}

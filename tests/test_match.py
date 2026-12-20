@@ -161,3 +161,63 @@ def test_grams_ingredient_still_matches_ml_pack():
          "price": {"offerPrice": 330}, "isInStockAndAvailable": True}]}]}
     ranked = rank(Ingredient(name="ghee", qty=30, unit="g"), options_from_search(data), MatchRules.load())
     assert [o.spin_id for o in ranked] == ["G"]
+
+
+# ---- live run 2026-12-20: recorded staple searches -------------------------------------------
+
+def pick(name, qty, unit, fixture, search=""):
+    ranked = rank(Ingredient(name=name, qty=qty, unit=unit, search=search),
+                  options_from_search(load(fixture)), MatchRules.load())
+    return ranked[0] if ranked else None
+
+
+def test_onion_is_onion_not_spring_onion_or_combo():
+    o = pick("onion", 250, "g", "onion")
+    assert o.name == "Onion (Pyaz)" and o.pack_text == "1 kg"
+
+
+def test_tomato_is_not_green_or_cherry_tomato():
+    o = pick("tomato", 250, "g", "tomato")
+    assert o.name == "Hybrid Tomato"
+
+
+def test_green_onions_find_spring_onion():
+    o = pick("green onions", 50, "g", "onion", search="green onions")
+    assert "Spring Onion" in o.name
+
+
+def test_fresh_coriander_leaves_never_match_coriander_spice():
+    assert pick("fresh coriander leaves", 20, "g", "coriander", search="coriander") is None
+
+
+def test_chili_spelling():
+    o = pick("green chili", 10, "g", "green_chilli", search="green chili")
+    assert o.name == "Green Chilli (Kaccha Lanka)" and o.price == 9
+    assert name_matches("dried red chilies", "Dry Red Chilli", MatchRules.load().ignore_words)
+
+
+def test_descriptors_dont_block_a_match():
+    assert pick("garlic cloves", 30, "g", "garlic").name == "Garlic"
+    assert pick("heavy cream", 100, "ml", "fresh_cream").name == "Amul Fresh Cream"
+    assert name_matches("cooked rice", "Daawat Basmati Rice", MatchRules.load().ignore_words)
+    assert name_matches("cloves", "Catch Cloves", MatchRules.load().ignore_words)
+
+
+def test_parenthetical_names():
+    o = pick("curd (plain yogurt)", 500, "g", "curd", search="curd (plain yogurt)")
+    assert ("Curd" in o.name or "Dahi" in o.name) and "doi" not in o.name.lower()
+    data = {"products": [{"variations": [{"spinId": "P", "displayName": "Aravalli Premium Thick Poha",
+            "quantityDescription": "500 g", "price": {"offerPrice": 40}, "isInStockAndAvailable": True}]}]}
+    r = rank(Ingredient(name="flattened rice (poha)", qty=200, unit="g", search="flattened rice"),
+             options_from_search(data), MatchRules.load())
+    assert [x.spin_id for x in r] == ["P"]
+
+
+def test_lemon_juice_means_lemons_not_a_soft_drink():
+    o = pick("lemon juice", 30, "ml", "lemon")
+    assert o is not None and "Nimbooz" not in o.name and "Lemon" in o.name
+
+
+def test_curd_for_curd_is_not_mishti_doi():
+    ranked = rank(Ingredient(name="curd", qty=500, unit="g"), options_from_search(load("curd")), MatchRules.load())
+    assert ranked and not any("doi" in o.name.lower() for o in ranked)

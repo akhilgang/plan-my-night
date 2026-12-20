@@ -1,0 +1,831 @@
+{
+ "query": "garlic",
+ "products": [
+  {
+   "displayName": "Garlic",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "2AOFKMGY13",
+   "variations": [
+    {
+     "spinId": "S6BY6RAQN1",
+     "skuId": "7F4GLBDAY9",
+     "quantityDescription": "100 g",
+     "displayName": "Garlic",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 35,
+      "offerPrice": 29,
+      "unitLevelPrice": "29/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Garlic Premium (Rasun Premium)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "N7TO9HDATL",
+   "variations": [
+    {
+     "spinId": "5SUY3K7ZU5",
+     "skuId": "N5UK443J97",
+     "quantityDescription": "200 g",
+     "displayName": "Garlic Premium (Rasun Premium)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 71,
+      "offerPrice": 56,
+      "unitLevelPrice": "28/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Peeled Garlic (Rasun)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "6PDYOGP9T8",
+   "variations": [
+    {
+     "spinId": "SAN1ODJ2XY",
+     "skuId": "DRW2NT3W1Y",
+     "quantityDescription": "100 g",
+     "displayName": "Peeled Garlic (Rasun)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 75,
+      "offerPrice": 55,
+      "unitLevelPrice": "55/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2
+    }
+   ]
+  },
+  {
+   "displayName": "Garlic Clones Unpeeled (Rasun Clones)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "WY1B3VQ346",
+   "variations": [
+    {
+     "spinId": "T5M4NCNHCN",
+     "skuId": "3MPOAOVAQ5",
+     "quantityDescription": "100 g",
+     "displayName": "Garlic Clones Unpeeled (Rasun Clones)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 53,
+      "offerPrice": 41,
+      "unitLevelPrice": "41/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2
+    }
+   ]
+  },
+  {
+   "displayName": "Organically Grown Garlic",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "MD1B10T7VW",
+   "variations": [
+    {
+     "spinId": "52L71FJQJ2",
+     "skuId": "0UJBFOQFUB",
+     "quantityDescription": "200 g",
+     "displayName": "Organically Grown Garlic",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 90,
+      "offerPrice": 70,
+      "unitLevelPrice": "35/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Garlic Ekali (Rasun Ekali)",
+   "brand": "Fruits and Vegetables",
+   "inStock": false,
+   "isAvail": true,
+   "productId": "RUS4R4DBHE",
+   "variations": [
+    {
+     "spinId": "NC1MWRTWWN",
+     "skuId": "DM1849HKHM",
+     "quantityDescription": "100 g",
+     "displayName": "Garlic Ekali (Rasun Ekali)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 84,
+      "offerPrice": 66,
+      "unitLevelPrice": "66/100 g"
+     },
+     "isInStockAndAvailable": false,
+     "variantInStock": false
+    }
+   ]
+  },
+  {
+   "displayName": "Garlic & Ginger",
+   "brand": "Fruits and Vegetables",
+   "inStock": false,
+   "isAvail": true,
+   "productId": "JBY767WJD3",
+   "variations": [
+    {
+     "spinId": "FII21RD0R4",
+     "skuId": "4KHZZVRGHI",
+     "quantityDescription": "1 Combo",
+     "displayName": "Garlic & Ginger",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 91,
+      "offerPrice": 71
+     },
+     "isInStockAndAvailable": false,
+     "variantInStock": false
+    }
+   ]
+  }
+ ],
+ "similarProducts": [
+  {
+   "displayName": "Ginger (Adda)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "0FYKU31E4B",
+   "variations": [
+    {
+     "spinId": "DZNDGQC4GL",
+     "skuId": "S0WN3S5T25",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Ginger (Adda)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 60,
+      "offerPrice": 42,
+      "unitLevelPrice": "10.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    },
+    {
+     "spinId": "410ACHP4RV",
+     "skuId": "O24CSPCM8G",
+     "quantityDescription": "200 g",
+     "displayName": "Ginger (Adda)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 30,
+      "offerPrice": 22,
+      "unitLevelPrice": "11/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Green Chilli (Kaccha Lanka)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "7ND5JPMIYJ",
+   "variations": [
+    {
+     "spinId": "K3SDTQTZ3N",
+     "skuId": "RCKS5GUOPG",
+     "quantityDescription": "100 g x 2",
+     "displayName": "Green Chilli (Kaccha Lanka)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 28,
+      "offerPrice": 16,
+      "unitLevelPrice": "8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    },
+    {
+     "spinId": "VGGN26YB2I",
+     "skuId": "VSBIQS4JGC",
+     "quantityDescription": "100 g",
+     "displayName": "Green Chilli (Kaccha Lanka)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 14,
+      "offerPrice": 9,
+      "unitLevelPrice": "9/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Spring Onion (Peyajkoli)",
+   "brand": "Alive Leafs",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "1LQFVTJCI4",
+   "variations": [
+    {
+     "spinId": "IK4WWTVO85",
+     "skuId": "344NCFWKMH",
+     "quantityDescription": "1 Bunch",
+     "displayName": "Spring Onion (Peyajkoli)",
+     "brandName": "Alive Leafs",
+     "price": {
+      "mrp": 31,
+      "offerPrice": 25
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Bullet Chilli (Jhal Lanka)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "UJKZD3I7NX",
+   "variations": [
+    {
+     "spinId": "OXKU7ARNTI",
+     "skuId": "474D1ZPJVC",
+     "quantityDescription": "100 g",
+     "displayName": "Bullet Chilli (Jhal Lanka)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 18,
+      "offerPrice": 13,
+      "unitLevelPrice": "13/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "ZOFF Garlic Powder",
+   "brand": "ZOFF",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "VX8QU1JYP3",
+   "variations": [
+    {
+     "spinId": "YPRHGUI1R8",
+     "skuId": "DBGNF6VCGM",
+     "quantityDescription": "100 g",
+     "displayName": "ZOFF Garlic Powder",
+     "brandName": "ZOFF",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 25,
+      "unitLevelPrice": "25/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "1.5k"
+     },
+     "maxQuantity": 10
+    }
+   ]
+  },
+  {
+   "displayName": "Hybrid Tomato & Onion",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "U36ZALT5KY",
+   "variations": [
+    {
+     "spinId": "I0WNP520WV",
+     "skuId": "FXW7276AKR",
+     "quantityDescription": "1 Combo",
+     "displayName": "Hybrid Tomato & Onion",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 107,
+      "offerPrice": 78
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Organically Grown Green Chilli",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "8OGW9E1JME",
+   "variations": [
+    {
+     "spinId": "TOUITKS4IO",
+     "skuId": "QM0VGBASV6",
+     "quantityDescription": "100 g x 2",
+     "displayName": "Organically Grown Green Chilli",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 48,
+      "offerPrice": 34,
+      "unitLevelPrice": "17/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "RN41Y1UNPY",
+     "skuId": "F4SD8RMS7F",
+     "quantityDescription": "100 g",
+     "displayName": "Organically Grown Green Chilli",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 24,
+      "offerPrice": 18,
+      "unitLevelPrice": "18/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2
+    }
+   ]
+  },
+  {
+   "displayName": "NOICE Fresh Ginger Garlic Paste (No Preservatives)",
+   "brand": "NOICE",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "ZDJ7QAMOTR",
+   "variations": [
+    {
+     "spinId": "6AHHZPX01R",
+     "skuId": "I4D7CKXXZ3",
+     "quantityDescription": "85 g x 2",
+     "displayName": "NOICE Fresh Ginger Garlic Paste (No Preservatives)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 120,
+      "offerPrice": 79,
+      "unitLevelPrice": "46.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "206"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "0N5GDIG1WQ",
+     "skuId": "IHLUWMORJI",
+     "quantityDescription": "85 g",
+     "displayName": "NOICE Fresh Ginger Garlic Paste (No Preservatives)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 60,
+      "offerPrice": 40,
+      "unitLevelPrice": "47.1/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "206"
+     },
+     "maxQuantity": 6
+    }
+   ]
+  },
+  {
+   "displayName": "Mother’s Recipe Ginger Garlic Paste | No Artificial Preservatives",
+   "brand": "Mother's Recipe",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "C4RS0VT0PD",
+   "variations": [
+    {
+     "spinId": "XT33K4XAN9",
+     "skuId": "3IGG03IJLZ",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Mother’s Recipe Ginger Garlic Paste | No Artificial Preservatives",
+     "brandName": "Mother's Recipe",
+     "price": {
+      "mrp": 100,
+      "offerPrice": 71,
+      "unitLevelPrice": "17.8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "24.7k"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "M6TF84EOEV",
+     "skuId": "7AIHB932OV",
+     "quantityDescription": "200 g",
+     "displayName": "Mother’s Recipe Ginger Garlic Paste | No Artificial Preservatives",
+     "brandName": "Mother's Recipe",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 36,
+      "unitLevelPrice": "18/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "24.7k"
+     },
+     "maxQuantity": 7
+    }
+   ]
+  },
+  {
+   "displayName": "Everest Ginger Garlic Paste",
+   "brand": "Everest",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "QG1RCP9QAC",
+   "variations": [
+    {
+     "spinId": "YBLUY42YVY",
+     "skuId": "BTZOZ3S462",
+     "quantityDescription": "200 g",
+     "displayName": "Everest Ginger Garlic Paste",
+     "brandName": "Everest",
+     "price": {
+      "mrp": 47,
+      "offerPrice": 37,
+      "unitLevelPrice": "18.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "8.1k"
+     },
+     "maxQuantity": 5
+    },
+    {
+     "spinId": "38247V8AT5",
+     "skuId": "RZC1F12OBA",
+     "quantityDescription": "100 g",
+     "displayName": "Everest Ginger Garlic Paste",
+     "brandName": "Everest",
+     "price": {
+      "mrp": 23,
+      "offerPrice": 21,
+      "unitLevelPrice": "21/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "8.1k"
+     },
+     "maxQuantity": 4
+    }
+   ]
+  },
+  {
+   "displayName": "Catch Ginger Garlic Paste",
+   "brand": "Catch",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "2O9S4EYB3K",
+   "variations": [
+    {
+     "spinId": "4IUWAAS7RO",
+     "skuId": "8Q4CWQVDGG",
+     "quantityDescription": "200 g",
+     "displayName": "Catch Ginger Garlic Paste",
+     "brandName": "Catch",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 38,
+      "unitLevelPrice": "19/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "16.5k"
+     },
+     "maxQuantity": 13
+    }
+   ]
+  },
+  {
+   "displayName": "CURRYiT Preservative Free Garlic Paste",
+   "brand": "CURRYiT",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "FMY86GP4T9",
+   "variations": [
+    {
+     "spinId": "568OM193UW",
+     "skuId": "HL3X3YLNJB",
+     "quantityDescription": "150 g",
+     "displayName": "CURRYiT Preservative Free Garlic Paste",
+     "brandName": "CURRYiT",
+     "price": {
+      "mrp": 89,
+      "offerPrice": 69,
+      "unitLevelPrice": "46/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "962"
+     },
+     "maxQuantity": 3
+    }
+   ]
+  },
+  {
+   "displayName": "Catch Ginger Garlic Paste",
+   "brand": "Catch",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "TZZKRA3N4B",
+   "variations": [
+    {
+     "spinId": "QRIIOFA01H",
+     "skuId": "53PAX4GSPJ",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Catch Ginger Garlic Paste",
+     "brandName": "Catch",
+     "price": {
+      "mrp": 100,
+      "offerPrice": 75,
+      "unitLevelPrice": "18.8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "12.6k"
+     },
+     "maxQuantity": 1
+    }
+   ]
+  },
+  {
+   "displayName": "Clazkit Garlic Crusher Presser, Ginger Mincer (Medium)",
+   "brand": "Clazkit",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "7HCYNL1UB6",
+   "variations": [
+    {
+     "spinId": "ZXO8MYADKD",
+     "skuId": "LNX7SDLA2M",
+     "quantityDescription": "1 Piece",
+     "displayName": "Clazkit Garlic Crusher Presser, Ginger Mincer (Medium)",
+     "brandName": "Clazkit",
+     "price": {
+      "mrp": 299,
+      "offerPrice": 179
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "754"
+     },
+     "maxQuantity": 3
+    }
+   ]
+  },
+  {
+   "displayName": "Smith & Jones Ginger Garlic Paste, India's No.1 Cooking Paste, Thick & Coarse",
+   "brand": "Smith & Jones",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "OPXR0A6UW7",
+   "variations": [
+    {
+     "spinId": "X1RBZ0AFC4",
+     "skuId": "CRSASR4NV8",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Smith & Jones Ginger Garlic Paste, India's No.1 Cooking Paste, Thick & Coarse",
+     "brandName": "Smith & Jones",
+     "price": {
+      "mrp": 100,
+      "offerPrice": 73,
+      "unitLevelPrice": "18.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "15.1k"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "F7YU7SMAZW",
+     "skuId": "HPC2PV62H4",
+     "quantityDescription": "200 g",
+     "displayName": "Smith & Jones Ginger Garlic Paste, India's No.1 Cooking Paste, Thick & Coarse",
+     "brandName": "Smith & Jones",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 37,
+      "unitLevelPrice": "18.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "15.1k"
+     },
+     "maxQuantity": 15
+    }
+   ]
+  },
+  {
+   "displayName": "Clazkit Kitchen Stainless Steel Garlic Press with Ergonomic Handle",
+   "brand": "Clazkit",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "VBORYGT9YQ",
+   "variations": [
+    {
+     "spinId": "EFIAO6OL5E",
+     "skuId": "R8NA1LB1AC",
+     "quantityDescription": "1 Piece",
+     "displayName": "Clazkit Kitchen Stainless Steel Garlic Press with Ergonomic Handle",
+     "brandName": "Clazkit",
+     "price": {
+      "mrp": 299,
+      "offerPrice": 119
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2
+    }
+   ]
+  },
+  {
+   "displayName": "Hellmanns Roasted Garlic Mayonnaise",
+   "brand": "Hellmanns",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "SFP923TMBW",
+   "variations": [
+    {
+     "spinId": "4I0SASWNW6",
+     "skuId": "SV7FW6058V",
+     "quantityDescription": "85 g",
+     "displayName": "Hellmanns Roasted Garlic Mayonnaise",
+     "brandName": "Hellmanns",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 42,
+      "unitLevelPrice": "49.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "3.5k"
+     },
+     "maxQuantity": 6
+    }
+   ]
+  },
+  {
+   "displayName": "Dabur Hommade Ginger Garlic Paste",
+   "brand": "Dabur",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "WSWPZQ2C6Y",
+   "variations": [
+    {
+     "spinId": "7PWHAB3GAR",
+     "skuId": "ZJJ44UGBN8",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Dabur Hommade Ginger Garlic Paste",
+     "brandName": "Dabur",
+     "price": {
+      "mrp": 100,
+      "offerPrice": 79,
+      "unitLevelPrice": "19.8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "2.9k"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "N4HR8G5J7E",
+     "skuId": "YH0LLO8FAY",
+     "quantityDescription": "200 g",
+     "displayName": "Dabur Hommade Ginger Garlic Paste",
+     "brandName": "Dabur",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 40,
+      "unitLevelPrice": "20/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "2.9k"
+     },
+     "maxQuantity": 3
+    }
+   ]
+  },
+  {
+   "displayName": "Organically Grown Onion",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "RLC34LIB2B",
+   "variations": [
+    {
+     "spinId": "69CV6JQ52I",
+     "skuId": "QAYHY721JT",
+     "quantityDescription": "1 kg",
+     "displayName": "Organically Grown Onion",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 96,
+      "offerPrice": 77,
+      "unitLevelPrice": "7.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1
+    }
+   ]
+  },
+  {
+   "displayName": "Onion & Potato",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "FLIOE0LRF4",
+   "variations": [
+    {
+     "spinId": "ZZU8KN7VJM",
+     "skuId": "SJA8VRXW0U",
+     "quantityDescription": "1 Combo",
+     "displayName": "Onion & Potato",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 109,
+      "offerPrice": 82
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  }
+ ]
+}

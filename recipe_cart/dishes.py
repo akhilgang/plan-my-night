@@ -15,6 +15,7 @@ import yaml
 from pydantic import ValidationError
 
 from recipe_cart.llm import LLMUnavailable
+from recipe_cart.match import _tokens
 from recipe_cart.schemas import DishRequest, Ingredient
 
 _CONFIG = Path(__file__).resolve().parent.parent / "config"
@@ -91,16 +92,36 @@ class RecipeBook:
         return DishRequest(dish=key, servings=servings, items=items, source="recipe_book")
 
 
+_FORM_WORDS = {"powder", "seeds", "seed", "ground", "whole", "fresh"}
+
+
+def _norm(name: str) -> str:
+    return " ".join(_tokens(name))
+
+
+def _strip_form(name: str) -> str:
+    return " ".join(t for t in _tokens(name) if t not in _FORM_WORDS)
+
+
 def _pantry(path: Path = _CONFIG / "pantry.yaml") -> set[str]:
-    return {" ".join(p.lower().split()) for p in yaml.safe_load(path.read_text())}
+    return {_norm(p) for p in yaml.safe_load(path.read_text())}
+
+
+def _in_pantry(name: str, pantry: set[str]) -> bool:
+    n = _norm(name)
+    if n in pantry:
+        return True
+    # "chili powder" ~ "chilli powder", "cumin powder" ~ "cumin seeds"; only when the
+    # ingredient itself names a form, so fresh "coriander" is never taken for the powder.
+    return n != _strip_form(name) and _strip_form(name) in {_strip_form(p) for p in pantry}
 
 
 def split_pantry(items: list[Ingredient], include_pantry: bool = False):
     if include_pantry:
         return items, []
     pantry = _pantry()
-    buy = [i for i in items if i.name not in pantry]
-    return buy, [i for i in items if i.name in pantry]
+    return ([i for i in items if not _in_pantry(i.name, pantry)],
+            [i for i in items if _in_pantry(i.name, pantry)])
 
 
 SYSTEM = (
@@ -130,7 +151,7 @@ def _from_groq(out: dict, dish: str, servings: int) -> DishRequest | None:
 def _cap(req: DishRequest, max_items: int) -> DishRequest:
     if len(req.items) > max_items:
         pantry = _pantry()  # pantry items go first: they're skipped anyway
-        req.items = sorted(req.items, key=lambda i: (i.name in pantry, i.optional))[:max_items]
+        req.items = sorted(req.items, key=lambda i: (_in_pantry(i.name, pantry), i.optional))[:max_items]
     return req
 
 

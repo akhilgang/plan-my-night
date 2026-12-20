@@ -1,0 +1,626 @@
+{
+ "query": "spinach",
+ "products": [
+  {
+   "displayName": "Malabar Spinach (Basale Leaf)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "Y9TM0XZAXL",
+   "variations": [
+    {
+     "spinId": "FBWX2AHOY5",
+     "skuId": "KXP7K6OJLU",
+     "quantityDescription": "1 Bunch",
+     "displayName": "Malabar Spinach (Basale Leaf)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 24,
+      "offerPrice": 18
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 3
+    }
+   ]
+  }
+ ],
+ "similarProducts": [
+  {
+   "displayName": "Indian Tomato (Desi Tomato)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "Q3J3C2YRB4",
+   "variations": [
+    {
+     "spinId": "BN1GL7HPJJ",
+     "skuId": "CZ4I76OYAQ",
+     "quantityDescription": "500 g x 2",
+     "displayName": "Indian Tomato (Desi Tomato)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 62,
+      "offerPrice": 46,
+      "unitLevelPrice": "4.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "0GWBSRKMYQ",
+     "skuId": "KBDL5CHD8Z",
+     "quantityDescription": "500 g",
+     "displayName": "Indian Tomato (Desi Tomato)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 31,
+      "offerPrice": 25,
+      "unitLevelPrice": "5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Green Chilli (Kaccha Lanka)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "7ND5JPMIYJ",
+   "variations": [
+    {
+     "spinId": "K3SDTQTZ3N",
+     "skuId": "RCKS5GUOPG",
+     "quantityDescription": "100 g x 2",
+     "displayName": "Green Chilli (Kaccha Lanka)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 28,
+      "offerPrice": 16,
+      "unitLevelPrice": "8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    },
+    {
+     "spinId": "VGGN26YB2I",
+     "skuId": "VSBIQS4JGC",
+     "quantityDescription": "100 g",
+     "displayName": "Green Chilli (Kaccha Lanka)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 14,
+      "offerPrice": 9,
+      "unitLevelPrice": "9/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Hybrid Tomato",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "A8S21QP2A1",
+   "variations": [
+    {
+     "spinId": "TOXY8MIG4N",
+     "skuId": "1WL3NUTOMH",
+     "quantityDescription": "500 g",
+     "displayName": "Hybrid Tomato",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 28,
+      "offerPrice": 20,
+      "unitLevelPrice": "4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Ginger (Adda)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "0FYKU31E4B",
+   "variations": [
+    {
+     "spinId": "DZNDGQC4GL",
+     "skuId": "S0WN3S5T25",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Ginger (Adda)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 60,
+      "offerPrice": 42,
+      "unitLevelPrice": "10.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    },
+    {
+     "spinId": "410ACHP4RV",
+     "skuId": "O24CSPCM8G",
+     "quantityDescription": "200 g",
+     "displayName": "Ginger (Adda)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 30,
+      "offerPrice": 22,
+      "unitLevelPrice": "11/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Button Mushroom",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "QO8KLVSAX1",
+   "variations": [
+    {
+     "spinId": "3VKT3OSC71",
+     "skuId": "RG8V5KBL9I",
+     "quantityDescription": "1 Pack x 2",
+     "displayName": "Button Mushroom",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 162,
+      "offerPrice": 116
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "HRWX9BWGCF",
+     "skuId": "ARDL6USH3C",
+     "quantityDescription": "1 Pack",
+     "displayName": "Button Mushroom",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 81,
+      "offerPrice": 59
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Red Carrot (Gajor)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "SLPSVEI387",
+   "variations": [
+    {
+     "spinId": "WTUNZSYDUT",
+     "skuId": "T74DPBCUOF",
+     "quantityDescription": "500 g",
+     "displayName": "Red Carrot (Gajor)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 43,
+      "offerPrice": 31,
+      "unitLevelPrice": "6.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Mustard Leaves (Shorshe Shaak)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "XG69ASI8TL",
+   "variations": [
+    {
+     "spinId": "JG75C8UARK",
+     "skuId": "YMIA9XNZJ2",
+     "quantityDescription": "250 g",
+     "displayName": "Mustard Leaves (Shorshe Shaak)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 21,
+      "offerPrice": 15,
+      "unitLevelPrice": "6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Carrot (Gajor)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "EMX5WPEN6C",
+   "variations": [
+    {
+     "spinId": "T8AQKR50SB",
+     "skuId": "DO68CAN6H6",
+     "quantityDescription": "500 g x 2",
+     "displayName": "Carrot (Gajor)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 138,
+      "offerPrice": 94,
+      "unitLevelPrice": "9.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "1I3NBBSNYU",
+     "skuId": "L0AVR3SSTX",
+     "quantityDescription": "500 g",
+     "displayName": "Carrot (Gajor)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 69,
+      "offerPrice": 48,
+      "unitLevelPrice": "9.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Broccoli",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "IKTH5T6WWY",
+   "variations": [
+    {
+     "spinId": "LCQS2SCDRC",
+     "skuId": "9TZKG4OXYJ",
+     "quantityDescription": "1 Piece x 2",
+     "displayName": "Broccoli",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 92,
+      "offerPrice": 66,
+      "unitLevelPrice": "33/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    },
+    {
+     "spinId": "OFPZ37P15Y",
+     "skuId": "PK5LMVY2RW",
+     "quantityDescription": "1 Piece",
+     "displayName": "Broccoli",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 46,
+      "offerPrice": 34,
+      "unitLevelPrice": "34/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Green Capsicum (Capsicum)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "7H5FH0OAN6",
+   "variations": [
+    {
+     "spinId": "6LQGC4JOV8",
+     "skuId": "V5R8VJ6FNR",
+     "quantityDescription": "2 Pieces",
+     "displayName": "Green Capsicum (Capsicum)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 29,
+      "offerPrice": 23,
+      "unitLevelPrice": "11.5/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Green Cucumber (Sausha)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "MKXBQ53O7E",
+   "variations": [
+    {
+     "spinId": "31IJ3ZDVZ3",
+     "skuId": "PQ8T026V5O",
+     "quantityDescription": "500 g",
+     "displayName": "Green Cucumber (Sausha)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 40,
+      "offerPrice": 29,
+      "unitLevelPrice": "5.8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "No Roots, Cleaned Fenugreek (Methi Shaak)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "VNCFJAG2O3",
+   "variations": [
+    {
+     "spinId": "WPZ8FWD02N",
+     "skuId": "PZOSPCA5Q5",
+     "quantityDescription": "1 Bunch",
+     "displayName": "No Roots, Cleaned Fenugreek (Methi Shaak)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 43,
+      "offerPrice": 32
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Beetroot (Beet)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "QY3LA3QLL3",
+   "variations": [
+    {
+     "spinId": "JK9DBBC4GW",
+     "skuId": "TUTSSFCU0D",
+     "quantityDescription": "500 g",
+     "displayName": "Beetroot (Beet)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 43,
+      "offerPrice": 34,
+      "unitLevelPrice": "6.8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1
+    }
+   ]
+  },
+  {
+   "displayName": "Lady's Finger (Dharos)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "AHEHQCK0WW",
+   "variations": [
+    {
+     "spinId": "AXIIW8LUYD",
+     "skuId": "O2XQT7N6Q7",
+     "quantityDescription": "250 g x 2",
+     "displayName": "Lady's Finger (Dharos)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 70,
+      "offerPrice": 54,
+      "unitLevelPrice": "10.8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "LF7QPS6SNK",
+     "skuId": "VCCARSZCK2",
+     "quantityDescription": "250 g",
+     "displayName": "Lady's Finger (Dharos)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 35,
+      "offerPrice": 28,
+      "unitLevelPrice": "11.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Sweet Potato (Misti Alu)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "FKNOG7L8AL",
+   "variations": [
+    {
+     "spinId": "GSBC5RG88X",
+     "skuId": "DTKYY9R54U",
+     "quantityDescription": "500 g x 2",
+     "displayName": "Sweet Potato (Misti Alu)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 126,
+      "offerPrice": 88,
+      "unitLevelPrice": "8.8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "JO9UG2AOLX",
+     "skuId": "VF2M8H2TYG",
+     "quantityDescription": "500 g",
+     "displayName": "Sweet Potato (Misti Alu)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 63,
+      "offerPrice": 45,
+      "unitLevelPrice": "9/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 4
+    }
+   ]
+  },
+  {
+   "displayName": "Spring Onion With Flower (Piyaj Shaak Phulshobha)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "IR496J9PVJ",
+   "variations": [
+    {
+     "spinId": "P9KOM0R8AT",
+     "skuId": "HRTD97OMN9",
+     "quantityDescription": "250 g",
+     "displayName": "Spring Onion With Flower (Piyaj Shaak Phulshobha)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 56,
+      "offerPrice": 44,
+      "unitLevelPrice": "17.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2
+    }
+   ]
+  },
+  {
+   "displayName": "Bathua Leaves (Bathua Shaak)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "7BP6GHZF2T",
+   "variations": [
+    {
+     "spinId": "QJSSWKA1VD",
+     "skuId": "TX8BNX0C2F",
+     "quantityDescription": "250 g",
+     "displayName": "Bathua Leaves (Bathua Shaak)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 53,
+      "offerPrice": 41,
+      "unitLevelPrice": "16.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 3
+    }
+   ]
+  },
+  {
+   "displayName": "Spring Onion (Peyajkoli)",
+   "brand": "Alive Leafs",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "1LQFVTJCI4",
+   "variations": [
+    {
+     "spinId": "IK4WWTVO85",
+     "skuId": "344NCFWKMH",
+     "quantityDescription": "1 Bunch",
+     "displayName": "Spring Onion (Peyajkoli)",
+     "brandName": "Alive Leafs",
+     "price": {
+      "mrp": 31,
+      "offerPrice": 25
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Cauliflower (Phulkopi)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "MHAMOSB40R",
+   "variations": [
+    {
+     "spinId": "83LGOV07TC",
+     "skuId": "YNXO8GRBN0",
+     "quantityDescription": "1 Piece",
+     "displayName": "Cauliflower (Phulkopi)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 64,
+      "offerPrice": 51,
+      "unitLevelPrice": "51/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Cabbage (Patta Gobi)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "OJ3BOLQ7JF",
+   "variations": [
+    {
+     "spinId": "LAOGDWNRSN",
+     "skuId": "BAM4K5MGX0",
+     "quantityDescription": "1 Piece",
+     "displayName": "Cabbage (Patta Gobi)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 31,
+      "offerPrice": 22,
+      "unitLevelPrice": "22/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  }
+ ]
+}

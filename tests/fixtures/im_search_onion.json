@@ -1,0 +1,957 @@
+{
+ "query": "onion",
+ "products": [
+  {
+   "displayName": "Onion (Pyaz)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "4M2JLMBEXY",
+   "variations": [
+    {
+     "spinId": "JLO0J9XUU5",
+     "skuId": "0RH8DHPTNS",
+     "quantityDescription": "1 kg x 3",
+     "displayName": "Onion (Pyaz)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 237,
+      "offerPrice": 171,
+      "unitLevelPrice": "5.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "FG8WDTXSUN",
+     "skuId": "TPWZLTCVQT",
+     "quantityDescription": "1 kg",
+     "displayName": "Onion (Pyaz)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 79,
+      "offerPrice": 58,
+      "unitLevelPrice": "5.8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Onion, Potato & Hybrid Tomato",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "IUZPIVKF5Y",
+   "variations": [
+    {
+     "spinId": "12VS6CSFB6",
+     "skuId": "IFGFHSX5UM",
+     "quantityDescription": "1 Combo",
+     "displayName": "Onion, Potato & Hybrid Tomato",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 165,
+      "offerPrice": 122
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Hybrid Tomato & Onion",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "U36ZALT5KY",
+   "variations": [
+    {
+     "spinId": "I0WNP520WV",
+     "skuId": "FXW7276AKR",
+     "quantityDescription": "1 Combo",
+     "displayName": "Hybrid Tomato & Onion",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 107,
+      "offerPrice": 78
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Indian Tomato (Desi Tomato)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "Q3J3C2YRB4",
+   "variations": [
+    {
+     "spinId": "BN1GL7HPJJ",
+     "skuId": "CZ4I76OYAQ",
+     "quantityDescription": "500 g x 2",
+     "displayName": "Indian Tomato (Desi Tomato)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 62,
+      "offerPrice": 46,
+      "unitLevelPrice": "4.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "0GWBSRKMYQ",
+     "skuId": "KBDL5CHD8Z",
+     "quantityDescription": "500 g",
+     "displayName": "Indian Tomato (Desi Tomato)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 31,
+      "offerPrice": 25,
+      "unitLevelPrice": "5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Organically Grown Onion",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "RLC34LIB2B",
+   "variations": [
+    {
+     "spinId": "69CV6JQ52I",
+     "skuId": "QAYHY721JT",
+     "quantityDescription": "1 kg",
+     "displayName": "Organically Grown Onion",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 96,
+      "offerPrice": 77,
+      "unitLevelPrice": "7.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1
+    }
+   ]
+  },
+  {
+   "displayName": "Onion & Potato",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "FLIOE0LRF4",
+   "variations": [
+    {
+     "spinId": "ZZU8KN7VJM",
+     "skuId": "SJA8VRXW0U",
+     "quantityDescription": "1 Combo",
+     "displayName": "Onion & Potato",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 109,
+      "offerPrice": 82
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Spring Onion (Peyajkoli)",
+   "brand": "Alive Leafs",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "1LQFVTJCI4",
+   "variations": [
+    {
+     "spinId": "IK4WWTVO85",
+     "skuId": "344NCFWKMH",
+     "quantityDescription": "1 Bunch",
+     "displayName": "Spring Onion (Peyajkoli)",
+     "brandName": "Alive Leafs",
+     "price": {
+      "mrp": 31,
+      "offerPrice": 25
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Onion, Potato & Desi Tomato",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "LC12VPBZHB",
+   "variations": [
+    {
+     "spinId": "KO0OKYOMV1",
+     "skuId": "HHWDH221QB",
+     "quantityDescription": "1 Combo",
+     "displayName": "Onion, Potato & Desi Tomato",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 171,
+      "offerPrice": 132
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Spring Onion With Flower (Piyaj Shaak Phulshobha)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "IR496J9PVJ",
+   "variations": [
+    {
+     "spinId": "P9KOM0R8AT",
+     "skuId": "HRTD97OMN9",
+     "quantityDescription": "250 g",
+     "displayName": "Spring Onion With Flower (Piyaj Shaak Phulshobha)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 56,
+      "offerPrice": 44,
+      "unitLevelPrice": "17.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2
+    }
+   ]
+  },
+  {
+   "displayName": "Minimeal Onion",
+   "brand": "Fruits and Vegetables",
+   "inStock": false,
+   "isAvail": true,
+   "productId": "YQU3TX7NYM",
+   "variations": [
+    {
+     "spinId": "DT6F255D20",
+     "skuId": "BMH0MB29QH",
+     "quantityDescription": "500 g",
+     "displayName": "Minimeal Onion",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 38,
+      "offerPrice": 27,
+      "unitLevelPrice": "5.4/100 g"
+     },
+     "isInStockAndAvailable": false,
+     "variantInStock": false
+    }
+   ]
+  },
+  {
+   "displayName": "Green Spring Garlic",
+   "brand": "Fruits and Vegetables",
+   "inStock": false,
+   "isAvail": true,
+   "productId": "CNGAOWR7UI",
+   "variations": [
+    {
+     "spinId": "HKUKYAYR99",
+     "skuId": "69Q0Q2HRHN",
+     "quantityDescription": "100 g",
+     "displayName": "Green Spring Garlic",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 69,
+      "offerPrice": 53,
+      "unitLevelPrice": "53/100 g"
+     },
+     "isInStockAndAvailable": false,
+     "variantInStock": false
+    }
+   ]
+  },
+  {
+   "displayName": "Organically Grown Kitchen Staples",
+   "brand": "Fruits and Vegetables",
+   "inStock": false,
+   "isAvail": true,
+   "productId": "5F0N7T87C0",
+   "variations": [
+    {
+     "spinId": "YRBZVSSWBX",
+     "skuId": "9FRI5ADTX8",
+     "quantityDescription": "1 Combo",
+     "displayName": "Organically Grown Kitchen Staples",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 243,
+      "offerPrice": 189
+     },
+     "isInStockAndAvailable": false,
+     "variantInStock": false
+    }
+   ]
+  }
+ ],
+ "similarProducts": [
+  {
+   "displayName": "Potato (Jyothi Aloo)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "A4RKJ8JRVI",
+   "variations": [
+    {
+     "spinId": "R86ACGK8JG",
+     "skuId": "H33IPLANO2",
+     "quantityDescription": "1 kg x 3",
+     "displayName": "Potato (Jyothi Aloo)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 90,
+      "offerPrice": 69,
+      "unitLevelPrice": "2.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "NI3G71DSGI",
+     "skuId": "VA5CGFS4QN",
+     "quantityDescription": "1 kg",
+     "displayName": "Potato (Jyothi Aloo)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 30,
+      "offerPrice": 24,
+      "unitLevelPrice": "2.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Coccinia (Kundri)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "IZBFQNTHU4",
+   "variations": [
+    {
+     "spinId": "SQ8311JQK9",
+     "skuId": "1GMNM5T0YY",
+     "quantityDescription": "250 g x 2",
+     "displayName": "Coccinia (Kundri)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 48,
+      "offerPrice": 34,
+      "unitLevelPrice": "6.8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "L0Y2YQWMI6",
+     "skuId": "FQ1TNARCK5",
+     "quantityDescription": "250 g",
+     "displayName": "Coccinia (Kundri)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 24,
+      "offerPrice": 18,
+      "unitLevelPrice": "7.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 4
+    }
+   ]
+  },
+  {
+   "displayName": "Snake Gourd (Chichinga)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "1UY1ZX12W4",
+   "variations": [
+    {
+     "spinId": "ALZAZO3SF1",
+     "skuId": "1H64T4H73C",
+     "quantityDescription": "2 Pieces x 2",
+     "displayName": "Snake Gourd (Chichinga)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 80,
+      "offerPrice": 60,
+      "unitLevelPrice": "15/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "BPCITZ0NVQ",
+     "skuId": "XST3FP329U",
+     "quantityDescription": "2 Pieces",
+     "displayName": "Snake Gourd (Chichinga)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 40,
+      "offerPrice": 31,
+      "unitLevelPrice": "15.5/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2
+    }
+   ]
+  },
+  {
+   "displayName": "Healthy Stir-Fry Combo",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "M8YV761KB8",
+   "variations": [
+    {
+     "spinId": "8NZEWY5GTR",
+     "skuId": "CLY2OCO41P",
+     "quantityDescription": "1 Combo",
+     "displayName": "Healthy Stir-Fry Combo",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 187,
+      "offerPrice": 141
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Vitamin C Power Pack",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "0YDIXE39RO",
+   "variations": [
+    {
+     "spinId": "JF4K41ZDH4",
+     "skuId": "80QCP7O0ZC",
+     "quantityDescription": "1 Combo",
+     "displayName": "Vitamin C Power Pack",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 103,
+      "offerPrice": 77
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Colorful Veggie Pack",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "8OKBQJ1W58",
+   "variations": [
+    {
+     "spinId": "B33S22EC41",
+     "skuId": "FGKXZTW9Y2",
+     "quantityDescription": "1 Combo",
+     "displayName": "Colorful Veggie Pack",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 161,
+      "offerPrice": 120
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1
+    }
+   ]
+  },
+  {
+   "displayName": "Lay's (American Style Cream & Onion Flavour) Potato Chips",
+   "brand": "Lay's",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "WBFHXIJV0Y",
+   "variations": [
+    {
+     "spinId": "N22OSDNKJW",
+     "skuId": "ICO9AMGT7W",
+     "quantityDescription": "58 g x 2",
+     "displayName": "Lay's (American Style Cream & Onion Flavour) Potato Chips",
+     "brandName": "Lay's",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 42,
+      "unitLevelPrice": "36.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "224k"
+     },
+     "maxQuantity": 20
+    },
+    {
+     "spinId": "YZRJB72DST",
+     "skuId": "IW2Z26H1AP",
+     "quantityDescription": "58 g",
+     "displayName": "Lay's (American Style Cream & Onion Flavour) Potato Chips",
+     "brandName": "Lay's",
+     "price": {
+      "mrp": 25,
+      "offerPrice": 21,
+      "unitLevelPrice": "36.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "224k"
+     },
+     "maxQuantity": 20
+    }
+   ]
+  },
+  {
+   "displayName": "ZOFF Onion Powder",
+   "brand": "ZOFF",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "57GMC6K4SE",
+   "variations": [
+    {
+     "spinId": "9HYG7VBY8M",
+     "skuId": "GZS7QQCKOD",
+     "quantityDescription": "100 g",
+     "displayName": "ZOFF Onion Powder",
+     "brandName": "ZOFF",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 25,
+      "unitLevelPrice": "25/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "712"
+     },
+     "maxQuantity": 10
+    }
+   ]
+  },
+  {
+   "displayName": "Organically Grown Snake Gourd",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "AFHNNX4CY2",
+   "variations": [
+    {
+     "spinId": "813ALYFNZJ",
+     "skuId": "L51927DJFK",
+     "quantityDescription": "250 g",
+     "displayName": "Organically Grown Snake Gourd",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 51,
+      "offerPrice": 40,
+      "unitLevelPrice": "16/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1
+    }
+   ]
+  },
+  {
+   "displayName": "On1y Onion Powder",
+   "brand": "On1y",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "INXNXLXELV",
+   "variations": [
+    {
+     "spinId": "RAZMUMT8KK",
+     "skuId": "Q7JJIK0YK7",
+     "quantityDescription": "50 g",
+     "displayName": "On1y Onion Powder",
+     "brandName": "On1y",
+     "price": {
+      "mrp": 99,
+      "offerPrice": 79,
+      "unitLevelPrice": "158/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.7",
+      "count": "196"
+     },
+     "maxQuantity": 2
+    }
+   ]
+  },
+  {
+   "displayName": "GARDEN Onion Pakoda",
+   "brand": "GARDEN",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "GIGMJJ8DOD",
+   "variations": [
+    {
+     "spinId": "CYT46N0BLP",
+     "skuId": "QC0J7I1K63",
+     "quantityDescription": "120 g",
+     "displayName": "GARDEN Onion Pakoda",
+     "brandName": "GARDEN",
+     "price": {
+      "mrp": 61,
+      "offerPrice": 52,
+      "unitLevelPrice": "43.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "963"
+     },
+     "maxQuantity": 1
+    }
+   ]
+  },
+  {
+   "displayName": "Nocap Foods Beetroot Cream & Onion Chips (No Palm Oil)",
+   "brand": "Nocap Foods",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "QAEZHXPDD9",
+   "variations": [
+    {
+     "spinId": "SP7G1EUX66",
+     "skuId": "Y4R0JDTAA6",
+     "quantityDescription": "40 g",
+     "displayName": "Nocap Foods Beetroot Cream & Onion Chips (No Palm Oil)",
+     "brandName": "Nocap Foods",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 20,
+      "unitLevelPrice": "50/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 6
+    }
+   ]
+  },
+  {
+   "displayName": "Mr Makhana Cream and Onion",
+   "brand": "Mr Makhana",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "V3MYP24WST",
+   "variations": [
+    {
+     "spinId": "NUAXFM9M32",
+     "skuId": "CI4JB3Q5CO",
+     "quantityDescription": "20 g x 2",
+     "displayName": "Mr Makhana Cream and Onion",
+     "brandName": "Mr Makhana",
+     "price": {
+      "mrp": 100,
+      "offerPrice": 96,
+      "unitLevelPrice": "240/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "4.9k"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "R7XMXPXUOF",
+     "skuId": "4LUTWQNAIH",
+     "quantityDescription": "20 g",
+     "displayName": "Mr Makhana Cream and Onion",
+     "brandName": "Mr Makhana",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 48,
+      "unitLevelPrice": "240/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "4.9k"
+     },
+     "maxQuantity": 1
+    }
+   ]
+  },
+  {
+   "displayName": "Del Monte Tomato Ketchup No Onion No Garlic",
+   "brand": "Del Monte",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "IC87XV6CLZ",
+   "variations": [
+    {
+     "spinId": "VYYZWZF5TB",
+     "skuId": "8886OIIZMJ",
+     "quantityDescription": "900 g",
+     "displayName": "Del Monte Tomato Ketchup No Onion No Garlic",
+     "brandName": "Del Monte",
+     "price": {
+      "mrp": 125,
+      "offerPrice": 99,
+      "unitLevelPrice": "11/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "1.5k"
+     },
+     "maxQuantity": 3
+    }
+   ]
+  },
+  {
+   "displayName": "Lay's Crispz Crunchy Potato Chips (Herb and Onion Flavour)",
+   "brand": "Lay's",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "DITH1IN3CZ",
+   "variations": [
+    {
+     "spinId": "6C7QO0IV1F",
+     "skuId": "WMHIRZFWRN",
+     "quantityDescription": "47 g",
+     "displayName": "Lay's Crispz Crunchy Potato Chips (Herb and Onion Flavour)",
+     "brandName": "Lay's",
+     "price": {
+      "mrp": 20,
+      "offerPrice": 20,
+      "unitLevelPrice": "42.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "19.5k"
+     },
+     "maxQuantity": 6
+    }
+   ]
+  },
+  {
+   "displayName": "Farmley Roasted Makhana Tangy Tomato Jar & Cream And Onion Makhana Combo",
+   "brand": "Farmley",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "8PYK88YNTX",
+   "variations": [
+    {
+     "spinId": "AM8X4RVMD1",
+     "skuId": "WYVI1M6K3M",
+     "quantityDescription": "1 Combo",
+     "displayName": "Farmley Roasted Makhana Tangy Tomato Jar & Cream And Onion Makhana Combo",
+     "brandName": "Farmley",
+     "price": {
+      "mrp": 473,
+      "offerPrice": 393
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "192"
+     },
+     "maxQuantity": 3
+    }
+   ]
+  },
+  {
+   "displayName": "Farmley Cream & Onion Roasted Makhana",
+   "brand": "Farmley",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "28ICHQP371",
+   "variations": [
+    {
+     "spinId": "EONXQLQBZX",
+     "skuId": "61LV8U80AM",
+     "quantityDescription": "55 g",
+     "displayName": "Farmley Cream & Onion Roasted Makhana",
+     "brandName": "Farmley",
+     "price": {
+      "mrp": 159,
+      "offerPrice": 153,
+      "unitLevelPrice": "278.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "958"
+     },
+     "maxQuantity": 3
+    }
+   ]
+  },
+  {
+   "displayName": "KEPPS Cream & Onion Makhana",
+   "brand": "KEPPS",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "9K0ATYL0EP",
+   "variations": [
+    {
+     "spinId": "WO79J2FAD6",
+     "skuId": "SRTBQQXN3A",
+     "quantityDescription": "70 g",
+     "displayName": "KEPPS Cream & Onion Makhana",
+     "brandName": "KEPPS",
+     "price": {
+      "mrp": 250,
+      "offerPrice": 215,
+      "unitLevelPrice": "307.1/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 3
+    }
+   ]
+  },
+  {
+   "displayName": "Too Yumm Sour Cream & Onion Veggie Stix",
+   "brand": "Too Yumm!",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "XMCYANN0O3",
+   "variations": [
+    {
+     "spinId": "LM0B9OC250",
+     "skuId": "N0V9RI4VYU",
+     "quantityDescription": "70 g x 3",
+     "displayName": "Too Yumm Sour Cream & Onion Veggie Stix",
+     "brandName": "Too Yumm!",
+     "price": {
+      "mrp": 105,
+      "offerPrice": 63,
+      "unitLevelPrice": "30/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "22.2k"
+     },
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "QO5Z75009N",
+     "skuId": "KSX8BCN1M8",
+     "quantityDescription": "70 g x 2",
+     "displayName": "Too Yumm Sour Cream & Onion Veggie Stix",
+     "brandName": "Too Yumm!",
+     "price": {
+      "mrp": 70,
+      "offerPrice": 42,
+      "unitLevelPrice": "30/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "22.2k"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "OLV2G96G0C",
+     "skuId": "0HPTA2O0JI",
+     "quantityDescription": "70 g",
+     "displayName": "Too Yumm Sour Cream & Onion Veggie Stix",
+     "brandName": "Too Yumm!",
+     "price": {
+      "mrp": 35,
+      "offerPrice": 21,
+      "unitLevelPrice": "30/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "22.2k"
+     },
+     "maxQuantity": 7
+    }
+   ]
+  },
+  {
+   "displayName": "Farmley Roasted Makhana, Cream N Onion",
+   "brand": "Farmley",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "ZWPGCAJXE9",
+   "variations": [
+    {
+     "spinId": "YHOVD6CMMI",
+     "skuId": "BX8NDFTNQW",
+     "quantityDescription": "77 g",
+     "displayName": "Farmley Roasted Makhana, Cream N Onion",
+     "brandName": "Farmley",
+     "price": {
+      "mrp": 234,
+      "offerPrice": 194,
+      "unitLevelPrice": "251.9/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.7",
+      "count": "3.4k"
+     },
+     "maxQuantity": 7
+    }
+   ]
+  }
+ ]
+}

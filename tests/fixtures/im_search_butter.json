@@ -1,0 +1,1095 @@
+{
+ "query": "butter",
+ "products": [
+  {
+   "displayName": "Amul Unsalted Butter",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "YESNN6C8XJ",
+   "variations": [
+    {
+     "spinId": "KKDI60WZ2V",
+     "skuId": "P5QQN0JUD9",
+     "quantityDescription": "100 g",
+     "displayName": "Amul Unsalted Butter",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 70,
+      "offerPrice": 70,
+      "unitLevelPrice": "70/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "23.2k"
+     },
+     "maxQuantity": 1
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Processed Cheese Slices",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "C30406YCTW",
+   "variations": [
+    {
+     "spinId": "NJ88FJJ3B8",
+     "skuId": "LXSH8H1A1N",
+     "quantityDescription": "100 g x 4",
+     "displayName": "Amul Processed Cheese Slices",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 328,
+      "offerPrice": 328,
+      "unitLevelPrice": "82/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "79.9k"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "3AJO2KAZIH",
+     "skuId": "ZQX7AW255O",
+     "quantityDescription": "100 g x 3",
+     "displayName": "Amul Processed Cheese Slices",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 246,
+      "offerPrice": 246,
+      "unitLevelPrice": "82/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "79.9k"
+     },
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "W0F1HSA8JT",
+     "skuId": "GN2B4H7JUC",
+     "quantityDescription": "100 g x 2",
+     "displayName": "Amul Processed Cheese Slices",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 164,
+      "offerPrice": 164,
+      "unitLevelPrice": "82/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "79.9k"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "PSLTUXPOU9",
+     "skuId": "LIT7KXGDN3",
+     "quantityDescription": "100 g",
+     "displayName": "Amul Processed Cheese Slices",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 82,
+      "offerPrice": 82,
+      "unitLevelPrice": "82/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "79.9k"
+     },
+     "maxQuantity": 17
+    }
+   ]
+  },
+  {
+   "displayName": "Delicious Fat Spread",
+   "brand": "Delicious",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "XDND5ECKUO",
+   "variations": [
+    {
+     "spinId": "AFHWQ087F3",
+     "skuId": "L1V83UXUHT",
+     "quantityDescription": "100 g x 2",
+     "displayName": "Delicious Fat Spread",
+     "brandName": "Delicious",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 50,
+      "unitLevelPrice": "25/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "23.9k"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "N78F4JQKIW",
+     "skuId": "UKDNBP3B9F",
+     "quantityDescription": "100 g",
+     "displayName": "Delicious Fat Spread",
+     "brandName": "Delicious",
+     "price": {
+      "mrp": 25,
+      "offerPrice": 25,
+      "unitLevelPrice": "25/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "23.9k"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "JPDMW37HVG",
+     "skuId": "10USGF8WXY",
+     "quantityDescription": "100 g x 5",
+     "displayName": "Delicious Fat Spread",
+     "brandName": "Delicious",
+     "price": {
+      "mrp": 125,
+      "offerPrice": 125,
+      "unitLevelPrice": "25/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.4",
+      "count": "23.9k"
+     }
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Cheese Cubes",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "2PM9RI6CY0",
+   "variations": [
+    {
+     "spinId": "LS2J20B2NL",
+     "skuId": "NTRW3YSHIX",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Amul Cheese Cubes",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 280,
+      "offerPrice": 280,
+      "unitLevelPrice": "70/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "45.1k"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "C32IEXMFJG",
+     "skuId": "GCS5DFQMF4",
+     "quantityDescription": "200 g",
+     "displayName": "Amul Cheese Cubes",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 140,
+      "offerPrice": 140,
+      "unitLevelPrice": "70/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "45.1k"
+     },
+     "maxQuantity": 6
+    }
+   ]
+  },
+  {
+   "displayName": "President Premium Unsalted Cooking Butter",
+   "brand": "President",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "OAHBJVVGA6",
+   "variations": [
+    {
+     "spinId": "R4B75PNQFJ",
+     "skuId": "092WCI8JTY",
+     "quantityDescription": "100 g",
+     "displayName": "President Premium Unsalted Cooking Butter",
+     "brandName": "President",
+     "price": {
+      "mrp": 80,
+      "offerPrice": 72,
+      "unitLevelPrice": "72/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 6
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Unsalted Butter & Maggi 2-Minute Instant Noodles",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "Y4OHE95ZQM",
+   "variations": [
+    {
+     "spinId": "GQDJSH1GVE",
+     "skuId": "863YS70W70",
+     "quantityDescription": "1 Combo",
+     "displayName": "Amul Unsalted Butter & Maggi 2-Minute Instant Noodles",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 160,
+      "offerPrice": 149
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.7",
+      "count": "249"
+     },
+     "maxQuantity": 1
+    }
+   ]
+  }
+ ],
+ "similarProducts": [
+  {
+   "displayName": "The Health Factory Peanut Butter Chocolate Crunchy (Sweetened)",
+   "brand": "The Health Factory",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "MDJ5SN754J",
+   "variations": [
+    {
+     "spinId": "KRJYEL8PZO",
+     "skuId": "L5VJA94805",
+     "quantityDescription": "200 g",
+     "displayName": "The Health Factory Peanut Butter Chocolate Crunchy (Sweetened)",
+     "brandName": "The Health Factory",
+     "price": {
+      "mrp": 180,
+      "offerPrice": 139,
+      "unitLevelPrice": "69.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 3
+    }
+   ]
+  },
+  {
+   "displayName": "Sunfeast Moms Magic - Rich Butter Biscuits - Cookies",
+   "brand": "Sunfeast",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "XKZWYLR6UC",
+   "variations": [
+    {
+     "spinId": "O83TI9WQXY",
+     "skuId": "3FRCIXL9IK",
+     "quantityDescription": "33 g x 3",
+     "displayName": "Sunfeast Moms Magic - Rich Butter Biscuits - Cookies",
+     "brandName": "Sunfeast",
+     "price": {
+      "mrp": 15,
+      "offerPrice": 15,
+      "unitLevelPrice": "15.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "30.8k"
+     },
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "V5T2TDLUII",
+     "skuId": "AMS14JOY3Z",
+     "quantityDescription": "33 g x 2",
+     "displayName": "Sunfeast Moms Magic - Rich Butter Biscuits - Cookies",
+     "brandName": "Sunfeast",
+     "price": {
+      "mrp": 10,
+      "offerPrice": 10,
+      "unitLevelPrice": "15.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "30.8k"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "JRU780A0Q4",
+     "skuId": "UFLGZSXAUQ",
+     "quantityDescription": "33 g",
+     "displayName": "Sunfeast Moms Magic - Rich Butter Biscuits - Cookies",
+     "brandName": "Sunfeast",
+     "price": {
+      "mrp": 5,
+      "offerPrice": 5,
+      "unitLevelPrice": "15.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "30.8k"
+     },
+     "maxQuantity": 6
+    }
+   ]
+  },
+  {
+   "displayName": "NOICE Chocolate Peanut Butter | 22% Protein (Date Sweetened & No Preservatives)",
+   "brand": "NOICE",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "TEF64H0CFA",
+   "variations": [
+    {
+     "spinId": "NDJJIYJHLK",
+     "skuId": "7RHZGT4AJR",
+     "quantityDescription": "250 g x 2",
+     "displayName": "NOICE Chocolate Peanut Butter | 22% Protein (Date Sweetened & No Preservatives)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 378,
+      "offerPrice": 302,
+      "unitLevelPrice": "60.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "2.3k"
+     },
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "251NDXAGIJ",
+     "skuId": "TFB9YD9NBD",
+     "quantityDescription": "250 g",
+     "displayName": "NOICE Chocolate Peanut Butter | 22% Protein (Date Sweetened & No Preservatives)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 189,
+      "offerPrice": 151,
+      "unitLevelPrice": "60.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "2.3k"
+     },
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "NOICE Crunchy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives)",
+   "brand": "NOICE",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "6XBA49NA3Y",
+   "variations": [
+    {
+     "spinId": "3DMEWH2J95",
+     "skuId": "JJY4BOCODX",
+     "quantityDescription": "250 g x 2",
+     "displayName": "NOICE Crunchy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 250,
+      "offerPrice": 200,
+      "unitLevelPrice": "40/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "2.6k"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "IZZ56RUYTX",
+     "skuId": "L0QZLDL1V7",
+     "quantityDescription": "250 g",
+     "displayName": "NOICE Crunchy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 125,
+      "offerPrice": 100,
+      "unitLevelPrice": "40/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "2.6k"
+     },
+     "maxQuantity": 3
+    }
+   ]
+  },
+  {
+   "displayName": "NOICE Creamy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives)",
+   "brand": "NOICE",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "33A2XWUAYK",
+   "variations": [
+    {
+     "spinId": "SRA5HJJ6IV",
+     "skuId": "6F5LUHJDN7",
+     "quantityDescription": "250 g x 2",
+     "displayName": "NOICE Creamy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 250,
+      "offerPrice": 200,
+      "unitLevelPrice": "40/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "1.1k"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "C2BFF4C8AJ",
+     "skuId": "AMX72IIKSW",
+     "quantityDescription": "250 g",
+     "displayName": "NOICE Creamy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 125,
+      "offerPrice": 100,
+      "unitLevelPrice": "40/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "1.1k"
+     },
+     "maxQuantity": 3
+    }
+   ]
+  },
+  {
+   "displayName": "Modern Kitchens Butter Muruku",
+   "brand": "Modern Kitchens",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "5XMDNDS32P",
+   "variations": [
+    {
+     "spinId": "UMPR4ZGDKD",
+     "skuId": "9Q1SJXX9ND",
+     "quantityDescription": "150 g",
+     "displayName": "Modern Kitchens Butter Muruku",
+     "brandName": "Modern Kitchens",
+     "price": {
+      "mrp": 75,
+      "offerPrice": 48,
+      "unitLevelPrice": "32/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "25.5k"
+     },
+     "maxQuantity": 6
+    }
+   ]
+  },
+  {
+   "displayName": "Modern Kitchens Butter Murukku RBO Oil",
+   "brand": "Modern Kitchens",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "LPQG99RTPP",
+   "variations": [
+    {
+     "spinId": "SBXDZUK5YQ",
+     "skuId": "NHKH8PR3X3",
+     "quantityDescription": "100 g",
+     "displayName": "Modern Kitchens Butter Murukku RBO Oil",
+     "brandName": "Modern Kitchens",
+     "price": {
+      "mrp": 70,
+      "offerPrice": 44,
+      "unitLevelPrice": "44/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "5.7k"
+     },
+     "maxQuantity": 6
+    }
+   ]
+  },
+  {
+   "displayName": "NOICE Rich Butter Cookies (Zero Palm Oil Biscuits)",
+   "brand": "NOICE",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "6UK5YL138Q",
+   "variations": [
+    {
+     "spinId": "FQHMXWMA7Y",
+     "skuId": "IW21FIWWC5",
+     "quantityDescription": "80 g x 4",
+     "displayName": "NOICE Rich Butter Cookies (Zero Palm Oil Biscuits)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 316,
+      "offerPrice": 224,
+      "unitLevelPrice": "70/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "26.8k"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "QWFUUSDFK1",
+     "skuId": "HQ83FBXY2R",
+     "quantityDescription": "80 g x 2",
+     "displayName": "NOICE Rich Butter Cookies (Zero Palm Oil Biscuits)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 158,
+      "offerPrice": 112,
+      "unitLevelPrice": "70/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "26.8k"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "GCQ2UW20W6",
+     "skuId": "VZ6SZVT5W9",
+     "quantityDescription": "80 g",
+     "displayName": "NOICE Rich Butter Cookies (Zero Palm Oil Biscuits)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 79,
+      "offerPrice": 56,
+      "unitLevelPrice": "70/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "26.8k"
+     },
+     "maxQuantity": 6
+    }
+   ]
+  },
+  {
+   "displayName": "Act II Ready to Eat Popcorn Butter Flavour On-the-go Snacks",
+   "brand": "Act II",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "CWE6MS0ZUD",
+   "variations": [
+    {
+     "spinId": "R070XPCAW3",
+     "skuId": "8WV2TI6JO7",
+     "quantityDescription": "47 g x 3",
+     "displayName": "Act II Ready to Eat Popcorn Butter Flavour On-the-go Snacks",
+     "brandName": "Act II",
+     "price": {
+      "mrp": 75,
+      "offerPrice": 72,
+      "unitLevelPrice": "51.1/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "45.8k"
+     },
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "91BM433Y8Y",
+     "skuId": "H31Y27YMUK",
+     "quantityDescription": "47 g x 2",
+     "displayName": "Act II Ready to Eat Popcorn Butter Flavour On-the-go Snacks",
+     "brandName": "Act II",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 48,
+      "unitLevelPrice": "51.1/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "45.8k"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "9XIQDGL6OL",
+     "skuId": "OQCIHV2U5S",
+     "quantityDescription": "47 g",
+     "displayName": "Act II Ready to Eat Popcorn Butter Flavour On-the-go Snacks",
+     "brandName": "Act II",
+     "price": {
+      "mrp": 25,
+      "offerPrice": 24,
+      "unitLevelPrice": "51.1/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "45.8k"
+     },
+     "maxQuantity": 6
+    }
+   ]
+  },
+  {
+   "displayName": "iD Fresh Butter Murukku",
+   "brand": "iD Fresh",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "UDFTXDFIV4",
+   "variations": [
+    {
+     "spinId": "AKVPRJED7T",
+     "skuId": "7UCRULC9T5",
+     "quantityDescription": "120 g",
+     "displayName": "iD Fresh Butter Murukku",
+     "brandName": "iD Fresh",
+     "price": {
+      "mrp": 60,
+      "offerPrice": 45,
+      "unitLevelPrice": "37.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "1.4k"
+     },
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "ACT II Instant Butter Delite Popcorn | 450g Party Pack (3 x 150g) | Buy 2 Get 1 Free | Ready in 3 minutes",
+   "brand": "Act II",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "U3CAKRY24O",
+   "variations": [
+    {
+     "spinId": "87JZB79ZMZ",
+     "skuId": "NANUTUNRCU",
+     "quantityDescription": "450 g",
+     "displayName": "ACT II Instant Butter Delite Popcorn | 450g Party Pack (3 x 150g) | Buy 2 Get 1 Free | Ready in 3 minutes",
+     "brandName": "Act II",
+     "price": {
+      "mrp": 135,
+      "offerPrice": 115,
+      "unitLevelPrice": "25.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "1.2k"
+     },
+     "maxQuantity": 3
+    }
+   ]
+  },
+  {
+   "displayName": "NOICE Butter Murukku (No Palm Oil Namkeen & Snacks)",
+   "brand": "NOICE",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "ACXTN5TXEL",
+   "variations": [
+    {
+     "spinId": "Z0MLS0NWPO",
+     "skuId": "0DU4HCLP10",
+     "quantityDescription": "100 g x 4",
+     "displayName": "NOICE Butter Murukku (No Palm Oil Namkeen & Snacks)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 264,
+      "offerPrice": 220,
+      "unitLevelPrice": "55/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "5k"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "84TM3S2YZ8",
+     "skuId": "DF1S09Y73Q",
+     "quantityDescription": "100 g x 2",
+     "displayName": "NOICE Butter Murukku (No Palm Oil Namkeen & Snacks)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 132,
+      "offerPrice": 110,
+      "unitLevelPrice": "55/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "5k"
+     },
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "AM22WW9O04",
+     "skuId": "XKT64PDMOS",
+     "quantityDescription": "100 g",
+     "displayName": "NOICE Butter Murukku (No Palm Oil Namkeen & Snacks)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 66,
+      "offerPrice": 55,
+      "unitLevelPrice": "55/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "5k"
+     },
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Happy Cultures 10g protein Crunchy Peanut Butter Protein Bar",
+   "brand": "Happy Cultures",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "EJI7I1V80D",
+   "variations": [
+    {
+     "spinId": "UO4SPY0O07",
+     "skuId": "AIBPPTHH1M",
+     "quantityDescription": "50 g",
+     "displayName": "Happy Cultures 10g protein Crunchy Peanut Butter Protein Bar",
+     "brandName": "Happy Cultures",
+     "price": {
+      "mrp": 90,
+      "offerPrice": 49,
+      "unitLevelPrice": "98/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2
+    }
+   ]
+  },
+  {
+   "displayName": "NOICE Rich Butter Cookies (Zero Palm Oil Biscuits)",
+   "brand": "NOICE",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "TBUBM4C9P6",
+   "variations": [
+    {
+     "spinId": "2R5Y4O941R",
+     "skuId": "05K0TDZQZP",
+     "quantityDescription": "200 g x 2",
+     "displayName": "NOICE Rich Butter Cookies (Zero Palm Oil Biscuits)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 320,
+      "offerPrice": 274,
+      "unitLevelPrice": "68.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "805"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "ZGLMR7701H",
+     "skuId": "UFNM7V4MHB",
+     "quantityDescription": "200 g",
+     "displayName": "NOICE Rich Butter Cookies (Zero Palm Oil Biscuits)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 160,
+      "offerPrice": 137,
+      "unitLevelPrice": "68.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "805"
+     },
+     "maxQuantity": 6
+    }
+   ]
+  },
+  {
+   "displayName": "Rush 25m Food Wrapping Butter Paper Roll with Blade and Sealing Sticker",
+   "brand": "Rush",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "WN2YKBEB4U",
+   "variations": [
+    {
+     "spinId": "LPFI0SC77H",
+     "skuId": "1QII19L8UJ",
+     "quantityDescription": "1 Pack",
+     "displayName": "Rush 25m Food Wrapping Butter Paper Roll with Blade and Sealing Sticker",
+     "brandName": "Rush",
+     "price": {
+      "mrp": 500,
+      "offerPrice": 144
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "1.6k"
+     },
+     "maxQuantity": 6
+    }
+   ]
+  },
+  {
+   "displayName": "MyFitness 26g Protein Chocolate Peanut Butter Crunchy | Crunchy Peanut Butter Spread with Premium Roasted Peanuts",
+   "brand": "MyFitness",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "9956KXSZ5G",
+   "variations": [
+    {
+     "spinId": "XR7CFMFKVD",
+     "skuId": "GXLL1XORIC",
+     "quantityDescription": "210 g x 2",
+     "displayName": "MyFitness 26g Protein Chocolate Peanut Butter Crunchy | Crunchy Peanut Butter Spread with Premium Roasted Peanuts",
+     "brandName": "MyFitness",
+     "price": {
+      "mrp": 318,
+      "offerPrice": 278,
+      "unitLevelPrice": "66.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "8k"
+     },
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "RJ52SPFPO0",
+     "skuId": "74Z57UHX5S",
+     "quantityDescription": "210 g",
+     "displayName": "MyFitness 26g Protein Chocolate Peanut Butter Crunchy | Crunchy Peanut Butter Spread with Premium Roasted Peanuts",
+     "brandName": "MyFitness",
+     "price": {
+      "mrp": 159,
+      "offerPrice": 139,
+      "unitLevelPrice": "66.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "8k"
+     },
+     "maxQuantity": 4
+    }
+   ]
+  },
+  {
+   "displayName": "Peanut Butter Choco Dual Fills Biscuit by Sunfeast Dark Fantasy",
+   "brand": "Sunfeast Dark Fantasy",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "0QLUSF1GGO",
+   "variations": [
+    {
+     "spinId": "XN0OML9RYB",
+     "skuId": "VGKNY6JB1U",
+     "quantityDescription": "69 g",
+     "displayName": "Peanut Butter Choco Dual Fills Biscuit by Sunfeast Dark Fantasy",
+     "brandName": "Sunfeast Dark Fantasy",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 47,
+      "unitLevelPrice": "68.1/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "1.6k"
+     },
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "CNP830QPM1",
+     "skuId": "Q218ZRXL1D",
+     "quantityDescription": "69 g x 3",
+     "displayName": "Peanut Butter Choco Dual Fills Biscuit by Sunfeast Dark Fantasy",
+     "brandName": "Sunfeast Dark Fantasy",
+     "price": {
+      "mrp": 150,
+      "offerPrice": 141,
+      "unitLevelPrice": "68.1/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.4",
+      "count": "1.6k"
+     }
+    }
+   ]
+  },
+  {
+   "displayName": "Milky Mist Creamy Butter Scotch",
+   "brand": "Milky Mist",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "7L3S35KZ9D",
+   "variations": [
+    {
+     "spinId": "NPMHB978RW",
+     "skuId": "B0Y4FVDTWD",
+     "quantityDescription": "1 ltr",
+     "displayName": "Milky Mist Creamy Butter Scotch",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 340,
+      "offerPrice": 255,
+      "unitLevelPrice": "25.5/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "3.8k"
+     },
+     "maxQuantity": 3
+    }
+   ]
+  },
+  {
+   "displayName": "Pintola Dark Chocolate Peanut Butter Crunchy Protein & Dietary Fiber, Gluten Free",
+   "brand": "Pintola",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "Y2L48WOM1E",
+   "variations": [
+    {
+     "spinId": "SZD6LI7WLJ",
+     "skuId": "W85VL4BCZN",
+     "quantityDescription": "350 g",
+     "displayName": "Pintola Dark Chocolate Peanut Butter Crunchy Protein & Dietary Fiber, Gluten Free",
+     "brandName": "Pintola",
+     "price": {
+      "mrp": 180,
+      "offerPrice": 160,
+      "unitLevelPrice": "45.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "8.8k"
+     },
+     "maxQuantity": 9
+    }
+   ]
+  },
+  {
+   "displayName": "Nat Habit Cold Processed Butter Soap Combo",
+   "brand": "Nat Habit",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "P9UPLHUBDX",
+   "variations": [
+    {
+     "spinId": "QNYRVFCLZS",
+     "skuId": "MHP5PJJR0I",
+     "quantityDescription": "250 g",
+     "displayName": "Nat Habit Cold Processed Butter Soap Combo",
+     "brandName": "Nat Habit",
+     "price": {
+      "mrp": 386,
+      "offerPrice": 270,
+      "unitLevelPrice": "108/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 3
+    }
+   ]
+  }
+ ]
+}

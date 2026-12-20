@@ -55,3 +55,12 @@ def test_unit_mismatch_is_none():
 
 def test_unknown_pack_is_none():
     assert packs_needed(None, 500, "g") is None
+
+
+def test_grams_and_millilitres_are_interchangeable_for_cooking():
+    assert packs_needed(Pack("g", 100, 1), 150, "ml") == 2
+    assert packs_needed(Pack("ml", 250, 1), 100, "g") == 1
+
+
+def test_pieces_and_weight_still_differ():
+    assert packs_needed(Pack("pcs", 6, 1), 300, "g") is None

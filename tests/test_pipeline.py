@@ -32,8 +32,8 @@ async def test_unknown_product_goes_to_missing():
 async def test_recipe_book_dish_without_groq():
     r = await plan_cart("masala omelette for 2", FakeInstamart())
     assert r.request.source == "recipe_book"
-    # no recorded fixture for eggs/onion... -> everything missing, but no crash
-    assert r.proposal.lines == [] and r.proposal.missing
+    assert r.proposal is not None   # recorded staples (eggs, onion, tomato...) give real lines
+    assert {l.ingredient.name for l in r.proposal.lines} >= {"eggs", "onion"}
 
 
 async def test_rate_limit_stops_and_reports():
@@ -69,3 +69,9 @@ async def test_unsearched_items_are_not_called_missing():
     assert [l.ingredient.name for l in r.proposal.lines] == ["banana"]
     assert r.proposal.missing == []
     assert any("not checked" in n and "apple" in n for n in r.notes)
+
+
+async def test_duplicate_ingredients_are_merged():
+    r = await plan_cart("x", FakeInstamart(), typed="banana 4 pcs\nbanana 4 pcs")
+    (line,) = r.proposal.lines
+    assert line.ingredient.qty == 8 and line.packs == 1   # one 7 pieces x 2 pack covers 8

@@ -20,10 +20,14 @@ from recipe_cart.schemas import Ingredient, ProductOption
 
 _RULES = Path(__file__).resolve().parent.parent / "config" / "match.yaml"
 _WORD = re.compile(r"[a-z]+")
+_PARENS = re.compile(r"\(([^)]*)\)")
+# One spelling for words Instamart and LLMs spell differently.
+_SPELL = {"chili": "chilli", "chilies": "chillies", "chilis": "chillies", "chilly": "chilli",
+          "chillis": "chillies", "dhania": "dhaniya", "yoghurt": "yogurt"}
 
 
 def _tokens(text: str) -> list[str]:
-    return _WORD.findall(text.lower())
+    return [_SPELL.get(t, t) for t in _WORD.findall(text.lower())]
 
 
 def _word_in(word: str, tokens: list[str]) -> bool:
@@ -36,9 +40,14 @@ def _word_in(word: str, tokens: list[str]) -> bool:
     return any(t in forms for t in tokens)
 
 
+def _wanted(words: str, ignore: frozenset[str]) -> list[str]:
+    all_words = _tokens(words)
+    return [w for w in all_words if w not in ignore] or all_words   # "cloves" alone still means cloves
+
+
 def name_matches(words: str, name: str, ignore: frozenset[str] = frozenset()) -> bool:
     """Every (non-ignored) word of `words` appears in `name`, singular or plural."""
-    wanted = [w for w in _tokens(words) if w not in ignore]
+    wanted = _wanted(words, ignore)
     tokens = _tokens(name)
     return bool(wanted) and all(_word_in(w, tokens) for w in wanted)
 
@@ -55,16 +64,37 @@ class MatchRules:
         return cls(tuple(raw.get("exclude", [])), dict(raw.get("aliases", {})),
                    frozenset(raw.get("ignore_words", [])))
 
-    def excluded(self, ing: Ingredient, name: str) -> bool:
-        asked = " " + " ".join(_tokens(f"{ing.name} {ing.search}")) + " "
+    def excluded(self, term: str, name: str) -> bool:
+        """name has an excluded word/phrase that the matched term didn't ask for."""
+        asked = _wanted(term, self.ignore_words)
         have = " " + " ".join(_tokens(name)) + " "
-        return any(f" {w} " in have and f" {w} " not in asked for w in self.exclude)
+        for phrase in self.exclude:
+            words = _tokens(phrase)
+            if f" {' '.join(words)} " in have and not all(_word_in(w, asked) for w in words):
+                return True
+        return False
+
+    def own_terms(self, ing: Ingredient) -> list[str]:
+        """The ingredient's name (and any name in brackets). The search word counts only when it
+        adds a word the name doesn't have ("spinach" searched as "palak"); otherwise the name is
+        the more specific of the two ("fresh coriander leaves" vs "coriander")."""
+        core = _PARENS.sub(" ", ing.name)
+        terms = [core] + [m for m in _PARENS.findall(ing.name) if m.strip()]
+        name_words = set(_tokens(ing.name))
+        if not set(_tokens(_PARENS.sub(" ", ing.search))) <= name_words:
+            terms.append(_PARENS.sub(" ", ing.search))
+        return [" ".join(_tokens(t)) for t in terms if _tokens(t)]
 
     def alias_terms(self, ing: Ingredient) -> list[str]:
         out = []
-        for key, alts in self.aliases.items():
-            if key in _tokens(ing.name) or key in _tokens(ing.search):
-                out += [ing.name.replace(key, a) for a in alts]
+        for term in self.own_terms(ing):
+            padded = f" {term} "
+            for key, alts in self.aliases.items():
+                k = " ".join(_tokens(key))
+                for form in (k, k + "s", k + "es"):
+                    if f" {form} " in padded:
+                        out += [padded.replace(f" {form} ", f" {' '.join(_tokens(a))} ").strip() for a in alts]
+                        break
         return out
 
 
@@ -118,18 +148,22 @@ def _sort_key(ing: Ingredient, o: ProductOption, alias_only: bool):
             cost, unit_price, -(o.rating or 0))
 
 
+def _match(terms: list[str], o: ProductOption, rules: MatchRules) -> bool:
+    return any(name_matches(t, o.name, rules.ignore_words) and not rules.excluded(t, o.name) for t in terms)
+
+
 def rank(ing: Ingredient, options: list[ProductOption], rules: MatchRules) -> list[ProductOption]:
-    own = [ing.search, ing.name]
+    own = rules.own_terms(ing)
     aliases = rules.alias_terms(ing)
     scored = []
     for o in options:
-        if not o.in_stock or rules.excluded(ing, o.name):
-            continue
+        if not o.in_stock or "combo" in o.pack_text.lower():
+            continue  # a combo bundles other vegetables
         if ing.unit == "pcs" and o.pack is not None and o.pack.unit == "ml":
             continue  # counted things (apples, eggs) are never sold by volume: that's a drink
-        if any(name_matches(t, o.name, rules.ignore_words) for t in own):
+        if _match(own, o, rules):
             scored.append((_sort_key(ing, o, False), o))
-        elif any(name_matches(t, o.name, rules.ignore_words) for t in aliases):
+        elif _match(aliases, o, rules):
             scored.append((_sort_key(ing, o, True), o))
     scored.sort(key=lambda s: s[0])
     return [o for _, o in scored]
