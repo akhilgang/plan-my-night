@@ -8,35 +8,60 @@ from typing import Callable
 
 import streamlit as st
 
+from app.art import EMBLEM, HERO, STEPS, category, category_color, ingredient_svg, spend_split
 from recipe_cart.cart import _fmt
 
 EXAMPLES = ["Paneer butter masala for 4, under ₹600", "Dal tadka for 2", "Egg fried rice for 2"]
 _CSS = (Path(__file__).parent / "style.css").read_text()
 _SOURCE = {"groq": "Ingredients suggested by Groq", "recipe_book": "From the recipe book",
            "typed": "Your list"}
-_ICONS = [("paneer", "🧀"), ("cheese", "🧀"), ("egg", "🥚"), ("milk", "🥛"), ("curd", "🥛"),
-          ("yogurt", "🥛"), ("cream", "🥛"), ("butter", "🧈"), ("ghee", "🧈"), ("tomato", "🍅"),
-          ("onion", "🧅"), ("garlic", "🧄"), ("ginger", "🫚"), ("chicken", "🍗"), ("rice", "🍚"),
-          ("dal", "🫘"), ("rajma", "🫘"), ("chana", "🫘"), ("banana", "🍌"), ("apple", "🍎"),
-          ("potato", "🥔"), ("carrot", "🥕"), ("chilli", "🌶️"), ("capsicum", "🫑"), ("bread", "🍞"),
-          ("pav", "🍞"), ("atta", "🌾"), ("lemon", "🍋"), ("spinach", "🥬"), ("coriander", "🌿"),
-          ("mint", "🌿"), ("peas", "🫛"), ("pasta", "🍝"), ("cashew", "🥜"), ("peanut", "🥜")]
-
-
-def _icon(name: str) -> str:
-    return next((i for k, i in _ICONS if k in name), "🛒")
+_STEP_TEXT = [("Name a dish", "Type what you're cooking, or tap an example. Add “under ₹500” for a budget."),
+              ("We list the ingredients", "Groq or the recipe book suggests what to buy; salt and spices you "
+               "probably have are left out."),
+              ("Instamart prices it", "Real products and pack sizes, counted to cover each item and kept under "
+               "your budget.")]
 
 
 def _hero(demo: bool) -> None:
     st.markdown(
-        '<div class="rc-hero"><div class="rc-emblem" aria-hidden="true">🥘</div><h1>Recipe Cart</h1>'
+        f'<div class="rc-hero"><div class="rc-emblem">{EMBLEM}</div><div class="rc-hero-art">{HERO}</div>'
+        "<h1>Recipe Cart</h1>"
         "<p>Tell it what you're cooking; get a priced Instamart cart. Nothing is ordered without you.</p>"
-        '<div class="rc-steps"><span>1 · dish</span><span>2 · ingredients</span>'
-        "<span>3 · Instamart prices</span><span>4 · your cart</span></div></div>",
+        "</div>",
         unsafe_allow_html=True)
     if demo:
-        st.markdown('<div class="rc-demo">Demo data: recorded Instamart results for banana, apple, '
-                    "yogurt and dark chocolate. Other items show as not found.</div>", unsafe_allow_html=True)
+        st.markdown('<div class="rc-demo">Demo data: recorded Instamart searches for 14 everyday '
+                    "items (onion, tomato, eggs, curd, butter, banana…). Other items show as not found.</div>", unsafe_allow_html=True)
+
+
+def _how_it_works() -> str:
+    cards = "".join(f'<div class="rc-step"><div class="rc-step-art">{art}</div><div class="rc-step-n">{i}</div>'
+                    f"<h4>{escape(t)}</h4><p>{escape(d)}</p></div>"
+                    for i, (art, (t, d)) in enumerate(zip(STEPS, _STEP_TEXT), 1))
+    return f'<div class="rc-label rc-how">How it works</div><div class="rc-steps-grid">{cards}</div>'
+
+
+def _spend(p) -> str:
+    """One whole split into categories: a tall segmented bar plus a legend that carries every amount."""
+    rows = spend_split([(l.ingredient.name, l.line_total) for l in p.lines])
+    if len(rows) < 2:
+        return ""
+    blocks, legend = "", ""
+    for r in rows:
+        pct = round(100 * r.share)
+        tip = f"{r.name}: ₹{_fmt(r.amount)} ({pct}%)"
+        ink = "#FFFFFF" if r.color == "#257de0" else "#191919"
+        inside = f"{pct}%" if r.share >= 0.12 else ""
+        blocks += (f'<div class="rc-seg-b" style="flex:{r.amount:.2f};background:{r.color};color:{ink}" '
+                   f'title="{escape(tip)}">{inside}</div>')
+        extra = "" if inside else f" <span>{pct}%</span>"
+        legend += (f'<li><i style="background:{r.color}"></i>{escape(r.name)} '
+                   f"<b>₹{_fmt(r.amount)}</b>{extra}</li>")
+    label = "Where the money goes: " + ", ".join(
+        f"{r.name} ₹{_fmt(r.amount)} ({round(100 * r.share)}%)" for r in rows)
+    return (f'<div class="rc-spend" role="img" aria-label="{escape(label)}">'
+            f'<div class="rc-spend-h">Where the money goes</div><div class="rc-seg">{blocks}</div>'
+            f'<ul class="rc-legend">{legend}</ul></div>')
 
 
 def _pick_example(text: str) -> None:
@@ -69,8 +94,10 @@ def _line(l) -> str:
         "".join(f'<span class="rc-badge info">↓ {escape(f)}</span>' if f.startswith("switched")
                 else f'<span class="rc-badge flag">⚠ {escape(f)}</span>' for f in l.flags)
     each = f"<small>₹{_fmt(l.product.price)} each</small>" if l.packs > 1 else ""
-    return (f'<div class="rc-line"><div class="rc-icon" aria-hidden="true">{_icon(l.ingredient.name)}</div>'
-            f'<div><div class="rc-ing">{escape(l.ingredient.name)}</div>'
+    name = l.ingredient.name
+    return (f'<div class="rc-line"><div class="rc-icon">{ingredient_svg(name)}</div>'
+            f'<div><div class="rc-ing"><i style="background:{category_color(name)}" title="{escape(category(name))}">'
+            f'</i>{escape(name)}</div>'
             f'<div class="rc-prod">{escape(l.product.name)}</div>'
             f'<div class="rc-pack">{escape(l.product.pack_text)} × {l.packs}</div>{badges}</div>'
             f'<div class="rc-price">₹{_fmt(l.line_total)}{each}</div></div>')
@@ -89,7 +116,7 @@ def _cart(r) -> None:
         f'<div class="rc-dish"><h2>{escape(r.request.dish.capitalize())}</h2>'
         f'<span class="rc-pill">serves {r.request.servings} · {_SOURCE[r.request.source]}</span></div>'
         '<div class="rc-sub">Quantities are suggestions; pack sizes and prices are Instamart\'s.</div>'
-        + _tiles(p), unsafe_allow_html=True)
+        + _tiles(p) + _spend(p), unsafe_allow_html=True)
     for f in p.flags:
         st.warning(f)
     body = "".join(_line(l) for l in p.lines) or '<div class="rc-empty">No products found.</div>'
@@ -118,7 +145,7 @@ def render_page(run: Callable, demo: bool = False) -> None:
 
     clicked = st.button("Build my cart", key="go", type="primary")
     if not (clicked or st.session_state.pop("run_now", False)):
-        st.markdown('<div class="rc-foot">Read-only: Recipe Cart searches Instamart and never adds '
+        st.markdown(_how_it_works() + '<div class="rc-foot">Read-only: Recipe Cart searches Instamart and never adds '
                     "to your cart or places an order. Powered by Instamart.</div>", unsafe_allow_html=True)
         return
     if not (text or "").strip() and not typed:

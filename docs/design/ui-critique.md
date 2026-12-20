@@ -39,3 +39,32 @@ Biggest opportunity: the hero and demo notice take ~40% of the first screen, pus
 3. **Darken muted text** for small labels.
 
 Applied in the same commit as this note.
+
+---
+
+## Design Critique, round 2: graphics (live screenshots, Dec 20)
+
+### Overall Impression
+The page works and reads clearly, but it has no imagery: emoji stand in for icons, so the page looks like a form until a cart appears, and nothing shows the cart as a whole.
+
+### Usability
+| Finding | Severity | Recommendation |
+|---|---|---|
+| First screen is only a form; nothing explains what happens | 🟡 Moderate | Three illustrated "how it works" cards, shown only before the first run |
+| No overview of where the money goes | 🟡 Moderate | One tall segmented bar by grocery category, with a legend that carries every amount |
+| Hero step pills duplicate the new cards | 🟢 Minor | Remove the pills |
+
+### Consistency
+| Element | Issue | Recommendation |
+|---|---|---|
+| Ingredient icons | Emoji render differently per platform; some missing (🫚, 🫛 on older Android) | One flat SVG set drawn in the page palette |
+| Emblem | Emoji pot | SVG pot in the brand green |
+
+### Accessibility
+- Spend bar colours: reference palette slots 1–5, validated (CVD ΔE ≥ 11.8, normal-vision ΔE ≥ 20.5). Four slots are under 3:1 on white, so every amount is in the legend as text, the bar has an `aria-label`, and each block has a tooltip.
+- Illustrations are decorative (`aria-hidden`); the ingredient name is always printed next to them.
+
+### Priority Recommendations (applied)
+1. **SVG illustration set + hero basket** (`app/art.py`).
+2. **"Where the money goes" bar**, with a category square on each line to link the two.
+3. **Illustrated empty state**; pills removed; demo banner updated to the 14 recorded staples.

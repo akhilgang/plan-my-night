@@ -128,21 +128,25 @@ Swiggy's limit applies to the whole account, across all four servers. After Plan
 
 ## The app
 
-![Recipe Cart: tight budget, cheaper swap flagged](../img/ui_flow2_demo.png)
+![Recipe Cart's first screen: hero illustration and three "how it works" cards](../img/ui_home_demo.png)
 
 A Streamlit page:
-- a compact header and three one-tap example dishes;
+- a header with a hand-drawn grocery bag, and three one-tap example dishes;
+- before the first search, three illustrated "how it works" cards; they give way to the cart once there is one;
 - total, product count and budget tiles, with a budget bar;
-- one card per product, with badges: amber for information such as a swap, red for something to check;
+- **"Where the money goes"**: one bar split by category (vegetables & fruit, dairy, grains & dal, eggs & meat, pantry), with every amount in the legend;
+- one card per product, each with a small illustration of the ingredient and a coloured square linking it to its category in the bar. Badges are amber for information such as a swap, red for something to check;
 - chips for items not found and pantry items skipped;
 - a footer with the call count and *"Nothing is added to your Swiggy cart."*
 
-I ran a design-critique pass on the first version. The hero was pushing the cart below the fold, and a correct cart looked broken because every flag was red. Both are fixed.
+All the art is about 25 flat SVG drawings in one Python file (`app/art.py`): onion, tomato, paneer, a bowl of curd, a sack of rice, a jar for anything ground or pasted, and so on. Each ingredient name maps to a drawing with a small set of rules. The product type wins over what's in its name, so "ginger garlic paste" gets the jar, not a ginger root. There are no image licences and no extra hosts to load from, and every icon looks the same on every phone, which emoji don't.
+
+I ran two design-critique passes. The first found that the hero pushed the cart below the fold, and that a correct cart looked broken because every flag was red. The second found that the page had no real imagery, relying on emoji that render differently on each phone, and nothing visual about the cart as a whole. Both rounds are fixed. The spend bar uses a colour palette that was checked with a colour-blindness validator, and because some of its colours are light, every amount is also printed as text.
 
 ## Testing
 
-- **165 unit and integration tests**, all on recorded data. They cover pack parsing, matching, the budget steps, the dish step with a fake Groq, the caller (address injection, 429 stop, write tools refused), the pipeline with a fake Instamart, and the page through Streamlit's AppTest.
-- **2 end-to-end UI flows** in Chromium against the real app: a typed list becomes a priced cart, and a tight budget forces a flagged swap. They check what a person would see, and save the screenshots in this post.
+- **217 unit and integration tests**, all on recorded data. They cover pack parsing, matching, the budget steps, the dish step with a fake Groq, the caller (address injection, 429 stop, write tools refused), the pipeline with a fake Instamart, and the page through Streamlit's AppTest.
+- **3 end-to-end UI checks** in Chromium against the real app: the first screen shows its illustrated steps, a typed list becomes a priced cart, and a tight budget forces a flagged swap. They check what a person would see, and save the screenshots in this post.
 
 ## Live results
 

@@ -70,3 +70,20 @@ def test_unknown_dish_shows_message():
 def test_demo_banner():
     assert "demo data" in html(app(demo=True)).lower()
     assert "demo data" not in html(app()).lower()
+
+
+def test_first_screen_explains_the_app_with_pictures():
+    md = html(app())
+    assert "How it works" in md and md.count("<svg") >= 4   # emblem, hero, 3 steps
+
+
+def test_cart_shows_where_the_money_goes():
+    at = app()
+    at.toggle(key="own_list").set_value(True).run()
+    at.text_area(key="items").input("banana 6 pcs\nyogurt 500 g")
+    at.button(key="go").click().run()
+    md = html(at)
+    assert "Where the money goes" in md
+    assert "Vegetables &amp; fruit" in md and "Dairy" in md
+    assert "How it works" not in md                        # steps give way to the cart
+    assert 'class="rc-icon"' in md and "<svg" in md.split('class="rc-icon"')[1][:200]

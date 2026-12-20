@@ -17,10 +17,6 @@ header[data-testid="stHeader"] { background: transparent; }
 }
 .rc-hero h1 { color: #fff; font-size: 1.7rem; margin: 0 0 2px; padding: 0; position: relative; z-index: 1; }
 .rc-hero p { margin: 0; opacity: .92; font-size: .96rem; position: relative; z-index: 1; max-width: 520px; }
-.rc-hero .rc-steps { display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap; position: relative; z-index: 1; }
-.rc-hero .rc-steps span {
-  background: rgba(255,255,255,.14); border-radius: 999px; padding: 4px 12px; font-size: .82rem;
-}
 
 .rc-label { font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted);
   margin: 6px 0 4px; font-weight: 600; }
@@ -83,4 +79,44 @@ div.stButton > button[kind="primary"]:hover { background: var(--green-dark); col
   .rc-tiles { grid-template-columns: 1fr 1fr; }
   .rc-hero h1 { font-size: 1.45rem; }
   .rc-hero { padding-left: 84px; }
+}
+
+/* --- graphics --- */
+.rc-emblem { font-size: 0; }
+.rc-hero { min-height: 150px; padding-right: 210px; display: flex; flex-direction: column; justify-content: center; }
+.rc-hero-art { position: absolute; right: 14px; bottom: -4px; z-index: 0; }
+.rc-hero::after { content: ""; position: absolute; right: -60px; top: -70px; width: 260px; height: 260px;
+  border-radius: 50%; background: radial-gradient(circle, rgba(242,163,58,.28), rgba(242,163,58,0) 70%); }
+.rc-icon { background: #FFF7EA; }
+.rc-ing i { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 6px;
+  vertical-align: 1px; }
+
+.rc-how { margin-top: 26px; }
+.rc-steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.rc-step { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px 16px;
+  position: relative; }
+.rc-step-art { display: grid; place-items: center; height: 96px; margin-bottom: 6px;
+  background: linear-gradient(180deg, #FFF8EC, #FFFFFF); border-radius: 12px; }
+.rc-step-n { position: absolute; top: 12px; left: 14px; width: 24px; height: 24px; border-radius: 50%;
+  background: var(--green); color: #fff; font-size: .8rem; font-weight: 700; display: grid; place-items: center; }
+.rc-step h4 { margin: 4px 0 2px; padding: 0; font-size: 1rem; }
+.rc-step p { margin: 0; color: var(--muted); font-size: .86rem; line-height: 1.4; }
+
+.rc-spend { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px;
+  margin: 0 0 14px; }
+.rc-spend-h { font-size: .75rem; color: var(--muted); text-transform: uppercase; letter-spacing: .05em;
+  margin-bottom: 8px; }
+.rc-seg { display: flex; gap: 2px; height: 28px; }
+.rc-seg-b { border-radius: 4px; font-size: .78rem; font-weight: 600; line-height: 28px; padding-left: 8px;
+  overflow: hidden; white-space: nowrap; min-width: 4px; }
+.rc-legend { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 10px 0 0; padding: 0; }
+.rc-legend li { font-size: .85rem; color: var(--ink); margin: 0; }
+.rc-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px;
+  vertical-align: -1px; }
+.rc-legend b { font-weight: 600; } .rc-legend span { color: var(--muted); }
+
+@media (max-width: 640px) {
+  .rc-hero { padding-right: 22px; }
+  .rc-hero-art { opacity: .25; right: -30px; }
+  .rc-steps-grid { grid-template-columns: 1fr; }
 }

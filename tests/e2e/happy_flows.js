@@ -100,6 +100,17 @@ async function flow2(browser) {
   await page.close();
 }
 
+async function home(browser) {
+  console.log('\nFirst screen: what the app does, before any search');
+  const page = await browser.newPage({ viewport: { width: 900, height: 1000 }, deviceScaleFactor: 2 });
+  await page.goto(`http://localhost:${PORT}/`);
+  await page.waitForSelector('.rc-steps-grid');
+  check(await page.locator('.rc-step').count() === 3, 'three "how it works" cards');
+  check(await page.locator('.rc-hero-art svg').count() === 1, 'hero illustration drawn');
+  await shot(page, 'ui_home');
+  await page.close();
+}
+
 (async () => {
   const env = { ...process.env, RECIPE_CART_REPLAY: process.env.LIVE ? '0' : '1' };
   const app = spawn('uv', ['run', 'streamlit', 'run', 'app/streamlit_app.py', '--server.headless', 'true',
@@ -108,9 +119,10 @@ async function flow2(browser) {
   try {
     await waitForServer();
     browser = await chromium.launch();
+    await home(browser);
     await flow1(browser);
     await flow2(browser);
-    console.log('\nboth flows passed');
+    console.log('\nall flows passed');
   } catch (e) {
     console.error(String(e)); process.exitCode = 1;
   } finally {
