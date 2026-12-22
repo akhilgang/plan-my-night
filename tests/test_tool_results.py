@@ -3,7 +3,7 @@ from types import SimpleNamespace as NS
 
 import pytest
 
-from core.tool_results import ToolError, read_tool_data
+from recipe_cart.swiggy.results import ToolError, read_tool_data
 
 
 def res(structured=None, text=None, is_error=False, meta=None):

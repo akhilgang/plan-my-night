@@ -1,0 +1,1141 @@
+{
+ "query": "butter",
+ "products": [
+  {
+   "displayName": "Amul Unsalted Butter",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "YESNN6C8XJ",
+   "variations": [
+    {
+     "spinId": "KKDI60WZ2V",
+     "skuId": "P5QQN0JUD9",
+     "quantityDescription": "100 g",
+     "displayName": "Amul Unsalted Butter",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 70,
+      "offerPrice": 70,
+      "unitLevelPrice": "70/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "23.2k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/17/6ac5c1b4-5cd3-4cb5-a3f1-6c5234772c9a_2831_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Processed Cheese Slices",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "C30406YCTW",
+   "variations": [
+    {
+     "spinId": "NJ88FJJ3B8",
+     "skuId": "LXSH8H1A1N",
+     "quantityDescription": "100 g x 4",
+     "displayName": "Amul Processed Cheese Slices",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 328,
+      "offerPrice": 328,
+      "unitLevelPrice": "82/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "79.9k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/0df385da-706d-4c59-af5b-4502556156c6_PSLTUXPOU9_MN_16122025.png"
+    },
+    {
+     "spinId": "3AJO2KAZIH",
+     "skuId": "ZQX7AW255O",
+     "quantityDescription": "100 g x 3",
+     "displayName": "Amul Processed Cheese Slices",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 246,
+      "offerPrice": 246,
+      "unitLevelPrice": "82/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "79.9k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/0df385da-706d-4c59-af5b-4502556156c6_PSLTUXPOU9_MN_16122025.png"
+    },
+    {
+     "spinId": "W0F1HSA8JT",
+     "skuId": "GN2B4H7JUC",
+     "quantityDescription": "100 g x 2",
+     "displayName": "Amul Processed Cheese Slices",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 164,
+      "offerPrice": 164,
+      "unitLevelPrice": "82/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "79.9k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/0df385da-706d-4c59-af5b-4502556156c6_PSLTUXPOU9_MN_16122025.png"
+    },
+    {
+     "spinId": "PSLTUXPOU9",
+     "skuId": "LIT7KXGDN3",
+     "quantityDescription": "100 g",
+     "displayName": "Amul Processed Cheese Slices",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 82,
+      "offerPrice": 82,
+      "unitLevelPrice": "82/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "79.9k"
+     },
+     "maxQuantity": 17,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/0df385da-706d-4c59-af5b-4502556156c6_PSLTUXPOU9_MN_16122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Delicious Fat Spread",
+   "brand": "Delicious",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "XDND5ECKUO",
+   "variations": [
+    {
+     "spinId": "AFHWQ087F3",
+     "skuId": "L1V83UXUHT",
+     "quantityDescription": "100 g x 2",
+     "displayName": "Delicious Fat Spread",
+     "brandName": "Delicious",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 50,
+      "unitLevelPrice": "25/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "23.9k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/251a88fd-ae14-45d3-aa3b-861a87b009a4_SNYQWRPHJ1_MN_16122025.png"
+    },
+    {
+     "spinId": "N78F4JQKIW",
+     "skuId": "UKDNBP3B9F",
+     "quantityDescription": "100 g",
+     "displayName": "Delicious Fat Spread",
+     "brandName": "Delicious",
+     "price": {
+      "mrp": 25,
+      "offerPrice": 25,
+      "unitLevelPrice": "25/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "23.9k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/251a88fd-ae14-45d3-aa3b-861a87b009a4_SNYQWRPHJ1_MN_16122025.png"
+    },
+    {
+     "spinId": "JPDMW37HVG",
+     "skuId": "10USGF8WXY",
+     "quantityDescription": "100 g x 5",
+     "displayName": "Delicious Fat Spread",
+     "brandName": "Delicious",
+     "price": {
+      "mrp": 125,
+      "offerPrice": 125,
+      "unitLevelPrice": "25/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.4",
+      "count": "23.9k"
+     },
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/251a88fd-ae14-45d3-aa3b-861a87b009a4_SNYQWRPHJ1_MN_16122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Cheese Cubes",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "2PM9RI6CY0",
+   "variations": [
+    {
+     "spinId": "LS2J20B2NL",
+     "skuId": "NTRW3YSHIX",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Amul Cheese Cubes",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 280,
+      "offerPrice": 280,
+      "unitLevelPrice": "70/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "45.1k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/14c19e85-e2d2-4490-8c1e-a7c10316a05a_C32IEXMFJG_MN_16122025.png"
+    },
+    {
+     "spinId": "C32IEXMFJG",
+     "skuId": "GCS5DFQMF4",
+     "quantityDescription": "200 g",
+     "displayName": "Amul Cheese Cubes",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 140,
+      "offerPrice": 140,
+      "unitLevelPrice": "70/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "45.1k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/14c19e85-e2d2-4490-8c1e-a7c10316a05a_C32IEXMFJG_MN_16122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "President Premium Unsalted Cooking Butter",
+   "brand": "President",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "OAHBJVVGA6",
+   "variations": [
+    {
+     "spinId": "R4B75PNQFJ",
+     "skuId": "092WCI8JTY",
+     "quantityDescription": "100 g",
+     "displayName": "President Premium Unsalted Cooking Butter",
+     "brandName": "President",
+     "price": {
+      "mrp": 80,
+      "offerPrice": 72,
+      "unitLevelPrice": "72/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/8497679b-8e4c-4fd4-a910-de438fd48459_R4B75PNQFJ_MN_17122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Unsalted Butter & Maggi 2-Minute Instant Noodles",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "Y4OHE95ZQM",
+   "variations": [
+    {
+     "spinId": "GQDJSH1GVE",
+     "skuId": "863YS70W70",
+     "quantityDescription": "1 Combo",
+     "displayName": "Amul Unsalted Butter & Maggi 2-Minute Instant Noodles",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 160,
+      "offerPrice": 149
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.7",
+      "count": "249"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/6/3/a03caddd-c23a-4a3f-93c9-5c5bd324ab2a_327029.png"
+    }
+   ]
+  }
+ ],
+ "similarProducts": [
+  {
+   "displayName": "The Health Factory Peanut Butter Chocolate Crunchy (Sweetened)",
+   "brand": "The Health Factory",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "MDJ5SN754J",
+   "variations": [
+    {
+     "spinId": "KRJYEL8PZO",
+     "skuId": "L5VJA94805",
+     "quantityDescription": "200 g",
+     "displayName": "The Health Factory Peanut Butter Chocolate Crunchy (Sweetened)",
+     "brandName": "The Health Factory",
+     "price": {
+      "mrp": 180,
+      "offerPrice": 139,
+      "unitLevelPrice": "69.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/4/63706182-53f3-4def-8253-03e2e0562b11_777696_1_b83fa6ce-187a-4cb6-831e-946490485b32.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Sunfeast Moms Magic - Rich Butter Biscuits - Cookies",
+   "brand": "Sunfeast",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "XKZWYLR6UC",
+   "variations": [
+    {
+     "spinId": "O83TI9WQXY",
+     "skuId": "3FRCIXL9IK",
+     "quantityDescription": "33 g x 3",
+     "displayName": "Sunfeast Moms Magic - Rich Butter Biscuits - Cookies",
+     "brandName": "Sunfeast",
+     "price": {
+      "mrp": 15,
+      "offerPrice": 15,
+      "unitLevelPrice": "15.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "30.8k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/19/428882f2-6175-4ce5-bf78-324c56878848_93251_1.png"
+    },
+    {
+     "spinId": "V5T2TDLUII",
+     "skuId": "AMS14JOY3Z",
+     "quantityDescription": "33 g x 2",
+     "displayName": "Sunfeast Moms Magic - Rich Butter Biscuits - Cookies",
+     "brandName": "Sunfeast",
+     "price": {
+      "mrp": 10,
+      "offerPrice": 10,
+      "unitLevelPrice": "15.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "30.8k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/19/428882f2-6175-4ce5-bf78-324c56878848_93251_1.png"
+    },
+    {
+     "spinId": "JRU780A0Q4",
+     "skuId": "UFLGZSXAUQ",
+     "quantityDescription": "33 g",
+     "displayName": "Sunfeast Moms Magic - Rich Butter Biscuits - Cookies",
+     "brandName": "Sunfeast",
+     "price": {
+      "mrp": 5,
+      "offerPrice": 5,
+      "unitLevelPrice": "15.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "30.8k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/19/428882f2-6175-4ce5-bf78-324c56878848_93251_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "NOICE Chocolate Peanut Butter | 22% Protein (Date Sweetened & No Preservatives)",
+   "brand": "NOICE",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "TEF64H0CFA",
+   "variations": [
+    {
+     "spinId": "NDJJIYJHLK",
+     "skuId": "7RHZGT4AJR",
+     "quantityDescription": "250 g x 2",
+     "displayName": "NOICE Chocolate Peanut Butter | 22% Protein (Date Sweetened & No Preservatives)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 378,
+      "offerPrice": 302,
+      "unitLevelPrice": "60.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "2.3k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/16/e54ecc4f-f840-4d9c-bbee-93e59fe27040_758055-1.png"
+    },
+    {
+     "spinId": "251NDXAGIJ",
+     "skuId": "TFB9YD9NBD",
+     "quantityDescription": "250 g",
+     "displayName": "NOICE Chocolate Peanut Butter | 22% Protein (Date Sweetened & No Preservatives)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 189,
+      "offerPrice": 151,
+      "unitLevelPrice": "60.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "2.3k"
+     },
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/16/e54ecc4f-f840-4d9c-bbee-93e59fe27040_758055-1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "NOICE Crunchy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives)",
+   "brand": "NOICE",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "6XBA49NA3Y",
+   "variations": [
+    {
+     "spinId": "3DMEWH2J95",
+     "skuId": "JJY4BOCODX",
+     "quantityDescription": "250 g x 2",
+     "displayName": "NOICE Crunchy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 250,
+      "offerPrice": 200,
+      "unitLevelPrice": "40/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "2.6k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/16/1ad49a62-98f0-4f24-9114-ccebc40cea9a_170946-1.png"
+    },
+    {
+     "spinId": "IZZ56RUYTX",
+     "skuId": "L0QZLDL1V7",
+     "quantityDescription": "250 g",
+     "displayName": "NOICE Crunchy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 125,
+      "offerPrice": 100,
+      "unitLevelPrice": "40/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "2.6k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/16/1ad49a62-98f0-4f24-9114-ccebc40cea9a_170946-1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "NOICE Creamy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives)",
+   "brand": "NOICE",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "33A2XWUAYK",
+   "variations": [
+    {
+     "spinId": "SRA5HJJ6IV",
+     "skuId": "6F5LUHJDN7",
+     "quantityDescription": "250 g x 2",
+     "displayName": "NOICE Creamy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 250,
+      "offerPrice": 200,
+      "unitLevelPrice": "40/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "1.1k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/16/8abb7ae9-d119-4b9d-8899-1883d6df589a_770720-1.png"
+    },
+    {
+     "spinId": "C2BFF4C8AJ",
+     "skuId": "AMX72IIKSW",
+     "quantityDescription": "250 g",
+     "displayName": "NOICE Creamy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 125,
+      "offerPrice": 100,
+      "unitLevelPrice": "40/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "1.1k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/16/8abb7ae9-d119-4b9d-8899-1883d6df589a_770720-1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Modern Kitchens Butter Muruku",
+   "brand": "Modern Kitchens",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "5XMDNDS32P",
+   "variations": [
+    {
+     "spinId": "UMPR4ZGDKD",
+     "skuId": "9Q1SJXX9ND",
+     "quantityDescription": "150 g",
+     "displayName": "Modern Kitchens Butter Muruku",
+     "brandName": "Modern Kitchens",
+     "price": {
+      "mrp": 75,
+      "offerPrice": 48,
+      "unitLevelPrice": "32/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "25.5k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/9/4fb1620a-806f-402b-b662-74bb84333676_6611_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Modern Kitchens Butter Murukku RBO Oil",
+   "brand": "Modern Kitchens",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "LPQG99RTPP",
+   "variations": [
+    {
+     "spinId": "SBXDZUK5YQ",
+     "skuId": "NHKH8PR3X3",
+     "quantityDescription": "100 g",
+     "displayName": "Modern Kitchens Butter Murukku RBO Oil",
+     "brandName": "Modern Kitchens",
+     "price": {
+      "mrp": 70,
+      "offerPrice": 44,
+      "unitLevelPrice": "44/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "5.7k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/18/799a1c4f-d7d7-47a9-a1e5-b8a9c6fcbdcc_832974_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "NOICE Rich Butter Cookies (Zero Palm Oil Biscuits)",
+   "brand": "NOICE",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "6UK5YL138Q",
+   "variations": [
+    {
+     "spinId": "FQHMXWMA7Y",
+     "skuId": "IW21FIWWC5",
+     "quantityDescription": "80 g x 4",
+     "displayName": "NOICE Rich Butter Cookies (Zero Palm Oil Biscuits)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 316,
+      "offerPrice": 224,
+      "unitLevelPrice": "70/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "26.8k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/28/96f7240b-2492-4dba-b749-408f85b378ba_818611-1.png"
+    },
+    {
+     "spinId": "QWFUUSDFK1",
+     "skuId": "HQ83FBXY2R",
+     "quantityDescription": "80 g x 2",
+     "displayName": "NOICE Rich Butter Cookies (Zero Palm Oil Biscuits)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 158,
+      "offerPrice": 112,
+      "unitLevelPrice": "70/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "26.8k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/28/96f7240b-2492-4dba-b749-408f85b378ba_818611-1.png"
+    },
+    {
+     "spinId": "GCQ2UW20W6",
+     "skuId": "VZ6SZVT5W9",
+     "quantityDescription": "80 g",
+     "displayName": "NOICE Rich Butter Cookies (Zero Palm Oil Biscuits)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 79,
+      "offerPrice": 56,
+      "unitLevelPrice": "70/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "26.8k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/28/96f7240b-2492-4dba-b749-408f85b378ba_818611-1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Act II Ready to Eat Popcorn Butter Flavour On-the-go Snacks",
+   "brand": "Act II",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "CWE6MS0ZUD",
+   "variations": [
+    {
+     "spinId": "R070XPCAW3",
+     "skuId": "8WV2TI6JO7",
+     "quantityDescription": "47 g x 3",
+     "displayName": "Act II Ready to Eat Popcorn Butter Flavour On-the-go Snacks",
+     "brandName": "Act II",
+     "price": {
+      "mrp": 75,
+      "offerPrice": 72,
+      "unitLevelPrice": "51.1/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "45.8k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/23/31cce026-c7d8-4855-8a0e-14dab9995ac4_1_e3225d35-d6bb-4cd0-93d2-84ee0f9b1ae1.png"
+    },
+    {
+     "spinId": "91BM433Y8Y",
+     "skuId": "H31Y27YMUK",
+     "quantityDescription": "47 g x 2",
+     "displayName": "Act II Ready to Eat Popcorn Butter Flavour On-the-go Snacks",
+     "brandName": "Act II",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 48,
+      "unitLevelPrice": "51.1/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "45.8k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/23/31cce026-c7d8-4855-8a0e-14dab9995ac4_1_e3225d35-d6bb-4cd0-93d2-84ee0f9b1ae1.png"
+    },
+    {
+     "spinId": "9XIQDGL6OL",
+     "skuId": "OQCIHV2U5S",
+     "quantityDescription": "47 g",
+     "displayName": "Act II Ready to Eat Popcorn Butter Flavour On-the-go Snacks",
+     "brandName": "Act II",
+     "price": {
+      "mrp": 25,
+      "offerPrice": 24,
+      "unitLevelPrice": "51.1/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "45.8k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/23/31cce026-c7d8-4855-8a0e-14dab9995ac4_1_e3225d35-d6bb-4cd0-93d2-84ee0f9b1ae1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "iD Fresh Butter Murukku",
+   "brand": "iD Fresh",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "UDFTXDFIV4",
+   "variations": [
+    {
+     "spinId": "AKVPRJED7T",
+     "skuId": "7UCRULC9T5",
+     "quantityDescription": "120 g",
+     "displayName": "iD Fresh Butter Murukku",
+     "brandName": "iD Fresh",
+     "price": {
+      "mrp": 60,
+      "offerPrice": 45,
+      "unitLevelPrice": "37.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "1.4k"
+     },
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/22/5c0a7b39-745c-4c04-8fc0-b9173d08a188_NPI-146462_1_20260622_153656.png"
+    }
+   ]
+  },
+  {
+   "displayName": "ACT II Instant Butter Delite Popcorn | 450g Party Pack (3 x 150g) | Buy 2 Get 1 Free | Ready in 3 minutes",
+   "brand": "Act II",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "U3CAKRY24O",
+   "variations": [
+    {
+     "spinId": "87JZB79ZMZ",
+     "skuId": "NANUTUNRCU",
+     "quantityDescription": "450 g",
+     "displayName": "ACT II Instant Butter Delite Popcorn | 450g Party Pack (3 x 150g) | Buy 2 Get 1 Free | Ready in 3 minutes",
+     "brandName": "Act II",
+     "price": {
+      "mrp": 135,
+      "offerPrice": 115,
+      "unitLevelPrice": "25.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "1.2k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/23/27f50b8b-03ba-4800-afff-896240e12bca_1_b15c2a7c-5511-4f97-97a2-4658e9bf3ede.png"
+    }
+   ]
+  },
+  {
+   "displayName": "NOICE Butter Murukku (No Palm Oil Namkeen & Snacks)",
+   "brand": "NOICE",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "ACXTN5TXEL",
+   "variations": [
+    {
+     "spinId": "Z0MLS0NWPO",
+     "skuId": "0DU4HCLP10",
+     "quantityDescription": "100 g x 4",
+     "displayName": "NOICE Butter Murukku (No Palm Oil Namkeen & Snacks)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 264,
+      "offerPrice": 220,
+      "unitLevelPrice": "55/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "5k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/24/81e69780-dd61-42d7-888c-b9d114818235_408506-1.jpg"
+    },
+    {
+     "spinId": "84TM3S2YZ8",
+     "skuId": "DF1S09Y73Q",
+     "quantityDescription": "100 g x 2",
+     "displayName": "NOICE Butter Murukku (No Palm Oil Namkeen & Snacks)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 132,
+      "offerPrice": 110,
+      "unitLevelPrice": "55/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "5k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/24/81e69780-dd61-42d7-888c-b9d114818235_408506-1.jpg"
+    },
+    {
+     "spinId": "AM22WW9O04",
+     "skuId": "XKT64PDMOS",
+     "quantityDescription": "100 g",
+     "displayName": "NOICE Butter Murukku (No Palm Oil Namkeen & Snacks)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 66,
+      "offerPrice": 55,
+      "unitLevelPrice": "55/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "5k"
+     },
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/24/81e69780-dd61-42d7-888c-b9d114818235_408506-1.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Happy Cultures 10g protein Crunchy Peanut Butter Protein Bar",
+   "brand": "Happy Cultures",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "EJI7I1V80D",
+   "variations": [
+    {
+     "spinId": "UO4SPY0O07",
+     "skuId": "AIBPPTHH1M",
+     "quantityDescription": "50 g",
+     "displayName": "Happy Cultures 10g protein Crunchy Peanut Butter Protein Bar",
+     "brandName": "Happy Cultures",
+     "price": {
+      "mrp": 90,
+      "offerPrice": 49,
+      "unitLevelPrice": "98/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/f7ca8c96-34f0-4cfd-819d-8946cbfde8ec_455787_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "NOICE Rich Butter Cookies (Zero Palm Oil Biscuits)",
+   "brand": "NOICE",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "TBUBM4C9P6",
+   "variations": [
+    {
+     "spinId": "2R5Y4O941R",
+     "skuId": "05K0TDZQZP",
+     "quantityDescription": "200 g x 2",
+     "displayName": "NOICE Rich Butter Cookies (Zero Palm Oil Biscuits)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 320,
+      "offerPrice": 274,
+      "unitLevelPrice": "68.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "805"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/11/3f5bbaf3-ae6b-4d35-9777-8dc997a3e31d_231694_1.png"
+    },
+    {
+     "spinId": "ZGLMR7701H",
+     "skuId": "UFNM7V4MHB",
+     "quantityDescription": "200 g",
+     "displayName": "NOICE Rich Butter Cookies (Zero Palm Oil Biscuits)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 160,
+      "offerPrice": 137,
+      "unitLevelPrice": "68.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "805"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/11/3f5bbaf3-ae6b-4d35-9777-8dc997a3e31d_231694_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Rush 25m Food Wrapping Butter Paper Roll with Blade and Sealing Sticker",
+   "brand": "Rush",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "WN2YKBEB4U",
+   "variations": [
+    {
+     "spinId": "LPFI0SC77H",
+     "skuId": "1QII19L8UJ",
+     "quantityDescription": "1 Pack",
+     "displayName": "Rush 25m Food Wrapping Butter Paper Roll with Blade and Sealing Sticker",
+     "brandName": "Rush",
+     "price": {
+      "mrp": 500,
+      "offerPrice": 144
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "1.6k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/2c4a6c26-d7df-4b81-97df-81106d3ef4ca_LPFI0SC77H_MN_18022026.png"
+    }
+   ]
+  },
+  {
+   "displayName": "MyFitness 26g Protein Chocolate Peanut Butter Crunchy | Crunchy Peanut Butter Spread with Premium Roasted Peanuts",
+   "brand": "MyFitness",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "9956KXSZ5G",
+   "variations": [
+    {
+     "spinId": "XR7CFMFKVD",
+     "skuId": "GXLL1XORIC",
+     "quantityDescription": "210 g x 2",
+     "displayName": "MyFitness 26g Protein Chocolate Peanut Butter Crunchy | Crunchy Peanut Butter Spread with Premium Roasted Peanuts",
+     "brandName": "MyFitness",
+     "price": {
+      "mrp": 318,
+      "offerPrice": 278,
+      "unitLevelPrice": "66.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "8k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/16/21b8693a-ed99-4b9d-84d3-175e77b7fbde_1_MN_97393a49-7eaa-4fd4-9ca1-395167dde5c5.jpg"
+    },
+    {
+     "spinId": "RJ52SPFPO0",
+     "skuId": "74Z57UHX5S",
+     "quantityDescription": "210 g",
+     "displayName": "MyFitness 26g Protein Chocolate Peanut Butter Crunchy | Crunchy Peanut Butter Spread with Premium Roasted Peanuts",
+     "brandName": "MyFitness",
+     "price": {
+      "mrp": 159,
+      "offerPrice": 139,
+      "unitLevelPrice": "66.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "8k"
+     },
+     "maxQuantity": 4,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/16/21b8693a-ed99-4b9d-84d3-175e77b7fbde_1_MN_97393a49-7eaa-4fd4-9ca1-395167dde5c5.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Peanut Butter Choco Dual Fills Biscuit by Sunfeast Dark Fantasy",
+   "brand": "Sunfeast Dark Fantasy",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "0QLUSF1GGO",
+   "variations": [
+    {
+     "spinId": "XN0OML9RYB",
+     "skuId": "VGKNY6JB1U",
+     "quantityDescription": "69 g",
+     "displayName": "Peanut Butter Choco Dual Fills Biscuit by Sunfeast Dark Fantasy",
+     "brandName": "Sunfeast Dark Fantasy",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 47,
+      "unitLevelPrice": "68.1/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "1.6k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/14/84f5a402-1a06-411f-a992-33d37d0def85_435525_1_MN_21154758-d5de-4e45-b4c5-6c4dfff30919.jpg"
+    },
+    {
+     "spinId": "CNP830QPM1",
+     "skuId": "Q218ZRXL1D",
+     "quantityDescription": "69 g x 3",
+     "displayName": "Peanut Butter Choco Dual Fills Biscuit by Sunfeast Dark Fantasy",
+     "brandName": "Sunfeast Dark Fantasy",
+     "price": {
+      "mrp": 150,
+      "offerPrice": 141,
+      "unitLevelPrice": "68.1/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.4",
+      "count": "1.6k"
+     },
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/14/84f5a402-1a06-411f-a992-33d37d0def85_435525_1_MN_21154758-d5de-4e45-b4c5-6c4dfff30919.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Milky Mist Creamy Butter Scotch",
+   "brand": "Milky Mist",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "7L3S35KZ9D",
+   "variations": [
+    {
+     "spinId": "NPMHB978RW",
+     "skuId": "B0Y4FVDTWD",
+     "quantityDescription": "1 ltr",
+     "displayName": "Milky Mist Creamy Butter Scotch",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 340,
+      "offerPrice": 255,
+      "unitLevelPrice": "25.5/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "3.8k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/17a94b78-b043-403a-9e72-7538bda1ef2c_NPMHB978RW_MN_11022026.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Pintola Dark Chocolate Peanut Butter Crunchy Protein & Dietary Fiber, Gluten Free",
+   "brand": "Pintola",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "Y2L48WOM1E",
+   "variations": [
+    {
+     "spinId": "SZD6LI7WLJ",
+     "skuId": "W85VL4BCZN",
+     "quantityDescription": "350 g",
+     "displayName": "Pintola Dark Chocolate Peanut Butter Crunchy Protein & Dietary Fiber, Gluten Free",
+     "brandName": "Pintola",
+     "price": {
+      "mrp": 180,
+      "offerPrice": 160,
+      "unitLevelPrice": "45.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "8.8k"
+     },
+     "maxQuantity": 9,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/25/1e0e440e-2e5f-4194-b379-2d2b300fd0af_63265_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Nat Habit Cold Processed Butter Soap Combo",
+   "brand": "Nat Habit",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "P9UPLHUBDX",
+   "variations": [
+    {
+     "spinId": "QNYRVFCLZS",
+     "skuId": "MHP5PJJR0I",
+     "quantityDescription": "250 g",
+     "displayName": "Nat Habit Cold Processed Butter Soap Combo",
+     "brandName": "Nat Habit",
+     "price": {
+      "mrp": 386,
+      "offerPrice": 270,
+      "unitLevelPrice": "108/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/22/fed9eb4d-93a4-42f6-acc5-18ac856a468b_NPI-150269_1_20260922_060107.png"
+    }
+   ]
+  }
+ ]
+}

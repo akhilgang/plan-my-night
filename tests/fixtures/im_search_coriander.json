@@ -1,0 +1,637 @@
+{
+ "query": "coriander",
+ "products": [
+  {
+   "displayName": "Alburyani Coriander Bright & Nutty (Dhaniya)",
+   "brand": "Alburyani",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "O9T83WWG2A",
+   "variations": [
+    {
+     "spinId": "LQDHXEY02W",
+     "skuId": "QJQBQMIR29",
+     "quantityDescription": "100 g",
+     "displayName": "Alburyani Coriander Bright & Nutty (Dhaniya)",
+     "brandName": "Alburyani",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 49,
+      "unitLevelPrice": "49/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "190"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/10/28fd600f-56b0-4138-8db6-3174e5dd6449_461375_1.png"
+    }
+   ]
+  }
+ ],
+ "similarProducts": [
+  {
+   "displayName": "Indian Tomato (Desi Tomato)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "Q3J3C2YRB4",
+   "variations": [
+    {
+     "spinId": "BN1GL7HPJJ",
+     "skuId": "CZ4I76OYAQ",
+     "quantityDescription": "500 g x 2",
+     "displayName": "Indian Tomato (Desi Tomato)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 62,
+      "offerPrice": 46,
+      "unitLevelPrice": "4.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/29/a95b1a7b-e480-4288-9b6d-125b95105ac0_1284.jpg"
+    },
+    {
+     "spinId": "0GWBSRKMYQ",
+     "skuId": "KBDL5CHD8Z",
+     "quantityDescription": "500 g",
+     "displayName": "Indian Tomato (Desi Tomato)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 31,
+      "offerPrice": 25,
+      "unitLevelPrice": "5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/29/a95b1a7b-e480-4288-9b6d-125b95105ac0_1284.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Green Chilli (Kaccha Lanka)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "7ND5JPMIYJ",
+   "variations": [
+    {
+     "spinId": "K3SDTQTZ3N",
+     "skuId": "RCKS5GUOPG",
+     "quantityDescription": "100 g x 2",
+     "displayName": "Green Chilli (Kaccha Lanka)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 28,
+      "offerPrice": 16,
+      "unitLevelPrice": "8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/24/fb5792fb-432f-44ab-9090-db68553e2b1b_1041_1.jpg"
+    },
+    {
+     "spinId": "VGGN26YB2I",
+     "skuId": "VSBIQS4JGC",
+     "quantityDescription": "100 g",
+     "displayName": "Green Chilli (Kaccha Lanka)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 14,
+      "offerPrice": 9,
+      "unitLevelPrice": "9/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/24/fb5792fb-432f-44ab-9090-db68553e2b1b_1041_1.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Hybrid Tomato",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "A8S21QP2A1",
+   "variations": [
+    {
+     "spinId": "TOXY8MIG4N",
+     "skuId": "1WL3NUTOMH",
+     "quantityDescription": "500 g",
+     "displayName": "Hybrid Tomato",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 28,
+      "offerPrice": 20,
+      "unitLevelPrice": "4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/29/6709d282-5089-42f4-8810-6069a286ec3a_8689.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Ginger (Adda)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "0FYKU31E4B",
+   "variations": [
+    {
+     "spinId": "DZNDGQC4GL",
+     "skuId": "S0WN3S5T25",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Ginger (Adda)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 60,
+      "offerPrice": 42,
+      "unitLevelPrice": "10.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/3/ffdcb8d6-f764-461d-bb4a-ceb7be53280f_3795_1.png"
+    },
+    {
+     "spinId": "410ACHP4RV",
+     "skuId": "O24CSPCM8G",
+     "quantityDescription": "200 g",
+     "displayName": "Ginger (Adda)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 30,
+      "offerPrice": 22,
+      "unitLevelPrice": "11/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/2/be4fa084-8471-4c07-ade1-7685cfd5ad59_3795.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Green Capsicum (Capsicum)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "7H5FH0OAN6",
+   "variations": [
+    {
+     "spinId": "6LQGC4JOV8",
+     "skuId": "V5R8VJ6FNR",
+     "quantityDescription": "2 Pieces",
+     "displayName": "Green Capsicum (Capsicum)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 29,
+      "offerPrice": 23,
+      "unitLevelPrice": "11.5/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/70aafedb-d3a7-41fb-978b-6dedfcaa69e0_6LQGC4JOV8_MN_18122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Small Green Capsicum ( Sobuj Shimla Morich )",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "KNUI5JHP9Q",
+   "variations": [
+    {
+     "spinId": "18B2DGTLSI",
+     "skuId": "FX6L0M1IX7",
+     "quantityDescription": "250 g",
+     "displayName": "Small Green Capsicum ( Sobuj Shimla Morich )",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 26,
+      "offerPrice": 21,
+      "unitLevelPrice": "8.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1
+    }
+   ]
+  },
+  {
+   "displayName": "Green Cucumber (Sausha)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "MKXBQ53O7E",
+   "variations": [
+    {
+     "spinId": "31IJ3ZDVZ3",
+     "skuId": "PQ8T026V5O",
+     "quantityDescription": "500 g",
+     "displayName": "Green Cucumber (Sausha)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 40,
+      "offerPrice": 29,
+      "unitLevelPrice": "5.8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/blzaxv7vyii7zdalpy9z"
+    }
+   ]
+  },
+  {
+   "displayName": "Supreme Harvest Coriander (Dhania) Whole",
+   "brand": "Supreme Harvest",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "0XZ6B9KTZZ",
+   "variations": [
+    {
+     "spinId": "TROI2XWMJ4",
+     "skuId": "TYXR69WLK0",
+     "quantityDescription": "100 g",
+     "displayName": "Supreme Harvest Coriander (Dhania) Whole",
+     "brandName": "Supreme Harvest",
+     "price": {
+      "mrp": 85,
+      "offerPrice": 41,
+      "unitLevelPrice": "41/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "7.3k"
+     },
+     "maxQuantity": 8
+    }
+   ]
+  },
+  {
+   "displayName": "Peeled Garlic (Rasun)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "6PDYOGP9T8",
+   "variations": [
+    {
+     "spinId": "SAN1ODJ2XY",
+     "skuId": "DRW2NT3W1Y",
+     "quantityDescription": "100 g",
+     "displayName": "Peeled Garlic (Rasun)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 75,
+      "offerPrice": 55,
+      "unitLevelPrice": "55/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/24/55e32eb1-8001-4111-8472-7dddbb3b5229_1069_1.JPG"
+    }
+   ]
+  },
+  {
+   "displayName": "Potato (Jyothi Aloo)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "A4RKJ8JRVI",
+   "variations": [
+    {
+     "spinId": "R86ACGK8JG",
+     "skuId": "H33IPLANO2",
+     "quantityDescription": "1 kg x 3",
+     "displayName": "Potato (Jyothi Aloo)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 90,
+      "offerPrice": 69,
+      "unitLevelPrice": "2.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/5/0359da91-86c3-412f-908f-e133689edda1_1108_1.png"
+    },
+    {
+     "spinId": "NI3G71DSGI",
+     "skuId": "VA5CGFS4QN",
+     "quantityDescription": "1 kg",
+     "displayName": "Potato (Jyothi Aloo)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 30,
+      "offerPrice": 24,
+      "unitLevelPrice": "2.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/5/0359da91-86c3-412f-908f-e133689edda1_1108_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Sunrise Coriander Ground",
+   "brand": "Sunrise",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "F4GFRT27I3",
+   "variations": [
+    {
+     "spinId": "FHCM70YXDD",
+     "skuId": "FO1U0HNGVV",
+     "quantityDescription": "100 g",
+     "displayName": "Sunrise Coriander Ground",
+     "brandName": "Sunrise",
+     "price": {
+      "mrp": 46,
+      "offerPrice": 40,
+      "unitLevelPrice": "40/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "1.8k"
+     },
+     "maxQuantity": 11
+    }
+   ]
+  },
+  {
+   "displayName": "Hybrid Tomato & Onion",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "U36ZALT5KY",
+   "variations": [
+    {
+     "spinId": "I0WNP520WV",
+     "skuId": "FXW7276AKR",
+     "quantityDescription": "1 Combo",
+     "displayName": "Hybrid Tomato & Onion",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 107,
+      "offerPrice": 78
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Jk Masale Dhaniya Powder (Corainder)",
+   "brand": "Jk Masale",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "9UYLIED3WF",
+   "variations": [
+    {
+     "spinId": "P9HF95Q1NS",
+     "skuId": "CJ1APUAYID",
+     "quantityDescription": "50 g",
+     "displayName": "Jk Masale Dhaniya Powder (Corainder)",
+     "brandName": "Jk Masale",
+     "price": {
+      "mrp": 20,
+      "offerPrice": 19,
+      "unitLevelPrice": "38/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "2.5k"
+     },
+     "maxQuantity": 50
+    }
+   ]
+  },
+  {
+   "displayName": "Beetroot (Beet)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "QY3LA3QLL3",
+   "variations": [
+    {
+     "spinId": "JK9DBBC4GW",
+     "skuId": "TUTSSFCU0D",
+     "quantityDescription": "500 g",
+     "displayName": "Beetroot (Beet)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 43,
+      "offerPrice": 34,
+      "unitLevelPrice": "6.8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/18/bd1ca56a-d656-4a6e-acfd-70bd4357155d_1_MN_09b79e89-4374-4a93-a792-8df3c5059d72.png"
+    }
+   ]
+  },
+  {
+   "displayName": "DHANI PURE Coriander/ Dhania Whole",
+   "brand": "DHANI PURE",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "5TGHD6XQ6F",
+   "variations": [
+    {
+     "spinId": "WA1QJIXYBI",
+     "skuId": "SY0PL622G8",
+     "quantityDescription": "50 g",
+     "displayName": "DHANI PURE Coriander/ Dhania Whole",
+     "brandName": "DHANI PURE",
+     "price": {
+      "mrp": 31,
+      "offerPrice": 24,
+      "unitLevelPrice": "48/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "1.1k"
+     },
+     "maxQuantity": 8
+    }
+   ]
+  },
+  {
+   "displayName": "Emami Healthy & Tasty Mantra Coriander Powder/ Dhaniya",
+   "brand": "Emami",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "BCRZ3R4O7T",
+   "variations": [
+    {
+     "spinId": "PLTMTRTHOD",
+     "skuId": "4M0YB1HGLW",
+     "quantityDescription": "50 g",
+     "displayName": "Emami Healthy & Tasty Mantra Coriander Powder/ Dhaniya",
+     "brandName": "Emami",
+     "price": {
+      "mrp": 21,
+      "offerPrice": 17,
+      "unitLevelPrice": "34/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "2.7k"
+     },
+     "maxQuantity": 6
+    }
+   ]
+  },
+  {
+   "displayName": "Tata Sampann Coriander Powder Masala",
+   "brand": "Tata Sampann",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "3CDHRCV8ER",
+   "variations": [
+    {
+     "spinId": "GTTNK4X2ZN",
+     "skuId": "XRRU9UM9J0",
+     "quantityDescription": "100 g x 2",
+     "displayName": "Tata Sampann Coriander Powder Masala",
+     "brandName": "Tata Sampann",
+     "price": {
+      "mrp": 92,
+      "offerPrice": 80,
+      "unitLevelPrice": "40/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "5.7k"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "X1XUD109KD",
+     "skuId": "S0SLODVVL7",
+     "quantityDescription": "100 g",
+     "displayName": "Tata Sampann Coriander Powder Masala",
+     "brandName": "Tata Sampann",
+     "price": {
+      "mrp": 46,
+      "offerPrice": 40,
+      "unitLevelPrice": "40/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "5.7k"
+     },
+     "maxQuantity": 10
+    }
+   ]
+  },
+  {
+   "displayName": "DHANI PURE Turmeric / Haldi Powder, (Premium Quality)",
+   "brand": "DHANI PURE",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "TR506XS0RX",
+   "variations": [
+    {
+     "spinId": "Y6JYD9W4Z0",
+     "skuId": "VY3Q5KLR29",
+     "quantityDescription": "100 g",
+     "displayName": "DHANI PURE Turmeric / Haldi Powder, (Premium Quality)",
+     "brandName": "DHANI PURE",
+     "price": {
+      "mrp": 40,
+      "offerPrice": 30,
+      "unitLevelPrice": "30/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "4k"
+     },
+     "maxQuantity": 7
+    }
+   ]
+  },
+  {
+   "displayName": "Garlic",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "2AOFKMGY13",
+   "variations": [
+    {
+     "spinId": "S6BY6RAQN1",
+     "skuId": "7F4GLBDAY9",
+     "quantityDescription": "100 g",
+     "displayName": "Garlic",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 35,
+      "offerPrice": 29,
+      "unitLevelPrice": "29/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/14/d1c3b9db-979b-4a76-997d-b698aa27036e_9125_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Small Cauliflower (Chhoto Phulkopi)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "6NLSCT3XTN",
+   "variations": [
+    {
+     "spinId": "1STGN10ATY",
+     "skuId": "9TCIQBWOLZ",
+     "quantityDescription": "1 Piece",
+     "displayName": "Small Cauliflower (Chhoto Phulkopi)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 61,
+      "offerPrice": 46,
+      "unitLevelPrice": "46/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/6/23/5bbdd49a-1096-4c96-8772-3e2ed90fbb30_14877.png"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2012 @@
+{
+ "query": "curd",
+ "products": [
+  {
+   "displayName": "Mother Dairy Classic Curd",
+   "brand": "Mother Dairy",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "AMVAWM69Y4",
+   "variations": [
+    {
+     "spinId": "W40WMM0LMI",
+     "skuId": "585M4WC9HZ",
+     "quantityDescription": "200 g",
+     "displayName": "Mother Dairy Classic Curd",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 26,
+      "offerPrice": 26,
+      "unitLevelPrice": "13/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "41.2k"
+     },
+     "maxQuantity": 12,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/20/0e49873e-2beb-4c69-8432-3b75fba55733_62FSYC2LRN.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Mother Dairy Classic Dahi",
+   "brand": "Mother Dairy",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "HA440RAQ61",
+   "variations": [
+    {
+     "spinId": "V322MHEN6X",
+     "skuId": "DUT9UQXITF",
+     "quantityDescription": "80 g x 3",
+     "displayName": "Mother Dairy Classic Dahi",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 30,
+      "offerPrice": 30,
+      "unitLevelPrice": "12.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "2.3k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/10/16/701c0f54-f57e-4dd6-83dd-4dc099eed548_518330_1.png"
+    },
+    {
+     "spinId": "D17MOFZOXA",
+     "skuId": "QNM75GVJ65",
+     "quantityDescription": "80 g x 2",
+     "displayName": "Mother Dairy Classic Dahi",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 20,
+      "offerPrice": 20,
+      "unitLevelPrice": "12.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "2.3k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/10/16/701c0f54-f57e-4dd6-83dd-4dc099eed548_518330_1.png"
+    },
+    {
+     "spinId": "PZTGDGD7G7",
+     "skuId": "LUIXCVX5MN",
+     "quantityDescription": "80 g",
+     "displayName": "Mother Dairy Classic Dahi",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 10,
+      "offerPrice": 10,
+      "unitLevelPrice": "12.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "2.3k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/10/16/701c0f54-f57e-4dd6-83dd-4dc099eed548_518330_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Masti Dahi",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "JGHN8V065D",
+   "variations": [
+    {
+     "spinId": "BSRCURW5LU",
+     "skuId": "M1J4ZIL79B",
+     "quantityDescription": "380 g x 2",
+     "displayName": "Amul Masti Dahi",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 74,
+      "offerPrice": 74,
+      "unitLevelPrice": "9.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "240.1k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/323eaf43-633a-42aa-af31-90458e38e28d_ADAPHQI84A_MN_16122025.png"
+    },
+    {
+     "spinId": "ADAPHQI84A",
+     "skuId": "24M527ZYNU",
+     "quantityDescription": "380 g",
+     "displayName": "Amul Masti Dahi",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 37,
+      "offerPrice": 37,
+      "unitLevelPrice": "9.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "240.1k"
+     },
+     "maxQuantity": 12,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/323eaf43-633a-42aa-af31-90458e38e28d_ADAPHQI84A_MN_16122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Mother Dairy Classic Curd",
+   "brand": "Mother Dairy",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "4OCA3DFCH9",
+   "variations": [
+    {
+     "spinId": "1FKRVBCKOF",
+     "skuId": "AQN7YCK6J2",
+     "quantityDescription": "400 g x 4",
+     "displayName": "Mother Dairy Classic Curd",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 208,
+      "offerPrice": 208,
+      "unitLevelPrice": "13/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "24.8k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/20/0e49873e-2beb-4c69-8432-3b75fba55733_62FSYC2LRN.png"
+    },
+    {
+     "spinId": "62FSYC2LRN",
+     "skuId": "1HATKZQQBC",
+     "quantityDescription": "400 g",
+     "displayName": "Mother Dairy Classic Curd",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 52,
+      "offerPrice": 52,
+      "unitLevelPrice": "13/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "24.8k"
+     },
+     "maxQuantity": 12,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/20/0e49873e-2beb-4c69-8432-3b75fba55733_62FSYC2LRN.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Masti Dahi",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "CJ4X9HBLWF",
+   "variations": [
+    {
+     "spinId": "MMVXM41W7I",
+     "skuId": "40WNU1JVUZ",
+     "quantityDescription": "1 kg",
+     "displayName": "Amul Masti Dahi",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 85,
+      "offerPrice": 85,
+      "unitLevelPrice": "8.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "142.8k"
+     },
+     "maxQuantity": 4,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/20/e674c89f-c992-4a8a-8bed-439fd1b1e9f2_MMVXM41W7I.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Country Delight Homestyle Curd",
+   "brand": "Country Delight",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "JPLY0Y7EFK",
+   "variations": [
+    {
+     "spinId": "2UEXC1APNG",
+     "skuId": "15M1SO1ZGO",
+     "quantityDescription": "900 g",
+     "displayName": "Country Delight Homestyle Curd",
+     "brandName": "Country Delight",
+     "price": {
+      "mrp": 125,
+      "offerPrice": 119,
+      "unitLevelPrice": "13.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "6.1k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/18/3e4ce892-6e53-425e-8e7e-a2a4c2d80782_NPI-145326_1_20260616_184232.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Mother Dairy Classic Toned Curd Pouch",
+   "brand": "Mother Dairy",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "3PE4DAKSN8",
+   "variations": [
+    {
+     "spinId": "KFYLV3Q1ZA",
+     "skuId": "QZ4I5PS5HO",
+     "quantityDescription": "380 g",
+     "displayName": "Mother Dairy Classic Toned Curd Pouch",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 37,
+      "offerPrice": 37,
+      "unitLevelPrice": "9.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "39.3k"
+     },
+     "maxQuantity": 10,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/30/5c9742d0-b5cc-4c16-9395-c6e778fc6985_ClassicCurdPP380gPanelNorth1000px01_MN_fef0dd17-b59d-4b45-8387-3d8d4da54f33.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Mother Dairy Classic Toned Pouch Curd",
+   "brand": "Mother Dairy",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "ZC1K9J96IV",
+   "variations": [
+    {
+     "spinId": "0MJTMMQUMU",
+     "skuId": "DTC43C9XMH",
+     "quantityDescription": "1 kg",
+     "displayName": "Mother Dairy Classic Toned Pouch Curd",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 85,
+      "offerPrice": 85,
+      "unitLevelPrice": "8.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "25.4k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/22/47412bec-bd41-441e-83e4-87a59cbee75d_1KgClassicPPQRcode1_MN_cca7b5e5-edb6-4e53-81d0-1bae8720c00c.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Masti Dahi (Cup)",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "U7T7GCS115",
+   "variations": [
+    {
+     "spinId": "RUA8KJGA9R",
+     "skuId": "O22YRLWTZX",
+     "quantityDescription": "400 g",
+     "displayName": "Amul Masti Dahi (Cup)",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 52,
+      "offerPrice": 52,
+      "unitLevelPrice": "13/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "38.2k"
+     },
+     "maxQuantity": 10,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/8133e35a-33c7-4ea0-b8ed-b45e456618b3_RUA8KJGA9R_MN_17122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Masti Set Curd Tub",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "TRYAQOGNY9",
+   "variations": [
+    {
+     "spinId": "AKQF0HZQYY",
+     "skuId": "MLD0XVZCHU",
+     "quantityDescription": "1 kg",
+     "displayName": "Amul Masti Set Curd Tub",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 120,
+      "offerPrice": 120,
+      "unitLevelPrice": "12/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "30.2k"
+     },
+     "maxQuantity": 7,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/1477d1d7-b892-4c44-b2a8-e0e4f8400e29_AKQF0HZQYY_MN_16122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Aashirvaad Svasti Pouch Curd",
+   "brand": "Aashirvaad",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "SC56F2VD33",
+   "variations": [
+    {
+     "spinId": "TP8YVGCXZ2",
+     "skuId": "S4DVJSBIFJ",
+     "quantityDescription": "390 g x 3",
+     "displayName": "Aashirvaad Svasti Pouch Curd",
+     "brandName": "Aashirvaad",
+     "price": {
+      "mrp": 111,
+      "offerPrice": 108,
+      "unitLevelPrice": "9.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "7.2k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/2/dc9b4791-4074-4303-996d-0770601c1b4d_98062_6_AL5_f201bdcd-f905-4844-bbbe-6d39965c8a46.jpg"
+    },
+    {
+     "spinId": "YBI5N3TFIE",
+     "skuId": "4TQ3RMY8B6",
+     "quantityDescription": "390 g x 2",
+     "displayName": "Aashirvaad Svasti Pouch Curd",
+     "brandName": "Aashirvaad",
+     "price": {
+      "mrp": 74,
+      "offerPrice": 72,
+      "unitLevelPrice": "9.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "7.2k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/2/dc9b4791-4074-4303-996d-0770601c1b4d_98062_6_AL5_f201bdcd-f905-4844-bbbe-6d39965c8a46.jpg"
+    },
+    {
+     "spinId": "2QAJ415AQ3",
+     "skuId": "MRGIOCZ1R1",
+     "quantityDescription": "390 g",
+     "displayName": "Aashirvaad Svasti Pouch Curd",
+     "brandName": "Aashirvaad",
+     "price": {
+      "mrp": 37,
+      "offerPrice": 36,
+      "unitLevelPrice": "9.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "7.2k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/2/dc9b4791-4074-4303-996d-0770601c1b4d_98062_6_AL5_f201bdcd-f905-4844-bbbe-6d39965c8a46.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Keventer Pouch Curd",
+   "brand": "Keventers",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "PB7T056V8M",
+   "variations": [
+    {
+     "spinId": "P9QU7ACB3T",
+     "skuId": "BWYQ2GXSBJ",
+     "quantityDescription": "1 kg",
+     "displayName": "Keventer Pouch Curd",
+     "brandName": "Keventers",
+     "price": {
+      "mrp": 85,
+      "offerPrice": 80,
+      "unitLevelPrice": "8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "2.2k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/31f9a726-d7d0-457d-a976-dee5dde1be9f_P9QU7ACB3T_MN_17122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Country Delight Ghar Jaisa Dahi",
+   "brand": "Country Delight",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "IPQAZ7WCDQ",
+   "variations": [
+    {
+     "spinId": "Q29YG11JB0",
+     "skuId": "93Q2MVYT5Z",
+     "quantityDescription": "350 g x 3",
+     "displayName": "Country Delight Ghar Jaisa Dahi",
+     "brandName": "Country Delight",
+     "price": {
+      "mrp": 210,
+      "offerPrice": 156,
+      "unitLevelPrice": "14.9/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "4.5k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/16/a0d6b914-eccc-4862-860b-9514cfa0e70d_810128_1.png"
+    },
+    {
+     "spinId": "8087O091SN",
+     "skuId": "B88I6ID3S4",
+     "quantityDescription": "350 g x 2",
+     "displayName": "Country Delight Ghar Jaisa Dahi",
+     "brandName": "Country Delight",
+     "price": {
+      "mrp": 140,
+      "offerPrice": 104,
+      "unitLevelPrice": "14.9/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "4.5k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/16/a0d6b914-eccc-4862-860b-9514cfa0e70d_810128_1.png"
+    },
+    {
+     "spinId": "O6YQQF1FB3",
+     "skuId": "YLSDSD61U6",
+     "quantityDescription": "350 g",
+     "displayName": "Country Delight Ghar Jaisa Dahi",
+     "brandName": "Country Delight",
+     "price": {
+      "mrp": 70,
+      "offerPrice": 52,
+      "unitLevelPrice": "14.9/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "4.5k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/16/a0d6b914-eccc-4862-860b-9514cfa0e70d_810128_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Milky Mist Set Curd",
+   "brand": "Milky Mist",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "UPST638XBC",
+   "variations": [
+    {
+     "spinId": "LJ6KX8W0HL",
+     "skuId": "AQLY3OVZLK",
+     "quantityDescription": "1 kg x 2",
+     "displayName": "Milky Mist Set Curd",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 290,
+      "offerPrice": 256,
+      "unitLevelPrice": "12.8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "43k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/28/cf66d8b4-9c86-4271-afb0-cd2f5831d93c_1_MN_157aa832-33b8-46d9-bf0d-506f509300ef.jpg"
+    },
+    {
+     "spinId": "Y3Z3BJTZL1",
+     "skuId": "B5XLRTA7SY",
+     "quantityDescription": "1 kg",
+     "displayName": "Milky Mist Set Curd",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 145,
+      "offerPrice": 130,
+      "unitLevelPrice": "13/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "43k"
+     },
+     "maxQuantity": 11,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/28/cf66d8b4-9c86-4271-afb0-cd2f5831d93c_1_MN_157aa832-33b8-46d9-bf0d-506f509300ef.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Keventer Metro Dairy Dahi",
+   "brand": "Keventers",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "9XHX5KFJWU",
+   "variations": [
+    {
+     "spinId": "9G2XIFSO3Y",
+     "skuId": "CZ0HFNWNC4",
+     "quantityDescription": "370 g x 3",
+     "displayName": "Keventer Metro Dairy Dahi",
+     "brandName": "Keventers",
+     "price": {
+      "mrp": 105,
+      "offerPrice": 102,
+      "unitLevelPrice": "9.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "2.3k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/23/0eec75b4-0515-4b54-8ca5-113faf2c53ae_KeventerMetro_Dahi_370gnew2000x2000copy_MN_1d2d92ae-f8e5-41cf-a211-effbaec0ec9b.jpg"
+    },
+    {
+     "spinId": "IWHTUHK9OA",
+     "skuId": "N01RFLLS5H",
+     "quantityDescription": "370 g x 2",
+     "displayName": "Keventer Metro Dairy Dahi",
+     "brandName": "Keventers",
+     "price": {
+      "mrp": 70,
+      "offerPrice": 68,
+      "unitLevelPrice": "9.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "2.3k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/23/0eec75b4-0515-4b54-8ca5-113faf2c53ae_KeventerMetro_Dahi_370gnew2000x2000copy_MN_1d2d92ae-f8e5-41cf-a211-effbaec0ec9b.jpg"
+    },
+    {
+     "spinId": "4P98PO6J6R",
+     "skuId": "WJZO8BG1B4",
+     "quantityDescription": "370 g",
+     "displayName": "Keventer Metro Dairy Dahi",
+     "brandName": "Keventers",
+     "price": {
+      "mrp": 35,
+      "offerPrice": 34,
+      "unitLevelPrice": "9.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "2.3k"
+     },
+     "maxQuantity": 4,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/23/0eec75b4-0515-4b54-8ca5-113faf2c53ae_KeventerMetro_Dahi_370gnew2000x2000copy_MN_1d2d92ae-f8e5-41cf-a211-effbaec0ec9b.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Milky Mist Probiotic Curd",
+   "brand": "Milky Mist",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "T9M4Q65Q58",
+   "variations": [
+    {
+     "spinId": "FWTOANSNMQ",
+     "skuId": "0BH9PSTY0F",
+     "quantityDescription": "400 g x 2",
+     "displayName": "Milky Mist Probiotic Curd",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 160,
+      "offerPrice": 144,
+      "unitLevelPrice": "18/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "12k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/7843778d-d2b2-442d-8189-a6da4c9e8a1a_4MKWQI6PIU_MN_16122025.png"
+    },
+    {
+     "spinId": "4MKWQI6PIU",
+     "skuId": "S2XHKWV8TW",
+     "quantityDescription": "400 g",
+     "displayName": "Milky Mist Probiotic Curd",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 80,
+      "offerPrice": 74,
+      "unitLevelPrice": "18.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "12k"
+     },
+     "maxQuantity": 12,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/7843778d-d2b2-442d-8189-a6da4c9e8a1a_4MKWQI6PIU_MN_16122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "RED COW Curd",
+   "brand": "RED COW",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "3MTP7HX5XC",
+   "variations": [
+    {
+     "spinId": "PV2C58WFNJ",
+     "skuId": "OF7BKGMO6F",
+     "quantityDescription": "400 g x 3",
+     "displayName": "RED COW Curd",
+     "brandName": "RED COW",
+     "price": {
+      "mrp": 150,
+      "offerPrice": 150,
+      "unitLevelPrice": "12.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "455"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/4bf9d084-0ca2-46d0-b65b-f9f41a938b70_BTW2GCSOAK_MN_16122025.png"
+    },
+    {
+     "spinId": "EWG7VJPFYD",
+     "skuId": "YV9VFBCJ6A",
+     "quantityDescription": "400 g x 2",
+     "displayName": "RED COW Curd",
+     "brandName": "RED COW",
+     "price": {
+      "mrp": 100,
+      "offerPrice": 100,
+      "unitLevelPrice": "12.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "455"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/4bf9d084-0ca2-46d0-b65b-f9f41a938b70_BTW2GCSOAK_MN_16122025.png"
+    },
+    {
+     "spinId": "BTW2GCSOAK",
+     "skuId": "A85LVAMYIK",
+     "quantityDescription": "400 g",
+     "displayName": "RED COW Curd",
+     "brandName": "RED COW",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 50,
+      "unitLevelPrice": "12.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "455"
+     },
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/4bf9d084-0ca2-46d0-b65b-f9f41a938b70_BTW2GCSOAK_MN_16122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Epigamia Lactose Free Curd",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "K4FD5E7BW9",
+   "variations": [
+    {
+     "spinId": "B1DG091SBS",
+     "skuId": "XX394NC5UY",
+     "quantityDescription": "400 g x 2",
+     "displayName": "Epigamia Lactose Free Curd",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 200,
+      "offerPrice": 170,
+      "unitLevelPrice": "21.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "4.6k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/20/b71c8676-a02a-4e39-8f93-f389bd4161d8_FSI54M43HA.png"
+    },
+    {
+     "spinId": "FSI54M43HA",
+     "skuId": "F6LJ1DUKVD",
+     "quantityDescription": "400 g",
+     "displayName": "Epigamia Lactose Free Curd",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 100,
+      "offerPrice": 90,
+      "unitLevelPrice": "22.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "4.6k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/20/b71c8676-a02a-4e39-8f93-f389bd4161d8_FSI54M43HA.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Adya Dairy Plain Dahi pouch",
+   "brand": "Adya dairy",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "BK7CD3Z38Q",
+   "variations": [
+    {
+     "spinId": "QUABW4WGX5",
+     "skuId": "MDT7UHV2QM",
+     "quantityDescription": "380 g x 3",
+     "displayName": "Adya Dairy Plain Dahi pouch",
+     "brandName": "Adya dairy",
+     "price": {
+      "mrp": 111,
+      "offerPrice": 105,
+      "unitLevelPrice": "9.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.7",
+      "count": "176"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "CO6RE3HA78",
+     "skuId": "KFULHCVC10",
+     "quantityDescription": "380 g x 2",
+     "displayName": "Adya Dairy Plain Dahi pouch",
+     "brandName": "Adya dairy",
+     "price": {
+      "mrp": 74,
+      "offerPrice": 70,
+      "unitLevelPrice": "9.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.7",
+      "count": "176"
+     },
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "7OCW3JCQGG",
+     "skuId": "HMMZ3W0JQQ",
+     "quantityDescription": "380 g",
+     "displayName": "Adya Dairy Plain Dahi pouch",
+     "brandName": "Adya dairy",
+     "price": {
+      "mrp": 37,
+      "offerPrice": 35,
+      "unitLevelPrice": "9.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.7",
+      "count": "176"
+     },
+     "maxQuantity": 4
+    }
+   ]
+  }
+ ],
+ "similarProducts": [
+  {
+   "displayName": "Mother Dairy Misti Doi",
+   "brand": "Mother Dairy",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "F3KY4EKKUS",
+   "variations": [
+    {
+     "spinId": "GUGGJCF23L",
+     "skuId": "MG3THP8KWQ",
+     "quantityDescription": "70 g",
+     "displayName": "Mother Dairy Misti Doi",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 15,
+      "offerPrice": 15,
+      "unitLevelPrice": "21.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "3.2k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/30/e466263e-47f5-4a22-9dc2-2ca08a37f690_NPI-079912_1_20251230_045823.png"
+    }
+   ]
+  },
+  {
+   "displayName": "RED COW Mishti Doi",
+   "brand": "RED COW",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "YUKX4DSOJL",
+   "variations": [
+    {
+     "spinId": "S7S1PVQQIY",
+     "skuId": "M3LFADKI4B",
+     "quantityDescription": "80 g",
+     "displayName": "RED COW Mishti Doi",
+     "brandName": "RED COW",
+     "price": {
+      "mrp": 15,
+      "offerPrice": 15,
+      "unitLevelPrice": "18.8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "58"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/53f35fb3-aad1-42c2-98b2-d28efccf0f3b_S7S1PVQQIY_MN_16122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Mother Dairy Mishti Doi",
+   "brand": "Mother Dairy",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "00SVLLQGSZ",
+   "variations": [
+    {
+     "spinId": "4ZZKID7TLM",
+     "skuId": "IQ2S1DWYYC",
+     "quantityDescription": "400 g",
+     "displayName": "Mother Dairy Mishti Doi",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 70,
+      "offerPrice": 70,
+      "unitLevelPrice": "17.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "13.1k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/67dd8283-3f92-455a-b474-91ef3d600966_4ZZKID7TLM_MN_16122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Aashirvaad Mishti Doi",
+   "brand": "Aashirvaad",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "IKY1BQ37GF",
+   "variations": [
+    {
+     "spinId": "UQWW4TR36U",
+     "skuId": "5P6H28Y65A",
+     "quantityDescription": "75 g",
+     "displayName": "Aashirvaad Mishti Doi",
+     "brandName": "Aashirvaad",
+     "price": {
+      "mrp": 15,
+      "offerPrice": 15,
+      "unitLevelPrice": "20/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "3.1k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/13/66480d81-a97d-4c13-ae11-b867f714b5d3_683202_1_MN_f178992e-f004-47f7-b9cc-35d543258aec.png"
+    }
+   ]
+  },
+  {
+   "displayName": "RED COW Aam Cup Doi",
+   "brand": "RED COW",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "XV8B0Y1KHH",
+   "variations": [
+    {
+     "spinId": "8SB4KNLOBK",
+     "skuId": "BQXY1RQGAS",
+     "quantityDescription": "80 g",
+     "displayName": "RED COW Aam Cup Doi",
+     "brandName": "RED COW",
+     "price": {
+      "mrp": 15,
+      "offerPrice": 15,
+      "unitLevelPrice": "18.8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "3.5k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/14f0412b-aba5-42a8-bd27-c9b264bae904_8SB4KNLOBK_MN_17122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "RED COW Amrit Doi Pouch",
+   "brand": "RED COW",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "V20CQPNP4K",
+   "variations": [
+    {
+     "spinId": "Q9XHM5KOTV",
+     "skuId": "M4JIVXWNAT",
+     "quantityDescription": "400 g",
+     "displayName": "RED COW Amrit Doi Pouch",
+     "brandName": "RED COW",
+     "price": {
+      "mrp": 37,
+      "offerPrice": 37,
+      "unitLevelPrice": "9.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "1.1k"
+     },
+     "maxQuantity": 4,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/22/f7070b95-c904-4276-9b28-ca2571c9c8b2_RCAmritDoiPouch400gFront900x900pix_MN_1e81561c-54b7-4a95-9c87-980e181da3e0.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Milky Mist Mishti Doi",
+   "brand": "Milky Mist",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "A4AI4HLAQB",
+   "variations": [
+    {
+     "spinId": "2HPU9Y2K7I",
+     "skuId": "7PMIDWCT59",
+     "quantityDescription": "100 g x 5",
+     "displayName": "Milky Mist Mishti Doi",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 175,
+      "offerPrice": 115,
+      "unitLevelPrice": "23/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "1.9k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/c0b5a2bd-6e9a-41f8-84f3-7e6304ae34aa_GVMRIQ4LTR_MN_16122025.png"
+    },
+    {
+     "spinId": "YLOCPP7NJB",
+     "skuId": "HBKLZAUW0T",
+     "quantityDescription": "100 g x 4",
+     "displayName": "Milky Mist Mishti Doi",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 140,
+      "offerPrice": 92,
+      "unitLevelPrice": "23/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "1.9k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/c0b5a2bd-6e9a-41f8-84f3-7e6304ae34aa_GVMRIQ4LTR_MN_16122025.png"
+    },
+    {
+     "spinId": "YK57SQL29A",
+     "skuId": "8JJ256T8N1",
+     "quantityDescription": "100 g x 3",
+     "displayName": "Milky Mist Mishti Doi",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 105,
+      "offerPrice": 69,
+      "unitLevelPrice": "23/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "1.9k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/c0b5a2bd-6e9a-41f8-84f3-7e6304ae34aa_GVMRIQ4LTR_MN_16122025.png"
+    },
+    {
+     "spinId": "UNSRF9D49R",
+     "skuId": "DUVJVCGN73",
+     "quantityDescription": "100 g x 2",
+     "displayName": "Milky Mist Mishti Doi",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 70,
+      "offerPrice": 46,
+      "unitLevelPrice": "23/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "1.9k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/c0b5a2bd-6e9a-41f8-84f3-7e6304ae34aa_GVMRIQ4LTR_MN_16122025.png"
+    },
+    {
+     "spinId": "GVMRIQ4LTR",
+     "skuId": "M1A0JL3C6R",
+     "quantityDescription": "100 g",
+     "displayName": "Milky Mist Mishti Doi",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 35,
+      "offerPrice": 23,
+      "unitLevelPrice": "23/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "1.9k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/c0b5a2bd-6e9a-41f8-84f3-7e6304ae34aa_GVMRIQ4LTR_MN_16122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Keventer Metro Dairy Toned Milk",
+   "brand": "Keventers",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "JWJ2L9QC63",
+   "variations": [
+    {
+     "spinId": "9MODFHAY1P",
+     "skuId": "IRAN7XBXPT",
+     "quantityDescription": "500 ml x 2",
+     "displayName": "Keventer Metro Dairy Toned Milk",
+     "brandName": "Keventers",
+     "price": {
+      "mrp": 62,
+      "offerPrice": 60,
+      "unitLevelPrice": "6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "7k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/53514bea-3c80-4cfe-9fb7-d61aebec1ac5_MWUTUGQC4D_MN_16122025.png"
+    },
+    {
+     "spinId": "MWUTUGQC4D",
+     "skuId": "180H6426A6",
+     "quantityDescription": "500 ml",
+     "displayName": "Keventer Metro Dairy Toned Milk",
+     "brandName": "Keventers",
+     "price": {
+      "mrp": 31,
+      "offerPrice": 30,
+      "unitLevelPrice": "6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "7k"
+     },
+     "maxQuantity": 20,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/53514bea-3c80-4cfe-9fb7-d61aebec1ac5_MWUTUGQC4D_MN_16122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Aashirvaad Svasti Mishti Doi",
+   "brand": "Aashirvaad",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "MDOQWPOLYJ",
+   "variations": [
+    {
+     "spinId": "MV6UR0XWLQ",
+     "skuId": "XCJ7VVU6MV",
+     "quantityDescription": "400 g",
+     "displayName": "Aashirvaad Svasti Mishti Doi",
+     "brandName": "Aashirvaad",
+     "price": {
+      "mrp": 70,
+      "offerPrice": 66,
+      "unitLevelPrice": "16.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "3k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/2/e8aa9c4b-7497-4a92-b718-a2e59f1544b8_204818_1_MN_801156c5-d50f-43b2-b73e-6a4a033ec37d.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Aashirvaad Svasti Select Milk",
+   "brand": "Aashirvaad",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "28RHX9SFTG",
+   "variations": [
+    {
+     "spinId": "ZUPZJKXBQG",
+     "skuId": "XNT4VFDO2W",
+     "quantityDescription": "500 ml x 3",
+     "displayName": "Aashirvaad Svasti Select Milk",
+     "brandName": "Aashirvaad",
+     "price": {
+      "mrp": 96,
+      "offerPrice": 93,
+      "unitLevelPrice": "6.2/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "16.5k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/32b0d740-e039-4a83-ae40-b9229c7e28e4_JFT3YH6H15_MN_17122025.png"
+    },
+    {
+     "spinId": "JFACYY09F2",
+     "skuId": "2Z7206QM38",
+     "quantityDescription": "500 ml x 2",
+     "displayName": "Aashirvaad Svasti Select Milk",
+     "brandName": "Aashirvaad",
+     "price": {
+      "mrp": 64,
+      "offerPrice": 62,
+      "unitLevelPrice": "6.2/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "16.5k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/32b0d740-e039-4a83-ae40-b9229c7e28e4_JFT3YH6H15_MN_17122025.png"
+    },
+    {
+     "spinId": "JFT3YH6H15",
+     "skuId": "IGKZVUOLXR",
+     "quantityDescription": "500 ml",
+     "displayName": "Aashirvaad Svasti Select Milk",
+     "brandName": "Aashirvaad",
+     "price": {
+      "mrp": 32,
+      "offerPrice": 31,
+      "unitLevelPrice": "6.2/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "16.5k"
+     },
+     "maxQuantity": 7,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/32b0d740-e039-4a83-ae40-b9229c7e28e4_JFT3YH6H15_MN_17122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Real Mango Amrakhand",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "6RC0HO0APZ",
+   "variations": [
+    {
+     "spinId": "Q8B14KJWBF",
+     "skuId": "QHGWPA1IZU",
+     "quantityDescription": "200 g",
+     "displayName": "Amul Real Mango Amrakhand",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 60,
+      "offerPrice": 60,
+      "unitLevelPrice": "30/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "3k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/5d7bb650-26cc-4ae1-9ab5-b8e3d2b4b920_Q8B14KJWBF_MN_17122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Milky Mist Mishti doi 200 gm",
+   "brand": "Milky Mist",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "BYSFIB6VA9",
+   "variations": [
+    {
+     "spinId": "UVIKSDSPAY",
+     "skuId": "QNVJBJSXQQ",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Milky Mist Mishti doi 200 gm",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 110,
+      "offerPrice": 86,
+      "unitLevelPrice": "21.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "3.1k"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "KCPL7N7FGX",
+     "skuId": "BQZGH75PZ2",
+     "quantityDescription": "200 g",
+     "displayName": "Milky Mist Mishti doi 200 gm",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 55,
+      "offerPrice": 43,
+      "unitLevelPrice": "21.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "3.1k"
+     },
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "RRUUPNY77S",
+     "skuId": "VWQ6UP23H8",
+     "quantityDescription": "200 g x 5",
+     "displayName": "Milky Mist Mishti doi 200 gm",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 275,
+      "offerPrice": 215,
+      "unitLevelPrice": "21.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.2",
+      "count": "3.1k"
+     }
+    },
+    {
+     "spinId": "T2RGP4JWVA",
+     "skuId": "XPJ1FHH7RM",
+     "quantityDescription": "200 g x 4",
+     "displayName": "Milky Mist Mishti doi 200 gm",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 220,
+      "offerPrice": 172,
+      "unitLevelPrice": "21.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.2",
+      "count": "3.1k"
+     }
+    },
+    {
+     "spinId": "WD0AM4FS9G",
+     "skuId": "WPK3UTPMZM",
+     "quantityDescription": "200 g x 3",
+     "displayName": "Milky Mist Mishti doi 200 gm",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 165,
+      "offerPrice": 129,
+      "unitLevelPrice": "21.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.2",
+      "count": "3.1k"
+     }
+    }
+   ]
+  },
+  {
+   "displayName": "Epigamia Lychee Flavoured Yogurt",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "N6L6CBIRDQ",
+   "variations": [
+    {
+     "spinId": "EXUTMTI4OR",
+     "skuId": "54GH06PXJ1",
+     "quantityDescription": "75 g x 2",
+     "displayName": "Epigamia Lychee Flavoured Yogurt",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 50,
+      "unitLevelPrice": "33.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "5.5k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/99978328-7b4f-4e98-b83d-229f9ca9026e_XSSK6R02YC_MN_17122025.png"
+    },
+    {
+     "spinId": "XSSK6R02YC",
+     "skuId": "RWUKHZOL9W",
+     "quantityDescription": "75 g",
+     "displayName": "Epigamia Lychee Flavoured Yogurt",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 25,
+      "offerPrice": 25,
+      "unitLevelPrice": "33.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "5.5k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/99978328-7b4f-4e98-b83d-229f9ca9026e_XSSK6R02YC_MN_17122025.png"
+    },
+    {
+     "spinId": "RBFIOOVSA2",
+     "skuId": "KH0LHTCY4A",
+     "quantityDescription": "75 g x 4",
+     "displayName": "Epigamia Lychee Flavoured Yogurt",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 100,
+      "offerPrice": 100,
+      "unitLevelPrice": "33.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.4",
+      "count": "5.5k"
+     },
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/99978328-7b4f-4e98-b83d-229f9ca9026e_XSSK6R02YC_MN_17122025.png"
+    },
+    {
+     "spinId": "T3A2ATICDY",
+     "skuId": "WJT3UD3POH",
+     "quantityDescription": "75 g x 3",
+     "displayName": "Epigamia Lychee Flavoured Yogurt",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 75,
+      "offerPrice": 75,
+      "unitLevelPrice": "33.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.4",
+      "count": "5.5k"
+     },
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/99978328-7b4f-4e98-b83d-229f9ca9026e_XSSK6R02YC_MN_17122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Aashirvaad Sweet Lassi",
+   "brand": "Aashirvaad",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "BBD18ZBLT9",
+   "variations": [
+    {
+     "spinId": "13Q5AGEMG6",
+     "skuId": "776NFLI8MI",
+     "quantityDescription": "160 ml",
+     "displayName": "Aashirvaad Sweet Lassi",
+     "brandName": "Aashirvaad",
+     "price": {
+      "mrp": 20,
+      "offerPrice": 18,
+      "unitLevelPrice": "11.3/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "311"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "TDEHLLQCJA",
+     "skuId": "MIYCMF4TPK",
+     "quantityDescription": "160 ml x 5",
+     "displayName": "Aashirvaad Sweet Lassi",
+     "brandName": "Aashirvaad",
+     "price": {
+      "mrp": 100,
+      "offerPrice": 90,
+      "unitLevelPrice": "11.3/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.3",
+      "count": "311"
+     }
+    },
+    {
+     "spinId": "RF4E20A8LS",
+     "skuId": "TCV197HFOO",
+     "quantityDescription": "160 ml x 3",
+     "displayName": "Aashirvaad Sweet Lassi",
+     "brandName": "Aashirvaad",
+     "price": {
+      "mrp": 60,
+      "offerPrice": 54,
+      "unitLevelPrice": "11.3/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.3",
+      "count": "311"
+     }
+    },
+    {
+     "spinId": "PEQG12WOZW",
+     "skuId": "TRCUO9V2U8",
+     "quantityDescription": "160 ml x 2",
+     "displayName": "Aashirvaad Sweet Lassi",
+     "brandName": "Aashirvaad",
+     "price": {
+      "mrp": 40,
+      "offerPrice": 36,
+      "unitLevelPrice": "11.3/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.3",
+      "count": "311"
+     }
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Shakti Milk",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "X9HLW8LZCB",
+   "variations": [
+    {
+     "spinId": "AJJ8WU58DL",
+     "skuId": "AY6YRP4HJ9",
+     "quantityDescription": "500 ml x 2",
+     "displayName": "Amul Shakti Milk",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 70,
+      "offerPrice": 70,
+      "unitLevelPrice": "7/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "78.9k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/751b42be-4291-4e80-9fc9-d1741ac2e344_K3LMXCQ8RL_MN_16122025.png"
+    },
+    {
+     "spinId": "K3LMXCQ8RL",
+     "skuId": "1FBX90CKL8",
+     "quantityDescription": "500 ml",
+     "displayName": "Amul Shakti Milk",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 35,
+      "offerPrice": 35,
+      "unitLevelPrice": "7/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "78.9k"
+     },
+     "maxQuantity": 7,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/751b42be-4291-4e80-9fc9-d1741ac2e344_K3LMXCQ8RL_MN_16122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Mother Dairy Fresh Paneer",
+   "brand": "Mother Dairy",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "BNMU4BIUIA",
+   "variations": [
+    {
+     "spinId": "BCIQ0WPVXH",
+     "skuId": "WMRVB2UYSJ",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Mother Dairy Fresh Paneer",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 190,
+      "offerPrice": 190,
+      "unitLevelPrice": "47.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "37k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/92bec206-dda8-454c-8c9e-df625bc1963f_SIN3I7HTTZ_MN_17122025.png"
+    },
+    {
+     "spinId": "SIN3I7HTTZ",
+     "skuId": "J2JWJXIF8C",
+     "quantityDescription": "200 g",
+     "displayName": "Mother Dairy Fresh Paneer",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 95,
+      "offerPrice": 95,
+      "unitLevelPrice": "47.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "37k"
+     },
+     "maxQuantity": 40,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/92bec206-dda8-454c-8c9e-df625bc1963f_SIN3I7HTTZ_MN_17122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Epigamia Everyday Strawberry Flavoured Yogurt",
+   "brand": "Epigamia",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "2FSODMPL7E",
+   "variations": [
+    {
+     "spinId": "UD31GLAMVP",
+     "skuId": "VV48AHPDDG",
+     "quantityDescription": "75 g x 4",
+     "displayName": "Epigamia Everyday Strawberry Flavoured Yogurt",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 100,
+      "offerPrice": 100,
+      "unitLevelPrice": "33.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "10.3k"
+     },
+     "maxQuantity": 2
+    },
+    {
+     "spinId": "098XQT9FN3",
+     "skuId": "YYHYLM4O7D",
+     "quantityDescription": "75 g x 2",
+     "displayName": "Epigamia Everyday Strawberry Flavoured Yogurt",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 50,
+      "unitLevelPrice": "33.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "10.3k"
+     },
+     "maxQuantity": 4
+    },
+    {
+     "spinId": "NW6XKXYNQT",
+     "skuId": "93V39KOJLX",
+     "quantityDescription": "75 g",
+     "displayName": "Epigamia Everyday Strawberry Flavoured Yogurt",
+     "brandName": "Epigamia",
+     "price": {
+      "mrp": 25,
+      "offerPrice": 25,
+      "unitLevelPrice": "33.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "10.3k"
+     },
+     "maxQuantity": 9
+    }
+   ]
+  },
+  {
+   "displayName": "Milky Mist Greek Yogurt Cup",
+   "brand": "Milky Mist",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "0MRX41CMLK",
+   "variations": [
+    {
+     "spinId": "N2OV9HO3IX",
+     "skuId": "A2YSS5S3BH",
+     "quantityDescription": "100 g x 4",
+     "displayName": "Milky Mist Greek Yogurt Cup",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 220,
+      "offerPrice": 184,
+      "unitLevelPrice": "46/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "46.1k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/28/19b640b1-e469-4d59-a5a4-88a4baedd833_1_MN_186e9c0f-8b8d-4612-b3df-44d634755bbe.jpg"
+    },
+    {
+     "spinId": "Y7IFULS1G0",
+     "skuId": "W04WN6ZVIO",
+     "quantityDescription": "100 g x 3",
+     "displayName": "Milky Mist Greek Yogurt Cup",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 165,
+      "offerPrice": 138,
+      "unitLevelPrice": "46/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "46.1k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/28/19b640b1-e469-4d59-a5a4-88a4baedd833_1_MN_186e9c0f-8b8d-4612-b3df-44d634755bbe.jpg"
+    },
+    {
+     "spinId": "HVF4YN9H05",
+     "skuId": "UYGOMX10Z8",
+     "quantityDescription": "100 g x 2",
+     "displayName": "Milky Mist Greek Yogurt Cup",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 110,
+      "offerPrice": 92,
+      "unitLevelPrice": "46/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "46.1k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/28/19b640b1-e469-4d59-a5a4-88a4baedd833_1_MN_186e9c0f-8b8d-4612-b3df-44d634755bbe.jpg"
+    },
+    {
+     "spinId": "7BXZQMWFVT",
+     "skuId": "FJM1YKMTNS",
+     "quantityDescription": "100 g",
+     "displayName": "Milky Mist Greek Yogurt Cup",
+     "brandName": "Milky Mist",
+     "price": {
+      "mrp": 55,
+      "offerPrice": 46,
+      "unitLevelPrice": "46/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "46.1k"
+     },
+     "maxQuantity": 12,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/28/19b640b1-e469-4d59-a5a4-88a4baedd833_1_MN_186e9c0f-8b8d-4612-b3df-44d634755bbe.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Country Delight Low Fat Cow Milk",
+   "brand": "Country Delight",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "1AWLPDXXZM",
+   "variations": [
+    {
+     "spinId": "0QW4GQQ78C",
+     "skuId": "H7IYPS20D9",
+     "quantityDescription": "400 ml x 3",
+     "displayName": "Country Delight Low Fat Cow Milk",
+     "brandName": "Country Delight",
+     "price": {
+      "mrp": 123,
+      "offerPrice": 102,
+      "unitLevelPrice": "8.5/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "4.1k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/26/09173c98-c014-4d85-b2cb-897999332604_NPI-146882_1_20260624_122420.png"
+    },
+    {
+     "spinId": "JGP64HVQOD",
+     "skuId": "S4DSOUJTJ3",
+     "quantityDescription": "400 ml x 2",
+     "displayName": "Country Delight Low Fat Cow Milk",
+     "brandName": "Country Delight",
+     "price": {
+      "mrp": 82,
+      "offerPrice": 68,
+      "unitLevelPrice": "8.5/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "4.1k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/26/09173c98-c014-4d85-b2cb-897999332604_NPI-146882_1_20260624_122420.png"
+    },
+    {
+     "spinId": "QPRKMWFWGW",
+     "skuId": "CRDS7HOHUB",
+     "quantityDescription": "400 ml",
+     "displayName": "Country Delight Low Fat Cow Milk",
+     "brandName": "Country Delight",
+     "price": {
+      "mrp": 41,
+      "offerPrice": 34,
+      "unitLevelPrice": "8.5/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "4.1k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/26/09173c98-c014-4d85-b2cb-897999332604_NPI-146882_1_20260624_122420.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Aashirvaad Cow milk",
+   "brand": "Aashirvaad",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "I9B3K1W1JR",
+   "variations": [
+    {
+     "spinId": "C10O6WUAA3",
+     "skuId": "N79C1JI50R",
+     "quantityDescription": "485 ml x 3",
+     "displayName": "Aashirvaad Cow milk",
+     "brandName": "Aashirvaad",
+     "price": {
+      "mrp": 96,
+      "offerPrice": 93,
+      "unitLevelPrice": "6.4/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "26k"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "Z8TUQR1YNM",
+     "skuId": "RHF3NZJJT7",
+     "quantityDescription": "485 ml x 2",
+     "displayName": "Aashirvaad Cow milk",
+     "brandName": "Aashirvaad",
+     "price": {
+      "mrp": 64,
+      "offerPrice": 62,
+      "unitLevelPrice": "6.4/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "26k"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "54UM9D7DW3",
+     "skuId": "SA0WDIGWS9",
+     "quantityDescription": "485 ml",
+     "displayName": "Aashirvaad Cow milk",
+     "brandName": "Aashirvaad",
+     "price": {
+      "mrp": 32,
+      "offerPrice": 31,
+      "unitLevelPrice": "6.4/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "26k"
+     },
+     "maxQuantity": 3
+    }
+   ]
+  }
+ ]
+}

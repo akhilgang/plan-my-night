@@ -1,0 +1,227 @@
+# Built-in recipe book: used when no Groq key is set or Groq is unavailable.
+# Quantities are typical home amounts for `serves`; they scale with servings and are
+# only used to count packs. Format per item: [name, qty, unit, search?, optional?]
+paneer butter masala:
+  serves: 4
+  items:
+    - [paneer, 400, g]
+    - [tomato, 500, g]
+    - [onion, 250, g]
+    - [butter, 50, g]
+    - [fresh cream, 100, ml]
+    - [cashew, 30, g, cashew, true]
+    - [ginger garlic paste, 20, g]
+    - [kasuri methi, 5, g, kasuri methi, true]
+    - [garam masala, 5, g]
+    - [salt, 5, g]
+palak paneer:
+  serves: 4
+  items:
+    - [paneer, 300, g]
+    - [spinach, 500, g, palak]
+    - [onion, 200, g]
+    - [tomato, 200, g]
+    - [fresh cream, 50, ml, fresh cream, true]
+    - [ginger garlic paste, 20, g]
+    - [green chilli, 20, g]
+    - [cooking oil, 30, ml]
+dal tadka:
+  serves: 4
+  items:
+    - [toor dal, 250, g]
+    - [tomato, 200, g]
+    - [onion, 150, g]
+    - [ghee, 30, g]
+    - [garlic, 30, g]
+    - [green chilli, 10, g]
+    - [coriander, 20, g, coriander, true]
+    - [cumin seeds, 5, g]
+    - [turmeric powder, 3, g]
+chana masala:
+  serves: 4
+  items:
+    - [kabuli chana, 300, g, kabuli chana]
+    - [onion, 250, g]
+    - [tomato, 300, g]
+    - [ginger garlic paste, 20, g]
+    - [chana masala powder, 15, g, chana masala]
+    - [coriander, 20, g, coriander, true]
+    - [cooking oil, 30, ml]
+rajma:
+  serves: 4
+  items:
+    - [rajma, 300, g]
+    - [onion, 250, g]
+    - [tomato, 300, g]
+    - [ginger garlic paste, 20, g]
+    - [ghee, 20, g, ghee, true]
+    - [garam masala, 5, g]
+    - [cooking oil, 30, ml]
+jeera rice:
+  serves: 4
+  items:
+    - [basmati rice, 400, g]
+    - [ghee, 30, g]
+    - [cumin seeds, 10, g]
+    - [coriander, 10, g, coriander, true]
+veg pulao:
+  serves: 4
+  items:
+    - [basmati rice, 400, g]
+    - [carrot, 150, g]
+    - [beans, 100, g]
+    - [green peas, 100, g]
+    - [onion, 150, g]
+    - [ghee, 30, g]
+    - [whole spices, 10, g]
+veg biryani:
+  serves: 4
+  items:
+    - [basmati rice, 500, g]
+    - [mixed vegetables, 400, g, carrot]
+    - [onion, 300, g]
+    - [curd, 200, g]
+    - [mint, 20, g, mint, true]
+    - [biryani masala, 15, g, biryani masala]
+    - [ghee, 40, g]
+    - [saffron, 0.2, g, saffron, true]
+chicken curry:
+  serves: 4
+  items:
+    - [chicken curry cut, 750, g, chicken curry cut]
+    - [onion, 300, g]
+    - [tomato, 250, g]
+    - [curd, 100, g]
+    - [ginger garlic paste, 30, g]
+    - [chicken masala, 15, g, chicken masala]
+    - [coriander, 20, g, coriander, true]
+    - [cooking oil, 40, ml]
+butter chicken:
+  serves: 4
+  items:
+    - [boneless chicken, 600, g, boneless chicken]
+    - [tomato, 500, g]
+    - [butter, 75, g]
+    - [fresh cream, 150, ml]
+    - [curd, 100, g]
+    - [ginger garlic paste, 30, g]
+    - [kasuri methi, 5, g, kasuri methi, true]
+    - [garam masala, 5, g]
+egg curry:
+  serves: 4
+  items:
+    - [eggs, 8, pcs]
+    - [onion, 250, g]
+    - [tomato, 250, g]
+    - [ginger garlic paste, 20, g]
+    - [coriander, 20, g, coriander, true]
+    - [cooking oil, 30, ml]
+    - [red chilli powder, 5, g]
+masala omelette:
+  serves: 4
+  items:
+    - [eggs, 8, pcs]
+    - [onion, 100, g]
+    - [tomato, 100, g]
+    - [green chilli, 10, g]
+    - [coriander, 10, g, coriander, true]
+    - [bread, 1, pcs, bread, true]
+    - [butter, 20, g]
+egg fried rice:
+  serves: 4
+  items:
+    - [rice, 400, g]
+    - [eggs, 4, pcs]
+    - [spring onion, 50, g]
+    - [carrot, 100, g]
+    - [capsicum, 100, g]
+    - [soy sauce, 30, ml, soy sauce]
+    - [garlic, 20, g]
+    - [cooking oil, 40, ml]
+poha:
+  serves: 4
+  items:
+    - [poha, 300, g, poha]
+    - [onion, 150, g]
+    - [potato, 200, g]
+    - [peanuts, 50, g]
+    - [green chilli, 10, g]
+    - [lemon, 2, pcs]
+    - [curry leaves, 5, g, curry leaves, true]
+    - [mustard seeds, 3, g]
+upma:
+  serves: 4
+  items:
+    - [sooji, 250, g, sooji]
+    - [onion, 150, g]
+    - [green chilli, 10, g]
+    - [ghee, 20, g]
+    - [curry leaves, 5, g, curry leaves, true]
+    - [cashew, 20, g, cashew, true]
+    - [mustard seeds, 3, g]
+khichdi:
+  serves: 4
+  items:
+    - [rice, 200, g]
+    - [moong dal, 150, g, moong dal]
+    - [ghee, 30, g]
+    - [cumin seeds, 5, g]
+    - [turmeric powder, 3, g]
+curd rice:
+  serves: 4
+  items:
+    - [rice, 300, g]
+    - [curd, 500, g]
+    - [milk, 100, ml]
+    - [green chilli, 10, g]
+    - [curry leaves, 5, g, curry leaves, true]
+    - [pomegranate, 1, pcs, pomegranate, true]
+    - [mustard seeds, 3, g]
+aloo gobi:
+  serves: 4
+  items:
+    - [potato, 400, g]
+    - [cauliflower, 1, pcs]
+    - [onion, 150, g]
+    - [tomato, 150, g]
+    - [ginger, 20, g]
+    - [coriander, 10, g, coriander, true]
+    - [cooking oil, 40, ml]
+bhindi masala:
+  serves: 4
+  items:
+    - [ladyfinger, 500, g, bhindi]
+    - [onion, 200, g]
+    - [tomato, 150, g]
+    - [cooking oil, 40, ml]
+    - [amchur powder, 5, g, amchur]
+pav bhaji:
+  serves: 4
+  items:
+    - [pav, 8, pcs, pav]
+    - [potato, 500, g]
+    - [tomato, 300, g]
+    - [onion, 200, g]
+    - [capsicum, 150, g]
+    - [green peas, 100, g]
+    - [butter, 100, g]
+    - [pav bhaji masala, 15, g, pav bhaji masala]
+    - [lemon, 2, pcs, lemon, true]
+aloo paratha:
+  serves: 4
+  items:
+    - [atta, 500, g, atta]
+    - [potato, 500, g]
+    - [green chilli, 10, g]
+    - [coriander, 10, g, coriander, true]
+    - [butter, 50, g]
+    - [curd, 400, g, curd, true]
+pasta in tomato sauce:
+  serves: 4
+  items:
+    - [pasta, 400, g, penne pasta]
+    - [tomato puree, 400, g, tomato puree]
+    - [garlic, 20, g]
+    - [onion, 100, g]
+    - [cheese, 100, g, cheese, true]
+    - [olive oil, 30, ml]

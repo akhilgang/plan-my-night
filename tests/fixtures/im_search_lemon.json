@@ -1,0 +1,848 @@
+{
+ "query": "lemon",
+ "products": [
+  {
+   "displayName": "Gandharaj Lemon (Lebu)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "QH95GYCATC",
+   "variations": [
+    {
+     "spinId": "26RX2I9KBJ",
+     "skuId": "S35ROK4LIK",
+     "quantityDescription": "4 Pieces",
+     "displayName": "Gandharaj Lemon (Lebu)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 59,
+      "offerPrice": 46,
+      "unitLevelPrice": "11.5/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ynrkmpohlgsf24jrp3ih"
+    }
+   ]
+  }
+ ],
+ "similarProducts": [
+  {
+   "displayName": "Ginger (Adda)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "0FYKU31E4B",
+   "variations": [
+    {
+     "spinId": "DZNDGQC4GL",
+     "skuId": "S0WN3S5T25",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Ginger (Adda)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 60,
+      "offerPrice": 42,
+      "unitLevelPrice": "10.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/3/ffdcb8d6-f764-461d-bb4a-ceb7be53280f_3795_1.png"
+    },
+    {
+     "spinId": "410ACHP4RV",
+     "skuId": "O24CSPCM8G",
+     "quantityDescription": "200 g",
+     "displayName": "Ginger (Adda)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 30,
+      "offerPrice": 22,
+      "unitLevelPrice": "11/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/2/be4fa084-8471-4c07-ade1-7685cfd5ad59_3795.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Green Cucumber (Sausha)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "MKXBQ53O7E",
+   "variations": [
+    {
+     "spinId": "31IJ3ZDVZ3",
+     "skuId": "PQ8T026V5O",
+     "quantityDescription": "500 g",
+     "displayName": "Green Cucumber (Sausha)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 40,
+      "offerPrice": 29,
+      "unitLevelPrice": "5.8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/blzaxv7vyii7zdalpy9z"
+    }
+   ]
+  },
+  {
+   "displayName": "Daily Juice Sweet Lime (Mitha Lebu)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "H7XVS3WSFO",
+   "variations": [
+    {
+     "spinId": "05JCU27YK6",
+     "skuId": "IRJUDPWZ7Q",
+     "quantityDescription": "500 g",
+     "displayName": "Daily Juice Sweet Lime (Mitha Lebu)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 56,
+      "offerPrice": 43,
+      "unitLevelPrice": "8.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2024/11/12/8cdecde1-9b3b-45a9-ba4b-6b41c7553211_8688.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Organically Grown Cucumber",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "8Y08H0J68J",
+   "variations": [
+    {
+     "spinId": "ZO610N7OC9",
+     "skuId": "6BTRV5NNNF",
+     "quantityDescription": "500 g",
+     "displayName": "Organically Grown Cucumber",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 55,
+      "offerPrice": 42,
+      "unitLevelPrice": "8.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/3ff8d618-af98-4556-9c20-6288652ad4e8_Y2K9ZDI2S4_MN_18122025.png"
+    },
+    {
+     "spinId": "U8UR633DXI",
+     "skuId": "2FT9UFAFVI",
+     "quantityDescription": "500 g x 2",
+     "displayName": "Organically Grown Cucumber",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 110,
+      "offerPrice": 82,
+      "unitLevelPrice": "8.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/3ff8d618-af98-4556-9c20-6288652ad4e8_Y2K9ZDI2S4_MN_18122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Sweet Lime (Mitha Lebu)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "5ZHRF1MPZ1",
+   "variations": [
+    {
+     "spinId": "1T8DU85GPH",
+     "skuId": "AVPGIQR8PY",
+     "quantityDescription": "500 g",
+     "displayName": "Sweet Lime (Mitha Lebu)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 55,
+      "offerPrice": 42,
+      "unitLevelPrice": "8.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/7a7827a2-568e-47f4-9855-9432fc53345d_1T8DU85GPH_MN_18122025.png"
+    },
+    {
+     "spinId": "JHRMPYBFKF",
+     "skuId": "SIGXWHKMAQ",
+     "quantityDescription": "500 g x 2",
+     "displayName": "Sweet Lime (Mitha Lebu)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 110,
+      "offerPrice": 82,
+      "unitLevelPrice": "8.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/7a7827a2-568e-47f4-9855-9432fc53345d_1T8DU85GPH_MN_18122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Cucumber",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "AIZ20L10E6",
+   "variations": [
+    {
+     "spinId": "MFPXQBV7WU",
+     "skuId": "U8JZ0WBAYK",
+     "quantityDescription": "2 Pieces x 2",
+     "displayName": "Cucumber",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 76,
+      "offerPrice": 56,
+      "unitLevelPrice": "14/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/blzaxv7vyii7zdalpy9z"
+    },
+    {
+     "spinId": "SWKMAPUSAM",
+     "skuId": "1U8BTFB9PH",
+     "quantityDescription": "2 Pieces",
+     "displayName": "Cucumber",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 38,
+      "offerPrice": 29,
+      "unitLevelPrice": "14.5/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/blzaxv7vyii7zdalpy9z"
+    }
+   ]
+  },
+  {
+   "displayName": "Green Cucumber & Carrot",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "UE3ZHAN48A",
+   "variations": [
+    {
+     "spinId": "VYPHY75UY2",
+     "skuId": "7DDLYTKADA",
+     "quantityDescription": "1 Combo",
+     "displayName": "Green Cucumber & Carrot",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 107,
+      "offerPrice": 77
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2024/10/8/9a7d1225-1306-4ae6-abb2-51914f6ee9e9_824341.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Dabur Hommade Lemon Juice (Bottle)",
+   "brand": "Dabur",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "7OX9B1D268",
+   "variations": [
+    {
+     "spinId": "DWXNBFO9BV",
+     "skuId": "FPSXGXU56N",
+     "quantityDescription": "250 ml x 2",
+     "displayName": "Dabur Hommade Lemon Juice (Bottle)",
+     "brandName": "Dabur",
+     "price": {
+      "mrp": 170,
+      "offerPrice": 150,
+      "unitLevelPrice": "300/ltr"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "2.6k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/5/17/8214d32b-e07a-479c-94de-08ccc226249a_217_1.png"
+    },
+    {
+     "spinId": "1JV88RZ1JD",
+     "skuId": "3BRZMF9O01",
+     "quantityDescription": "250 ml",
+     "displayName": "Dabur Hommade Lemon Juice (Bottle)",
+     "brandName": "Dabur",
+     "price": {
+      "mrp": 85,
+      "offerPrice": 76,
+      "unitLevelPrice": "304/ltr"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "2.6k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/5/17/8214d32b-e07a-479c-94de-08ccc226249a_217_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Keya Lemon Juice",
+   "brand": "Keya Foods",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "DLJR3OOQG0",
+   "variations": [
+    {
+     "spinId": "30M1YNRLFD",
+     "skuId": "9WCMHBAGSZ",
+     "quantityDescription": "250 ml",
+     "displayName": "Keya Lemon Juice",
+     "brandName": "Keya Foods",
+     "price": {
+      "mrp": 85,
+      "offerPrice": 68
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "1k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/0347188d-7d9f-431e-9b8d-b2f9c5b9e753_30M1YNRLFD_MN_18122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Lemongrass",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "9F125IAG4M",
+   "variations": [
+    {
+     "spinId": "3WUI1FMKAB",
+     "skuId": "TM2QARM9UG",
+     "quantityDescription": "200 g",
+     "displayName": "Lemongrass",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 66,
+      "offerPrice": 52,
+      "unitLevelPrice": "26/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 4
+    }
+   ]
+  },
+  {
+   "displayName": "7UP Nimbooz with Lemon Juice (Kanjak Specials)",
+   "brand": "Nimbooz",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "VH46RB428C",
+   "variations": [
+    {
+     "spinId": "S2ZP0JQWEH",
+     "skuId": "3JC1J8KG7D",
+     "quantityDescription": "350 ml x 5",
+     "displayName": "7UP Nimbooz with Lemon Juice (Kanjak Specials)",
+     "brandName": "Nimbooz",
+     "price": {
+      "mrp": 125,
+      "offerPrice": 125,
+      "unitLevelPrice": "71.4/ltr"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "24k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/26/3cc1d2d9-3ac6-440c-98b0-2eee6f3b2e5d_89986_1.png"
+    },
+    {
+     "spinId": "5RV4DNBMGO",
+     "skuId": "Y97DBBYRN9",
+     "quantityDescription": "350 ml x 2",
+     "displayName": "7UP Nimbooz with Lemon Juice (Kanjak Specials)",
+     "brandName": "Nimbooz",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 50,
+      "unitLevelPrice": "71.4/ltr"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "24k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/26/3cc1d2d9-3ac6-440c-98b0-2eee6f3b2e5d_89986_1.png"
+    },
+    {
+     "spinId": "NPOQRZAWFA",
+     "skuId": "VB1LBXDTDU",
+     "quantityDescription": "350 ml",
+     "displayName": "7UP Nimbooz with Lemon Juice (Kanjak Specials)",
+     "brandName": "Nimbooz",
+     "price": {
+      "mrp": 25,
+      "offerPrice": 25,
+      "unitLevelPrice": "71.4/ltr"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "24k"
+     },
+     "maxQuantity": 12,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/26/3cc1d2d9-3ac6-440c-98b0-2eee6f3b2e5d_89986_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Mango Ginger (Aam Ada)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "K4JEJI16L4",
+   "variations": [
+    {
+     "spinId": "68J52JDF64",
+     "skuId": "3BV2KOUY5X",
+     "quantityDescription": "100 g",
+     "displayName": "Mango Ginger (Aam Ada)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 21,
+      "offerPrice": 16,
+      "unitLevelPrice": "16/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2
+    }
+   ]
+  },
+  {
+   "displayName": "Eno Lemon Flavour Fruit Salt",
+   "brand": "Eno",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "VE7RNI8QFH",
+   "variations": [
+    {
+     "spinId": "9INOABBQ19",
+     "skuId": "AV3QZWOV8F",
+     "quantityDescription": "30 g",
+     "displayName": "Eno Lemon Flavour Fruit Salt",
+     "brandName": "Eno",
+     "price": {
+      "mrp": 60,
+      "offerPrice": 60
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "15.9k"
+     },
+     "maxQuantity": 8,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/91df47ff-7033-4f43-935d-1747ce92f9fe_9INOABBQ19_MN_18122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "NOICE Lemon Iced Tea (No Preservatives)",
+   "brand": "NOICE",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "URHYAS1F4C",
+   "variations": [
+    {
+     "spinId": "M8Q567NP6H",
+     "skuId": "IS8QB7QSHV",
+     "quantityDescription": "200 ml x 4",
+     "displayName": "NOICE Lemon Iced Tea (No Preservatives)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 460,
+      "offerPrice": 200,
+      "unitLevelPrice": "25/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.0",
+      "count": "4.9k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/21/342dd8a5-d940-4e7f-b58e-dc7a2c07dfda_635899_1.png"
+    },
+    {
+     "spinId": "TCCKOQ51N7",
+     "skuId": "9JTBLFV0S2",
+     "quantityDescription": "200 ml x 2",
+     "displayName": "NOICE Lemon Iced Tea (No Preservatives)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 230,
+      "offerPrice": 100,
+      "unitLevelPrice": "25/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.0",
+      "count": "4.9k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/21/342dd8a5-d940-4e7f-b58e-dc7a2c07dfda_635899_1.png"
+    },
+    {
+     "spinId": "2F0KFGL2DI",
+     "skuId": "UU9Q0QYNS1",
+     "quantityDescription": "200 ml",
+     "displayName": "NOICE Lemon Iced Tea (No Preservatives)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 115,
+      "offerPrice": 50,
+      "unitLevelPrice": "25/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.0",
+      "count": "4.9k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/21/342dd8a5-d940-4e7f-b58e-dc7a2c07dfda_635899_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Soham Housewares Stainless Steel Lemon Squeezer with Bottle Opener (2 in 1, Silver)",
+   "brand": "Soham Housewares",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "QW1F85DMA1",
+   "variations": [
+    {
+     "spinId": "S4QN7YJZ7Z",
+     "skuId": "7CNJQHK5JN",
+     "quantityDescription": "1 Piece",
+     "displayName": "Soham Housewares Stainless Steel Lemon Squeezer with Bottle Opener (2 in 1, Silver)",
+     "brandName": "Soham Housewares",
+     "price": {
+      "mrp": 399,
+      "offerPrice": 139
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "886"
+     },
+     "maxQuantity": 3
+    }
+   ]
+  },
+  {
+   "displayName": "English Cucumber (Khira)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "T8NZBV082Q",
+   "variations": [
+    {
+     "spinId": "M81OWJ2782",
+     "skuId": "JZAM9U31JG",
+     "quantityDescription": "1 Pack x 2",
+     "displayName": "English Cucumber (Khira)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 200,
+      "offerPrice": 158
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "V7INJOLGVI",
+     "skuId": "8XM538IA49",
+     "quantityDescription": "1 Pack",
+     "displayName": "English Cucumber (Khira)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 100,
+      "offerPrice": 80
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2
+    }
+   ]
+  },
+  {
+   "displayName": "Paper Boat Zero Sugar Lemon Lime Sparkling Water, Sugar Free Cold Drink",
+   "brand": "Paper Boat",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "AJSCMKU4HR",
+   "variations": [
+    {
+     "spinId": "0VD374ABYK",
+     "skuId": "12B7J2CUKG",
+     "quantityDescription": "600 ml x 4",
+     "displayName": "Paper Boat Zero Sugar Lemon Lime Sparkling Water, Sugar Free Cold Drink",
+     "brandName": "Paper Boat",
+     "price": {
+      "mrp": 240,
+      "offerPrice": 221,
+      "unitLevelPrice": "9.2/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "11.4k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/5/85a628f0-47ae-4cae-8f6b-de570a804913_0_Hero_MN_2197e41e-4c84-48d6-931a-9a34849235d4.png"
+    },
+    {
+     "spinId": "KLRNDLXCWR",
+     "skuId": "LA8M5HL3Z5",
+     "quantityDescription": "600 ml x 2",
+     "displayName": "Paper Boat Zero Sugar Lemon Lime Sparkling Water, Sugar Free Cold Drink",
+     "brandName": "Paper Boat",
+     "price": {
+      "mrp": 120,
+      "offerPrice": 113,
+      "unitLevelPrice": "9.4/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "11.4k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/5/85a628f0-47ae-4cae-8f6b-de570a804913_0_Hero_MN_2197e41e-4c84-48d6-931a-9a34849235d4.png"
+    },
+    {
+     "spinId": "URI73PVAXA",
+     "skuId": "7GI8COKBNG",
+     "quantityDescription": "600 ml",
+     "displayName": "Paper Boat Zero Sugar Lemon Lime Sparkling Water, Sugar Free Cold Drink",
+     "brandName": "Paper Boat",
+     "price": {
+      "mrp": 60,
+      "offerPrice": 57,
+      "unitLevelPrice": "9.5/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "11.4k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/5/85a628f0-47ae-4cae-8f6b-de570a804913_0_Hero_MN_2197e41e-4c84-48d6-931a-9a34849235d4.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Gatorade Lemon Zero Sugar",
+   "brand": "Gatorade",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "S2JJ89NVQT",
+   "variations": [
+    {
+     "spinId": "16GJ8Z9WTJ",
+     "skuId": "8P5Q1L6IMM",
+     "quantityDescription": "250 ml x 6",
+     "displayName": "Gatorade Lemon Zero Sugar",
+     "brandName": "Gatorade",
+     "price": {
+      "mrp": 120,
+      "offerPrice": 118,
+      "unitLevelPrice": "7.9/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "6.7k"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "HJBF77D4Q8",
+     "skuId": "LT2R2FSHLF",
+     "quantityDescription": "250 ml x 4",
+     "displayName": "Gatorade Lemon Zero Sugar",
+     "brandName": "Gatorade",
+     "price": {
+      "mrp": 80,
+      "offerPrice": 79,
+      "unitLevelPrice": "7.9/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "6.7k"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "YCGGJGJ37I",
+     "skuId": "TPUYJ9GZDR",
+     "quantityDescription": "250 ml",
+     "displayName": "Gatorade Lemon Zero Sugar",
+     "brandName": "Gatorade",
+     "price": {
+      "mrp": 20,
+      "offerPrice": 20,
+      "unitLevelPrice": "8/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "6.7k"
+     },
+     "maxQuantity": 6
+    }
+   ]
+  },
+  {
+   "displayName": "Organically Grown Garlic",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "MD1B10T7VW",
+   "variations": [
+    {
+     "spinId": "52L71FJQJ2",
+     "skuId": "0UJBFOQFUB",
+     "quantityDescription": "200 g",
+     "displayName": "Organically Grown Garlic",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 90,
+      "offerPrice": 70,
+      "unitLevelPrice": "35/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  },
+  {
+   "displayName": "Vim Lemon Dishwash Gel",
+   "brand": "Vim",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "9IWHT4AXXQ",
+   "variations": [
+    {
+     "spinId": "GH56QBD85U",
+     "skuId": "ONQ1LCLP9O",
+     "quantityDescription": "490 ml x 4",
+     "displayName": "Vim Lemon Dishwash Gel",
+     "brandName": "Vim",
+     "price": {
+      "mrp": 560,
+      "offerPrice": 560,
+      "unitLevelPrice": "28.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "19.7k"
+     },
+     "maxQuantity": 1
+    },
+    {
+     "spinId": "M5S6IBCBDB",
+     "skuId": "K9MB4ILXWO",
+     "quantityDescription": "490 ml x 2",
+     "displayName": "Vim Lemon Dishwash Gel",
+     "brandName": "Vim",
+     "price": {
+      "mrp": 280,
+      "offerPrice": 280,
+      "unitLevelPrice": "28.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "19.7k"
+     },
+     "maxQuantity": 3
+    },
+    {
+     "spinId": "IXAVR00ZEQ",
+     "skuId": "CPOR2QTFD6",
+     "quantityDescription": "490 ml",
+     "displayName": "Vim Lemon Dishwash Gel",
+     "brandName": "Vim",
+     "price": {
+      "mrp": 140,
+      "offerPrice": 140,
+      "unitLevelPrice": "28.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "19.7k"
+     },
+     "maxQuantity": 9
+    }
+   ]
+  }
+ ]
+}

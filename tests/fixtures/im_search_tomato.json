@@ -1,0 +1,887 @@
+{
+ "query": "tomato",
+ "products": [
+  {
+   "displayName": "Indian Tomato (Desi Tomato)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "Q3J3C2YRB4",
+   "variations": [
+    {
+     "spinId": "BN1GL7HPJJ",
+     "skuId": "CZ4I76OYAQ",
+     "quantityDescription": "500 g x 2",
+     "displayName": "Indian Tomato (Desi Tomato)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 62,
+      "offerPrice": 46,
+      "unitLevelPrice": "4.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/29/a95b1a7b-e480-4288-9b6d-125b95105ac0_1284.jpg"
+    },
+    {
+     "spinId": "0GWBSRKMYQ",
+     "skuId": "KBDL5CHD8Z",
+     "quantityDescription": "500 g",
+     "displayName": "Indian Tomato (Desi Tomato)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 31,
+      "offerPrice": 25,
+      "unitLevelPrice": "5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/29/a95b1a7b-e480-4288-9b6d-125b95105ac0_1284.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Onion, Potato & Hybrid Tomato",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "IUZPIVKF5Y",
+   "variations": [
+    {
+     "spinId": "12VS6CSFB6",
+     "skuId": "IFGFHSX5UM",
+     "quantityDescription": "1 Combo",
+     "displayName": "Onion, Potato & Hybrid Tomato",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 165,
+      "offerPrice": 122
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/11/f9f93933-aee6-4a93-b30e-87db685a2eda_12VS6CSFB6_1.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Hybrid Tomato",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "A8S21QP2A1",
+   "variations": [
+    {
+     "spinId": "TOXY8MIG4N",
+     "skuId": "1WL3NUTOMH",
+     "quantityDescription": "500 g",
+     "displayName": "Hybrid Tomato",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 28,
+      "offerPrice": 20,
+      "unitLevelPrice": "4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/29/6709d282-5089-42f4-8810-6069a286ec3a_8689.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Onion (Pyaz)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "4M2JLMBEXY",
+   "variations": [
+    {
+     "spinId": "JLO0J9XUU5",
+     "skuId": "0RH8DHPTNS",
+     "quantityDescription": "1 kg x 3",
+     "displayName": "Onion (Pyaz)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 237,
+      "offerPrice": 171,
+      "unitLevelPrice": "5.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/15/4f3ecb33-b59c-4246-9e00-0777bba18a2a_2116-1.png"
+    },
+    {
+     "spinId": "FG8WDTXSUN",
+     "skuId": "TPWZLTCVQT",
+     "quantityDescription": "1 kg",
+     "displayName": "Onion (Pyaz)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 79,
+      "offerPrice": 58,
+      "unitLevelPrice": "5.8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/15/4f3ecb33-b59c-4246-9e00-0777bba18a2a_2116-1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Green Tomato (Kaccha Tomato)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "P97H6R0592",
+   "variations": [
+    {
+     "spinId": "F2PFNIAWQ3",
+     "skuId": "JJDMS8V3VB",
+     "quantityDescription": "250 g",
+     "displayName": "Green Tomato (Kaccha Tomato)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 25,
+      "offerPrice": 19,
+      "unitLevelPrice": "7.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/11/6a220066-bb4d-43ee-926a-70a2b9a33f03_F2PFNIAWQ3_1.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Hybrid Tomato & Onion",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "U36ZALT5KY",
+   "variations": [
+    {
+     "spinId": "I0WNP520WV",
+     "skuId": "FXW7276AKR",
+     "quantityDescription": "1 Combo",
+     "displayName": "Hybrid Tomato & Onion",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 107,
+      "offerPrice": 78
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/11/a5cd3813-a0b6-4555-ba55-a72c8326fa96_I0WNP520WV_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Organically Grown Desi Tomato",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "KQI7X2NLB1",
+   "variations": [
+    {
+     "spinId": "SDTYS71HG5",
+     "skuId": "9SSAJZTCMF",
+     "quantityDescription": "500 g",
+     "displayName": "Organically Grown Desi Tomato",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 49,
+      "offerPrice": 38,
+      "unitLevelPrice": "7.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/11/b13b9a8d-86ba-4cce-8571-b065e1eb13a2_SDTYS71HG5_1.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Onion, Potato & Desi Tomato",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "LC12VPBZHB",
+   "variations": [
+    {
+     "spinId": "KO0OKYOMV1",
+     "skuId": "HHWDH221QB",
+     "quantityDescription": "1 Combo",
+     "displayName": "Onion, Potato & Desi Tomato",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 171,
+      "offerPrice": 132
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/10/ae77e792-b760-40d4-b3e8-e5db45780da4_KO0OKYOMV1_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Organically Grown Hybrid Tomato",
+   "brand": "Fruits and Vegetables",
+   "inStock": false,
+   "isAvail": true,
+   "productId": "5I5QEXA10I",
+   "variations": [
+    {
+     "spinId": "5ZOACGYGJW",
+     "skuId": "VKBCB2WWZM",
+     "quantityDescription": "500 g x 2",
+     "displayName": "Organically Grown Hybrid Tomato",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 92,
+      "offerPrice": 68,
+      "unitLevelPrice": "6.8/100 g"
+     },
+     "isInStockAndAvailable": false,
+     "variantInStock": false,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/22/0b6ddea9-2530-49d3-ae02-cf8a90753812_19646_1.jpg"
+    },
+    {
+     "spinId": "RBCL4S5JU7",
+     "skuId": "6F1ON1MWOA",
+     "quantityDescription": "500 g",
+     "displayName": "Organically Grown Hybrid Tomato",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 46,
+      "offerPrice": 35,
+      "unitLevelPrice": "7/100 g"
+     },
+     "isInStockAndAvailable": false,
+     "variantInStock": false,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/22/0b6ddea9-2530-49d3-ae02-cf8a90753812_19646_1.jpg"
+    }
+   ]
+  }
+ ],
+ "similarProducts": [
+  {
+   "displayName": "Chandramukhi Potato (Aloo)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "Q7P61KS7UC",
+   "variations": [
+    {
+     "spinId": "H7U5IGWMM2",
+     "skuId": "OX7TBU1MKA",
+     "quantityDescription": "1 kg",
+     "displayName": "Chandramukhi Potato (Aloo)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 38,
+      "offerPrice": 26,
+      "unitLevelPrice": "2.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/22/acac4fc8-130a-4ec2-bcf8-0fadcd12ca43_8532_1.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Potato (Jyothi Aloo)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "A4RKJ8JRVI",
+   "variations": [
+    {
+     "spinId": "R86ACGK8JG",
+     "skuId": "H33IPLANO2",
+     "quantityDescription": "1 kg x 3",
+     "displayName": "Potato (Jyothi Aloo)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 90,
+      "offerPrice": 69,
+      "unitLevelPrice": "2.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/5/0359da91-86c3-412f-908f-e133689edda1_1108_1.png"
+    },
+    {
+     "spinId": "NI3G71DSGI",
+     "skuId": "VA5CGFS4QN",
+     "quantityDescription": "1 kg",
+     "displayName": "Potato (Jyothi Aloo)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 30,
+      "offerPrice": 24,
+      "unitLevelPrice": "2.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/5/0359da91-86c3-412f-908f-e133689edda1_1108_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Cauliflower (Phulkopi)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "MHAMOSB40R",
+   "variations": [
+    {
+     "spinId": "83LGOV07TC",
+     "skuId": "YNXO8GRBN0",
+     "quantityDescription": "1 Piece",
+     "displayName": "Cauliflower (Phulkopi)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 64,
+      "offerPrice": 51,
+      "unitLevelPrice": "51/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/24/ebcc6bec-d4a6-4d6e-8b11-6a53296a592d_1037_1.JPG"
+    }
+   ]
+  },
+  {
+   "displayName": "Small Cauliflower (Chhoto Phulkopi)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "6NLSCT3XTN",
+   "variations": [
+    {
+     "spinId": "1STGN10ATY",
+     "skuId": "9TCIQBWOLZ",
+     "quantityDescription": "1 Piece",
+     "displayName": "Small Cauliflower (Chhoto Phulkopi)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 61,
+      "offerPrice": 46,
+      "unitLevelPrice": "46/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/6/23/5bbdd49a-1096-4c96-8772-3e2ed90fbb30_14877.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Coccinia (Kundri)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "IZBFQNTHU4",
+   "variations": [
+    {
+     "spinId": "SQ8311JQK9",
+     "skuId": "1GMNM5T0YY",
+     "quantityDescription": "250 g x 2",
+     "displayName": "Coccinia (Kundri)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 48,
+      "offerPrice": 34,
+      "unitLevelPrice": "6.8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/00c6c04557144b78f3927e836ca1792a"
+    },
+    {
+     "spinId": "L0Y2YQWMI6",
+     "skuId": "FQ1TNARCK5",
+     "quantityDescription": "250 g",
+     "displayName": "Coccinia (Kundri)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 24,
+      "offerPrice": 18,
+      "unitLevelPrice": "7.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 4,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/24/52148459-5cf3-4720-bcf2-bd496bc70fcc_4597_1.JPG"
+    }
+   ]
+  },
+  {
+   "displayName": "Bottle Gourd (Lau)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "W3LA7AN0IS",
+   "variations": [
+    {
+     "spinId": "IORXJKJQ9F",
+     "skuId": "ZHY5OMKM1Y",
+     "quantityDescription": "1 Medium",
+     "displayName": "Bottle Gourd (Lau)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 66,
+      "offerPrice": 52
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/24/ab472962-4321-4c36-8718-cc9e27940a82_1016.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Organically Grown Green Chilli",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "8OGW9E1JME",
+   "variations": [
+    {
+     "spinId": "TOUITKS4IO",
+     "skuId": "QM0VGBASV6",
+     "quantityDescription": "100 g x 2",
+     "displayName": "Organically Grown Green Chilli",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 48,
+      "offerPrice": 34,
+      "unitLevelPrice": "17/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/24/de5ae31c-bacc-4c34-98e0-73a424894f2d_16997_1.jpg"
+    },
+    {
+     "spinId": "RN41Y1UNPY",
+     "skuId": "F4SD8RMS7F",
+     "quantityDescription": "100 g",
+     "displayName": "Organically Grown Green Chilli",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 24,
+      "offerPrice": 18,
+      "unitLevelPrice": "18/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/24/de5ae31c-bacc-4c34-98e0-73a424894f2d_16997_1.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Small Cabbage",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "1K6HQ9RX19",
+   "variations": [
+    {
+     "spinId": "9VMC2NN0US",
+     "skuId": "7LF6JWOCRA",
+     "quantityDescription": "1 Piece",
+     "displayName": "Small Cabbage",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 29,
+      "offerPrice": 20,
+      "unitLevelPrice": "20/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/22/36a38d53-a2c2-4b38-87c9-e8aab9ce6465_99610_1.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Pointed Gourd (Potol)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "GXYWORFDVR",
+   "variations": [
+    {
+     "spinId": "QDZ3SOD0XW",
+     "skuId": "1TRU65QGG7",
+     "quantityDescription": "250 g x 4",
+     "displayName": "Pointed Gourd (Potol)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 120,
+      "offerPrice": 92,
+      "unitLevelPrice": "9.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/10/4e5469d6-73f6-4c2b-a030-5fcfe36ee495_K6Y51ILLG8_1.png"
+    },
+    {
+     "spinId": "NJQZQ3XWF9",
+     "skuId": "TYX46TIK22",
+     "quantityDescription": "250 g x 2",
+     "displayName": "Pointed Gourd (Potol)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 60,
+      "offerPrice": 46,
+      "unitLevelPrice": "9.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/10/4e5469d6-73f6-4c2b-a030-5fcfe36ee495_K6Y51ILLG8_1.png"
+    },
+    {
+     "spinId": "K6Y51ILLG8",
+     "skuId": "CKLA9QVLGF",
+     "quantityDescription": "250 g",
+     "displayName": "Pointed Gourd (Potol)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 30,
+      "offerPrice": 24,
+      "unitLevelPrice": "9.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/10/4e5469d6-73f6-4c2b-a030-5fcfe36ee495_K6Y51ILLG8_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Cherry Tomato",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "YZTJ0R4BW2",
+   "variations": [
+    {
+     "spinId": "774C89BH04",
+     "skuId": "JXTB3RJ2WV",
+     "quantityDescription": "200 g",
+     "displayName": "Cherry Tomato",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 66,
+      "offerPrice": 52,
+      "unitLevelPrice": "26/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/11/20/54bc7834-68e2-45c1-a853-0bcbd178999c_3TP5DEIQQW_MN_20112025.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Organically Grown Potato",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "YSU8D70B3S",
+   "variations": [
+    {
+     "spinId": "O1RGYUTXM3",
+     "skuId": "YOVJ4C82CT",
+     "quantityDescription": "1 kg",
+     "displayName": "Organically Grown Potato",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 55,
+      "offerPrice": 42,
+      "unitLevelPrice": "4.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/11/feba3599-618c-4ba9-8fb6-cfe24ef26bc2_O1RGYUTXM3_1.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Organically Grown Cucumber",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "8Y08H0J68J",
+   "variations": [
+    {
+     "spinId": "ZO610N7OC9",
+     "skuId": "6BTRV5NNNF",
+     "quantityDescription": "500 g",
+     "displayName": "Organically Grown Cucumber",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 55,
+      "offerPrice": 42,
+      "unitLevelPrice": "8.4/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/3ff8d618-af98-4556-9c20-6288652ad4e8_Y2K9ZDI2S4_MN_18122025.png"
+    },
+    {
+     "spinId": "U8UR633DXI",
+     "skuId": "2FT9UFAFVI",
+     "quantityDescription": "500 g x 2",
+     "displayName": "Organically Grown Cucumber",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 110,
+      "offerPrice": 82,
+      "unitLevelPrice": "8.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/3ff8d618-af98-4556-9c20-6288652ad4e8_Y2K9ZDI2S4_MN_18122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Green Cucumber & Carrot",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "UE3ZHAN48A",
+   "variations": [
+    {
+     "spinId": "VYPHY75UY2",
+     "skuId": "7DDLYTKADA",
+     "quantityDescription": "1 Combo",
+     "displayName": "Green Cucumber & Carrot",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 107,
+      "offerPrice": 77
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2024/10/8/9a7d1225-1306-4ae6-abb2-51914f6ee9e9_824341.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Maggi Pichkoo Tomato Ketchup",
+   "brand": "Maggi",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "R3P7AR1K9I",
+   "variations": [
+    {
+     "spinId": "CO9KXUB9BJ",
+     "skuId": "Y94QMMRJSQ",
+     "quantityDescription": "75 g x 2",
+     "displayName": "Maggi Pichkoo Tomato Ketchup",
+     "brandName": "Maggi",
+     "price": {
+      "mrp": 30,
+      "offerPrice": 30,
+      "unitLevelPrice": "20/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "49.6k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/7/8e551b7f-dbcf-4ddc-a33d-e7642f209d33_6038_1.png"
+    },
+    {
+     "spinId": "2YX158B1MF",
+     "skuId": "A465GWODSI",
+     "quantityDescription": "75 g",
+     "displayName": "Maggi Pichkoo Tomato Ketchup",
+     "brandName": "Maggi",
+     "price": {
+      "mrp": 15,
+      "offerPrice": 15,
+      "unitLevelPrice": "20/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "49.6k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/7/8e551b7f-dbcf-4ddc-a33d-e7642f209d33_6038_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Knol Khol (Ol Kopi)",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "XO5CKHEEQE",
+   "variations": [
+    {
+     "spinId": "V26Z1IIGXU",
+     "skuId": "0P8IWHTQA4",
+     "quantityDescription": "500 g",
+     "displayName": "Knol Khol (Ol Kopi)",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 40,
+      "offerPrice": 31,
+      "unitLevelPrice": "6.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/ab785820-02b8-412d-b1d9-20b5798310fd_V26Z1IIGXU_MN_18122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Organically Grown Onion",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "RLC34LIB2B",
+   "variations": [
+    {
+     "spinId": "69CV6JQ52I",
+     "skuId": "QAYHY721JT",
+     "quantityDescription": "1 kg",
+     "displayName": "Organically Grown Onion",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 96,
+      "offerPrice": 77,
+      "unitLevelPrice": "7.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/10/072d191c-24ea-4e4d-a563-174372b3c6b9_69CV6JQ52I_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Organically Grown Radish",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "NUL32EZ7XF",
+   "variations": [
+    {
+     "spinId": "1DLHCX8R6M",
+     "skuId": "4QAU50X0K2",
+     "quantityDescription": "250 g",
+     "displayName": "Organically Grown Radish",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 43,
+      "offerPrice": 33,
+      "unitLevelPrice": "13.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 1
+    }
+   ]
+  },
+  {
+   "displayName": "Organically Grown Cauliflower",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "8ZC8BTSK6O",
+   "variations": [
+    {
+     "spinId": "RYQXZWVD4Q",
+     "skuId": "UJ96C6RY21",
+     "quantityDescription": "1 Piece",
+     "displayName": "Organically Grown Cauliflower",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 71,
+      "offerPrice": 56,
+      "unitLevelPrice": "56/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2
+    }
+   ]
+  },
+  {
+   "displayName": "Organically Grown Carrot",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "THW44U97CI",
+   "variations": [
+    {
+     "spinId": "0YRDFGMPS4",
+     "skuId": "DP7YC51AOW",
+     "quantityDescription": "500 g",
+     "displayName": "Organically Grown Carrot",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 88,
+      "offerPrice": 69,
+      "unitLevelPrice": "13.8/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 2
+    }
+   ]
+  },
+  {
+   "displayName": "Onion & Potato",
+   "brand": "Fruits and Vegetables",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "FLIOE0LRF4",
+   "variations": [
+    {
+     "spinId": "ZZU8KN7VJM",
+     "skuId": "SJA8VRXW0U",
+     "quantityDescription": "1 Combo",
+     "displayName": "Onion & Potato",
+     "brandName": "Fruits and Vegetables",
+     "price": {
+      "mrp": 109,
+      "offerPrice": 82
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5
+    }
+   ]
+  }
+ ]
+}

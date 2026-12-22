@@ -1,4 +1,4 @@
-from core import tool_registry as reg
+from recipe_cart.swiggy import registry as reg
 
 
 def test_counts_match_docs():

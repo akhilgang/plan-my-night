@@ -1,35 +1,23 @@
-# LLM provider: anthropic | groq   (groq = free tier, OpenAI-compatible, key in GROQ_API_KEY)
-provider: groq
+# Recipe Cart settings. Edit freely; no code changes needed.
 
-models_groq:
-  orchestrator: openai/gpt-oss-120b
-  narrator: openai/gpt-oss-120b
-  specialist: openai/gpt-oss-120b
-  intent: openai/gpt-oss-120b
-  baseline: openai/gpt-oss-120b
-
-models:   # anthropic
-  orchestrator: claude-sonnet-5-5
-  narrator: claude-sonnet-5-5
-  specialist: claude-haiku-5-5
-  intent: claude-haiku-5-5
-  baseline: claude-sonnet-5-5
+# Dish -> ingredient list (optional): tried in order, next model on 413/429/5xx/timeout/non-JSON.
+groq_text_models: [openai/gpt-oss-20b, openai/gpt-oss-120b, qwen/qwen3.8-27b]
 
 swiggy:
   base_url: https://mcp.swiggy.com
-  servers:            # endpoint paths, from docs/reference/protocol
+  servers:            # endpoint paths, from docs/reference/protocol (registry still covers all four)
     food: /food
     instamart: /im
     dineout: /dineout
     scenes: /scenes
   request_timeout_s: 30
+  max_concurrent_calls: 4   # rate-limits doc: keep concurrency reasonable
   retry:              # docs/reference/errors: 500ms doubling to 8s, max 5 retries
     base_ms: 500
     max_ms: 8000
     max_retries: 5
 
-solver:
-  max_dinner_distance_km: 2.0
-  dinner_gap_before_event_min: 30
-  dinner_gap_after_event_min: 15
-  travel_buffer_min: 20
+cart:
+  min_order_inr: 99          # Instamart minimum (docs: order-groceries recipe)
+  max_ingredients: 10        # searches per dish (Swiggy rate limit)
+  servings_max: 12

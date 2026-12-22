@@ -1,0 +1,96 @@
+# Product matching rules. A product name containing an excluded word is skipped,
+# unless the ingredient itself asks for that word ("raw banana", "tomato sauce").
+exclude:
+  - chips
+  - snack
+  - snacks
+  - namkeen
+  - ready to eat
+  - instant
+  - flavoured
+  - flavored
+  - flavour
+  - masala
+  - mix
+  - sauce
+  - ketchup
+  - juice
+  - drink
+  - lassi
+  - smoothie
+  - milkshake
+  - shake
+  - amrakhand
+  - shrikhand
+  - strawberry
+  - mango
+  - blueberry
+  - berries
+  - vanilla
+  - honey
+  - chocolate
+  - chocochip
+  - biscuit
+  - cake
+  - pancake
+  - cookies
+  - candy
+  - jam
+  - vinegar
+  - cider
+  - pickle
+  - oats
+  - soda
+  - sparkling
+  - protein
+  - granola
+  - raw
+  - stem
+  - doi
+  - baby
+  - babies
+  - ors
+  - iphone
+  - phone
+  - gb
+  - storage
+  - charger
+  - paste
+  - peri
+  - salted
+  - pakoda
+  - spring onion
+  - green tomato
+  - cherry tomato
+  - full cream
+  - malabar spinach
+  - tasty
+  - face
+  - moisturizer
+  - moisturiser
+  - lotion
+  - skin
+  - body
+  - hair
+  - shampoo
+  - soap
+  - serum
+  - sunscreen
+# Other names Instamart uses for the same thing. A match on the ingredient's own
+# name ranks above a match on an alias.
+aliases:
+  curd: [dahi, yogurt]
+  yogurt: [curd, dahi]
+  coriander: [dhania]
+  chilli: [mirchi]
+  green onion: [spring onion]
+  capsicum: [bell pepper, shimla mirch]
+  ladyfinger: [bhindi, okra]
+  potato: [aloo]
+  onion: [pyaz]
+  tomato: [tamatar]
+  paneer: [cottage cheese]
+  ghee: [clarified butter]
+# Words in an ingredient that don't have to appear in the product name.
+ignore_words: [fresh, whole, chopped, sliced, diced, minced, grated, ripe, large, small, medium,
+               cloves, wedges, heavy, cooked, dried, plain, juice, garnish, for, of, and]

@@ -3,7 +3,7 @@
     uv run python scripts/list_tools.py
 
 Writes docs/tools_snapshot.json (tool names, descriptions, input schemas — no user data).
-Exit code 1 if the live list and core/tool_registry.py disagree.
+Exit code 1 if the live list and recipe_cart/swiggy/registry.py disagree.
 """
 
 from __future__ import annotations
@@ -21,9 +21,9 @@ from dotenv import load_dotenv  # noqa: E402
 
 load_dotenv()
 
-from core import tool_registry as reg  # noqa: E402
-from core.mcp_clients import SwiggyMCP  # noqa: E402
-from core.tracer import Tracer  # noqa: E402
+from recipe_cart.swiggy import registry as reg  # noqa: E402
+from recipe_cart.swiggy.client import SwiggyMCP  # noqa: E402
+from recipe_cart.tracer import Tracer  # noqa: E402
 
 
 async def main() -> int:
@@ -31,7 +31,7 @@ async def main() -> int:
     snapshot: dict = {"captured_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "servers": {}}
     problems: list[str] = []
 
-    async with SwiggyMCP(tracer=tracer) as mcp:
+    async with SwiggyMCP(servers=reg.SERVERS, tracer=tracer) as mcp:
         for s in reg.SERVERS:
             tools = await mcp.list_tools(s)
             info = mcp.server_info[s]

@@ -1,0 +1,1629 @@
+{
+ "query": "eggs",
+ "products": [
+  {
+   "displayName": "NOICE High Protein Eggs (Nut & Bean Feed)",
+   "brand": "NOICE",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "2L4BCG63NM",
+   "variations": [
+    {
+     "spinId": "V9LO43IBM4",
+     "skuId": "ROL8LTDSMW",
+     "quantityDescription": "10 Pieces x 3",
+     "displayName": "NOICE High Protein Eggs (Nut & Bean Feed)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 465,
+      "offerPrice": 342,
+      "unitLevelPrice": "11.4/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "60.6k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/9/dffb4058-75aa-46cb-af29-b2a93810e776_839704_1.png"
+    },
+    {
+     "spinId": "TQ9U2RX1WV",
+     "skuId": "8OYCJ7M393",
+     "quantityDescription": "10 Pieces",
+     "displayName": "NOICE High Protein Eggs (Nut & Bean Feed)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 155,
+      "offerPrice": 114,
+      "unitLevelPrice": "11.4/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "60.6k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/9/dffb4058-75aa-46cb-af29-b2a93810e776_839704_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Eggoz Everyday White Eggs",
+   "brand": "Eggoz",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "Y4I9H75X18",
+   "variations": [
+    {
+     "spinId": "N6CZVL52RP",
+     "skuId": "URWNMWVZ5B",
+     "quantityDescription": "30 Pieces",
+     "displayName": "Eggoz Everyday White Eggs",
+     "brandName": "Eggoz",
+     "price": {
+      "mrp": 419,
+      "offerPrice": 377,
+      "unitLevelPrice": "12.6/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "1.4k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/1/22421901-7052-4b58-8798-e55fb579c4c6_19_265582a2-de3c-48c8-8ce3-18d6fc2f53eb.png"
+    }
+   ]
+  },
+  {
+   "displayName": "On- Day Farm Fresh Chicken Eggs",
+   "brand": "Kenko",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "STRODDFE70",
+   "variations": [
+    {
+     "spinId": "FWJU724NAL",
+     "skuId": "MLLK14M03O",
+     "quantityDescription": "6 Pieces x 2",
+     "displayName": "On- Day Farm Fresh Chicken Eggs",
+     "brandName": "Kenko",
+     "price": {
+      "mrp": 160,
+      "offerPrice": 116,
+      "unitLevelPrice": "9.7/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "33.8k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/12/7/3ff5ddd7-a3e9-412b-9c7d-cc6fe2cbf90a_On-Day6sFront_MN_57316acf-155b-4a08-a65a-f6a9cf49cd00.jpg"
+    },
+    {
+     "spinId": "MDDIJBPKC9",
+     "skuId": "D3JICLZ54T",
+     "quantityDescription": "6 Pieces",
+     "displayName": "On- Day Farm Fresh Chicken Eggs",
+     "brandName": "Kenko",
+     "price": {
+      "mrp": 80,
+      "offerPrice": 58,
+      "unitLevelPrice": "9.7/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "33.8k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/12/7/3ff5ddd7-a3e9-412b-9c7d-cc6fe2cbf90a_On-Day6sFront_MN_57316acf-155b-4a08-a65a-f6a9cf49cd00.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Eggoz Everyday 10 White Eggs",
+   "brand": "Eggoz",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "YW83E08ZC8",
+   "variations": [
+    {
+     "spinId": "2C406QQK4R",
+     "skuId": "W8324PBQXT",
+     "quantityDescription": "10 Pieces",
+     "displayName": "Eggoz Everyday 10 White Eggs",
+     "brandName": "Eggoz",
+     "price": {
+      "mrp": 145,
+      "offerPrice": 130,
+      "unitLevelPrice": "13/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "2.8k"
+     },
+     "maxQuantity": 9,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/1/57c42255-d4b9-47b4-bfd3-51cfc97d2728_01_MN_b9c644e7-a39d-4d1b-9713-66504d3a40ec.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "On-Day By Ovo Farm",
+   "brand": "On-Day",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "A8B4Q6OE56",
+   "variations": [
+    {
+     "spinId": "4QV92QR2NG",
+     "skuId": "US6TSJPMKC",
+     "quantityDescription": "30 Pieces",
+     "displayName": "On-Day By Ovo Farm",
+     "brandName": "On-Day",
+     "price": {
+      "mrp": 370,
+      "offerPrice": 289,
+      "unitLevelPrice": "9.6/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "16.8k"
+     },
+     "maxQuantity": 12,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/12/7/a6bfb0df-8d0b-4004-a864-b48aa0367542_On-Day30sFront_MN_7c6aec22-95cc-4276-9f0b-42c9dc50a869.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Eggoz Everyday 6 White Eggs",
+   "brand": "Eggoz",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "WLQ4XZ7R2G",
+   "variations": [
+    {
+     "spinId": "SIBDWHJPTB",
+     "skuId": "OB56ZH81B2",
+     "quantityDescription": "6 Pieces",
+     "displayName": "Eggoz Everyday 6 White Eggs",
+     "brandName": "Eggoz",
+     "price": {
+      "mrp": 94,
+      "offerPrice": 80,
+      "unitLevelPrice": "13.3/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "2.1k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/1/c8c651d7-d86f-43ab-814b-8badaeb522f1_01_MN_063f0bec-ccb5-4c6c-ba51-21b35515c19b.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "NOICE High Protein Eggs (Nut & Bean Feed)",
+   "brand": "NOICE",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "JQ1ZEB0C35",
+   "variations": [
+    {
+     "spinId": "TKK3E3F6QC",
+     "skuId": "D31F5VOYVJ",
+     "quantityDescription": "6 Pieces x 3",
+     "displayName": "NOICE High Protein Eggs (Nut & Bean Feed)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 270,
+      "offerPrice": 210,
+      "unitLevelPrice": "11.7/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "100.7k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/9/1515379e-b5f2-4c3f-ab39-a9f33908dc31_853103_1.png"
+    },
+    {
+     "spinId": "3F4QU5AOGL",
+     "skuId": "DOQ6INB2JK",
+     "quantityDescription": "6 Pieces x 2",
+     "displayName": "NOICE High Protein Eggs (Nut & Bean Feed)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 180,
+      "offerPrice": 140,
+      "unitLevelPrice": "11.7/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "100.7k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/9/1515379e-b5f2-4c3f-ab39-a9f33908dc31_853103_1.png"
+    },
+    {
+     "spinId": "E8J464WTSF",
+     "skuId": "S37GAY84Z9",
+     "quantityDescription": "6 Pieces",
+     "displayName": "NOICE High Protein Eggs (Nut & Bean Feed)",
+     "brandName": "NOICE",
+     "price": {
+      "mrp": 90,
+      "offerPrice": 70,
+      "unitLevelPrice": "11.7/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "100.7k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/9/1515379e-b5f2-4c3f-ab39-a9f33908dc31_853103_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Kenko White Large 10 Eggs",
+   "brand": "Kenko",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "K03JX5T5G8",
+   "variations": [
+    {
+     "spinId": "28XGY2BWTW",
+     "skuId": "KW6OZF5B75",
+     "quantityDescription": "10 Pieces",
+     "displayName": "Kenko White Large 10 Eggs",
+     "brandName": "Kenko",
+     "price": {
+      "mrp": 148,
+      "offerPrice": 135,
+      "unitLevelPrice": "13.5/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "9.8k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/a5f4a973-0248-45eb-81ca-dc757f34eea7_28XGY2BWTW_MN_17122025.png"
+    },
+    {
+     "spinId": "ZA3O6XXXNM",
+     "skuId": "53RRD4BCFR",
+     "quantityDescription": "6 Pieces",
+     "displayName": "Kenko White Large 10 Eggs",
+     "brandName": "Kenko",
+     "price": {
+      "mrp": 91,
+      "offerPrice": 83,
+      "unitLevelPrice": "13.8/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": false,
+     "rating": {
+      "value": "4.5",
+      "count": "9.8k"
+     },
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/dbce55e8-2c4d-4fb1-b8c0-4ef7972aa012_ZA3O6XXXNM_MN_16122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Cool Eggs White Eggs",
+   "brand": "COOL EGGS",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "5VK4PO92EF",
+   "variations": [
+    {
+     "spinId": "4N8V0ISO89",
+     "skuId": "DUPCT9675R",
+     "quantityDescription": "12 Pieces",
+     "displayName": "Cool Eggs White Eggs",
+     "brandName": "COOL EGGS",
+     "price": {
+      "mrp": 160,
+      "offerPrice": 119,
+      "unitLevelPrice": "9.9/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/29/e58c3c45-97fb-498a-94fc-f6cd8cd5f80e_PHOTO-2026-10-24-20-57-48_MN_712b7995-1ba8-461a-b02d-95646f2bea60.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "TOTAL Eggs",
+   "brand": "TOTAL",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "DXTJPT4PHY",
+   "variations": [
+    {
+     "spinId": "5TUROXWHNH",
+     "skuId": "8VM2ZHVQK2",
+     "quantityDescription": "10 Pieces",
+     "displayName": "TOTAL Eggs",
+     "brandName": "TOTAL",
+     "price": {
+      "mrp": 135,
+      "offerPrice": 135,
+      "unitLevelPrice": "13.5/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "5.4k"
+     },
+     "maxQuantity": 12,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/23/ea01d959-a5df-4319-9a0d-0af0670a8e33_4321_04_EggPackaging_10pcseggsticker_MN_3b05ea60-a9dd-4796-984d-4222e7240342.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "TOTAL Classic Eggs",
+   "brand": "TOTAL",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "3YGV3JNZAQ",
+   "variations": [
+    {
+     "spinId": "W7Z15AR0X2",
+     "skuId": "1JRZFKCDQU",
+     "quantityDescription": "6 Pieces",
+     "displayName": "TOTAL Classic Eggs",
+     "brandName": "TOTAL",
+     "price": {
+      "mrp": 88,
+      "offerPrice": 88,
+      "unitLevelPrice": "14.7/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "4k"
+     },
+     "maxQuantity": 12,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/23/466972d1-7e09-4111-bc33-cad4e8666213_4321_04_EggPackaging-Classic_MockUp_frontView_MN_8210bccf-bb05-4416-9076-d3e5e8e62a7d.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "TOTAL Supreme Speciality Eggs",
+   "brand": "TOTAL",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "1BP5MCHODX",
+   "variations": [
+    {
+     "spinId": "K862I1ZYPM",
+     "skuId": "7LPML3JVQI",
+     "quantityDescription": "6 Pieces",
+     "displayName": "TOTAL Supreme Speciality Eggs",
+     "brandName": "TOTAL",
+     "price": {
+      "mrp": 100,
+      "offerPrice": 100,
+      "unitLevelPrice": "16.7/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "2.5k"
+     },
+     "maxQuantity": 12,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/23/b1c27220-24a4-4a59-a283-01216bec1c36_4321_04_EggPackaging-Supreme_MockUp_frontView_MN_d413ec52-3bb6-45af-a5a5-76db7b16911d.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Kenko Brown 6 Eggs",
+   "brand": "Kenko",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "9RUY57HSDN",
+   "variations": [
+    {
+     "spinId": "U80FVRK2UA",
+     "skuId": "AJPA3P6K8B",
+     "quantityDescription": "6 Pieces",
+     "displayName": "Kenko Brown 6 Eggs",
+     "brandName": "Kenko",
+     "price": {
+      "mrp": 120,
+      "offerPrice": 108,
+      "unitLevelPrice": "18/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "4.2k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/8e21f38c-8a87-4783-b7d4-0483883fc5ef_U80FVRK2UA_MN_16122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "COOL EGGS White Eggs",
+   "brand": "COOL EGGS",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "3ARW26TRPV",
+   "variations": [
+    {
+     "spinId": "A528ZLVNOQ",
+     "skuId": "K4CQW7K6I3",
+     "quantityDescription": "30 Pieces",
+     "displayName": "COOL EGGS White Eggs",
+     "brandName": "COOL EGGS",
+     "price": {
+      "mrp": 420,
+      "offerPrice": 299,
+      "unitLevelPrice": "10/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.1",
+      "count": "619"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/29/0fbd884b-6261-4011-b48a-927e97a27da3_23_5d06a8f4-4661-42c8-bc07-c6176765f923.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Licious Classic White High Protein Eggs",
+   "brand": "Licious",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "WSEH3BPBHH",
+   "variations": [
+    {
+     "spinId": "ZJ3AC5LCNS",
+     "skuId": "J2SW884HBU",
+     "quantityDescription": "12 Pieces x 4",
+     "displayName": "Licious Classic White High Protein Eggs",
+     "brandName": "Licious",
+     "price": {
+      "mrp": 816,
+      "offerPrice": 692,
+      "unitLevelPrice": "14.4/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "13.8k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/12/973907ae-efa2-4b85-9ee6-32f2def14123_8672_1.png"
+    },
+    {
+     "spinId": "C84OLL3A46",
+     "skuId": "3PMIR7AGV7",
+     "quantityDescription": "12 Pieces x 2",
+     "displayName": "Licious Classic White High Protein Eggs",
+     "brandName": "Licious",
+     "price": {
+      "mrp": 408,
+      "offerPrice": 346,
+      "unitLevelPrice": "14.4/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "13.8k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/12/973907ae-efa2-4b85-9ee6-32f2def14123_8672_1.png"
+    },
+    {
+     "spinId": "SR26I989JU",
+     "skuId": "XZGG1A6YOW",
+     "quantityDescription": "12 Pieces",
+     "displayName": "Licious Classic White High Protein Eggs",
+     "brandName": "Licious",
+     "price": {
+      "mrp": 204,
+      "offerPrice": 173,
+      "unitLevelPrice": "14.4/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "13.8k"
+     },
+     "maxQuantity": 12,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/12/973907ae-efa2-4b85-9ee6-32f2def14123_8672_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Farm Made Foods Free Range Eggs",
+   "brand": "Farm Made",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "J9J6AV2MV0",
+   "variations": [
+    {
+     "spinId": "R7GW6GCLWO",
+     "skuId": "4DV6IBYFTN",
+     "quantityDescription": "12 Pieces",
+     "displayName": "Farm Made Foods Free Range Eggs",
+     "brandName": "Farm Made",
+     "price": {
+      "mrp": 329,
+      "offerPrice": 329,
+      "unitLevelPrice": "27.4/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "5.1k"
+     },
+     "maxQuantity": 5,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/8/12/0dd7d1aa-3f05-454c-a2f1-207bdc4fbf31_FarmMadeFreeRangeEggs121_MN_f75fe2da-b585-46c1-a7c0-b92ee56ae05a.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Abhi Eggs Nutri+ With Immunity Boosters",
+   "brand": "Abhi Eggs",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "74Z2G9PG7E",
+   "variations": [
+    {
+     "spinId": "HDKPV5AH91",
+     "skuId": "G209VFXVFM",
+     "quantityDescription": "24 Pieces",
+     "displayName": "Abhi Eggs Nutri+ With Immunity Boosters",
+     "brandName": "Abhi Eggs",
+     "price": {
+      "mrp": 383,
+      "offerPrice": 345,
+      "unitLevelPrice": "14.4/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.3",
+      "count": "8.9k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/21/a416b76a-5f5d-4409-a69a-33bb61f2cede_35079_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Farm Made Foods Free Range Eggs",
+   "brand": "Farm Made",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "0M9G7TN01R",
+   "variations": [
+    {
+     "spinId": "UJPSLLM5O3",
+     "skuId": "M6I4JYNSRM",
+     "quantityDescription": "6 Pieces",
+     "displayName": "Farm Made Foods Free Range Eggs",
+     "brandName": "Farm Made",
+     "price": {
+      "mrp": 169,
+      "offerPrice": 169,
+      "unitLevelPrice": "28.2/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "22.2k"
+     },
+     "maxQuantity": 11,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/8/12/ea9a4603-31c2-43df-9918-6609d34c1b3e_7_19b79c13-5fea-4c4f-bd1f-097acb0ecee6.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Abhi Eggs Nutri+ with Immunity Boosters Eggs",
+   "brand": "Abhi Eggs",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "L2IFJBU6PI",
+   "variations": [
+    {
+     "spinId": "ZSZJKIIHNU",
+     "skuId": "IYCZ5I76GR",
+     "quantityDescription": "6 Pieces",
+     "displayName": "Abhi Eggs Nutri+ with Immunity Boosters Eggs",
+     "brandName": "Abhi Eggs",
+     "price": {
+      "mrp": 101,
+      "offerPrice": 96,
+      "unitLevelPrice": "16/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "5.7k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/21/cc77f17b-6bd5-481a-930c-0f3e3b9a76f8_11471_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Abhi Eggs Vitamin D3 with Immunity Boosters Eggs",
+   "brand": "Abhi Eggs",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "QPWXJYRZI1",
+   "variations": [
+    {
+     "spinId": "SB76TM0HK7",
+     "skuId": "WDX1S32157",
+     "quantityDescription": "6 Pieces",
+     "displayName": "Abhi Eggs Vitamin D3 with Immunity Boosters Eggs",
+     "brandName": "Abhi Eggs",
+     "price": {
+      "mrp": 111,
+      "offerPrice": 100,
+      "unitLevelPrice": "16.7/piece"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "6.1k"
+     },
+     "maxQuantity": 5
+    }
+   ]
+  }
+ ],
+ "similarProducts": [
+  {
+   "displayName": "Amul Taaza Milky Milk",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "JKFJW8ZUYW",
+   "variations": [
+    {
+     "spinId": "D9PNFAT8MI",
+     "skuId": "FD40RUMP2V",
+     "quantityDescription": "500 ml x 4",
+     "displayName": "Amul Taaza Milky Milk",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 124,
+      "offerPrice": 124,
+      "unitLevelPrice": "6.2/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "533k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/b42b731e-b555-4536-913a-265af70ec9e4_SKS75T1GV1_MN_16122025.png"
+    },
+    {
+     "spinId": "2D8OK3DRSL",
+     "skuId": "ZZ2VZUC013",
+     "quantityDescription": "500 ml x 3",
+     "displayName": "Amul Taaza Milky Milk",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 93,
+      "offerPrice": 93,
+      "unitLevelPrice": "6.2/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "533k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/b42b731e-b555-4536-913a-265af70ec9e4_SKS75T1GV1_MN_16122025.png"
+    },
+    {
+     "spinId": "2UFPCTX6D5",
+     "skuId": "7NLD7GIVDP",
+     "quantityDescription": "500 ml x 2",
+     "displayName": "Amul Taaza Milky Milk",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 62,
+      "offerPrice": 62,
+      "unitLevelPrice": "6.2/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "533k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/b42b731e-b555-4536-913a-265af70ec9e4_SKS75T1GV1_MN_16122025.png"
+    },
+    {
+     "spinId": "SKS75T1GV1",
+     "skuId": "RZ0PZP739H",
+     "quantityDescription": "500 ml",
+     "displayName": "Amul Taaza Milky Milk",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 31,
+      "offerPrice": 31,
+      "unitLevelPrice": "6.2/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "533k"
+     },
+     "maxQuantity": 20,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/b42b731e-b555-4536-913a-265af70ec9e4_SKS75T1GV1_MN_16122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Gold Pasteurised Full Cream Milk",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "71KUIARPTF",
+   "variations": [
+    {
+     "spinId": "W899J8TO1Z",
+     "skuId": "0OHGX4VQH9",
+     "quantityDescription": "500 ml x 4",
+     "displayName": "Amul Gold Pasteurised Full Cream Milk",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 152,
+      "offerPrice": 152,
+      "unitLevelPrice": "7.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "573.6k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/51a2cd89-2a42-4b2b-ac97-95288e02952d_TYF3262KU8_MN_16122025.png"
+    },
+    {
+     "spinId": "M0VSHJT23N",
+     "skuId": "7DXX9U27OG",
+     "quantityDescription": "500 ml x 3",
+     "displayName": "Amul Gold Pasteurised Full Cream Milk",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 114,
+      "offerPrice": 114,
+      "unitLevelPrice": "7.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "573.6k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/51a2cd89-2a42-4b2b-ac97-95288e02952d_TYF3262KU8_MN_16122025.png"
+    },
+    {
+     "spinId": "DLV3XR3ALT",
+     "skuId": "R0D468UCYP",
+     "quantityDescription": "500 ml x 2",
+     "displayName": "Amul Gold Pasteurised Full Cream Milk",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 76,
+      "offerPrice": 76,
+      "unitLevelPrice": "7.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "573.6k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/51a2cd89-2a42-4b2b-ac97-95288e02952d_TYF3262KU8_MN_16122025.png"
+    },
+    {
+     "spinId": "TYF3262KU8",
+     "skuId": "DXUTHXDIIW",
+     "quantityDescription": "500 ml",
+     "displayName": "Amul Gold Pasteurised Full Cream Milk",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 38,
+      "offerPrice": 38,
+      "unitLevelPrice": "7.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "573.6k"
+     },
+     "maxQuantity": 20,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/51a2cd89-2a42-4b2b-ac97-95288e02952d_TYF3262KU8_MN_16122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Modern Family Special White Bread",
+   "brand": "Modern",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "I3SWQ7GFLW",
+   "variations": [
+    {
+     "spinId": "WJPOAV6WY7",
+     "skuId": "I5T3WMNASH",
+     "quantityDescription": "200 g",
+     "displayName": "Modern Family Special White Bread",
+     "brandName": "Modern",
+     "price": {
+      "mrp": 20,
+      "offerPrice": 20,
+      "unitLevelPrice": "10/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "11.3k"
+     },
+     "maxQuantity": 48,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/394e432814c130400f8918d44da7cf67"
+    }
+   ]
+  },
+  {
+   "displayName": "Mother Dairy Classic Curd",
+   "brand": "Mother Dairy",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "AMVAWM69Y4",
+   "variations": [
+    {
+     "spinId": "W40WMM0LMI",
+     "skuId": "585M4WC9HZ",
+     "quantityDescription": "200 g",
+     "displayName": "Mother Dairy Classic Curd",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 26,
+      "offerPrice": 26,
+      "unitLevelPrice": "13/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "41.2k"
+     },
+     "maxQuantity": 12,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/20/0e49873e-2beb-4c69-8432-3b75fba55733_62FSYC2LRN.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Moreish Classic White Bread",
+   "brand": "Moreish",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "K9RGEVOY9J",
+   "variations": [
+    {
+     "spinId": "3O0I06I1XP",
+     "skuId": "WYB7DNNWL1",
+     "quantityDescription": "400 g",
+     "displayName": "Moreish Classic White Bread",
+     "brandName": "Moreish",
+     "price": {
+      "mrp": 40,
+      "offerPrice": 40,
+      "unitLevelPrice": "10/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "14.7k"
+     },
+     "maxQuantity": 37,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/2/079999b4-1c54-4b40-ab3e-92ef6d3016c5_3.-WHITE_CLASSIC_400G_SWIGY_MN_4188f9c7-0995-40d7-8f06-f3c21253398c.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Taaza Tetra",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "7JPJELLPZZ",
+   "variations": [
+    {
+     "spinId": "JSPDFGD6Q2",
+     "skuId": "ZN9IFVF2M3",
+     "quantityDescription": "200 ml x 3",
+     "displayName": "Amul Taaza Tetra",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 54,
+      "offerPrice": 54,
+      "unitLevelPrice": "9/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "92.9k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/18ada512-645a-4057-a388-9749180d8ee2_31VQRTD5DH_MN_17122025.png"
+    },
+    {
+     "spinId": "31VQRTD5DH",
+     "skuId": "DOFZLFW79F",
+     "quantityDescription": "200 ml",
+     "displayName": "Amul Taaza Tetra",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 18,
+      "offerPrice": 18,
+      "unitLevelPrice": "9/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "92.9k"
+     },
+     "maxQuantity": 20,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/18ada512-645a-4057-a388-9749180d8ee2_31VQRTD5DH_MN_17122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Fresh Paneer",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "IX8H30PL2E",
+   "variations": [
+    {
+     "spinId": "KHSF7TL2EE",
+     "skuId": "65ZH0BG7FP",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Amul Fresh Paneer",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 190,
+      "offerPrice": 190,
+      "unitLevelPrice": "47.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "188k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/8/de2e7a8d-4721-4d54-bb37-d1dc8a98a1a1_2844_1.png"
+    },
+    {
+     "spinId": "2C6V5PBANE",
+     "skuId": "RO1BYIQ68H",
+     "quantityDescription": "200 g",
+     "displayName": "Amul Fresh Paneer",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 95,
+      "offerPrice": 95,
+      "unitLevelPrice": "47.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "188k"
+     },
+     "maxQuantity": 40,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/8/de2e7a8d-4721-4d54-bb37-d1dc8a98a1a1_2844_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Masti Dahi",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "JGHN8V065D",
+   "variations": [
+    {
+     "spinId": "BSRCURW5LU",
+     "skuId": "M1J4ZIL79B",
+     "quantityDescription": "380 g x 2",
+     "displayName": "Amul Masti Dahi",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 74,
+      "offerPrice": 74,
+      "unitLevelPrice": "9.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "240.1k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/323eaf43-633a-42aa-af31-90458e38e28d_ADAPHQI84A_MN_16122025.png"
+    },
+    {
+     "spinId": "ADAPHQI84A",
+     "skuId": "24M527ZYNU",
+     "quantityDescription": "380 g",
+     "displayName": "Amul Masti Dahi",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 37,
+      "offerPrice": 37,
+      "unitLevelPrice": "9.7/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "240.1k"
+     },
+     "maxQuantity": 12,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/323eaf43-633a-42aa-af31-90458e38e28d_ADAPHQI84A_MN_16122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Cookie Man Christmas Assorted Cookies and Plum Cake - with Egg Festive Gift Box",
+   "brand": "Cookie Man",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "ZHQ7BN3P0D",
+   "variations": [
+    {
+     "spinId": "W1KQD1FS8F",
+     "skuId": "FKCYVGAPS1",
+     "quantityDescription": "390 g",
+     "displayName": "Cookie Man Christmas Assorted Cookies and Plum Cake - with Egg Festive Gift Box",
+     "brandName": "Cookie Man",
+     "price": {
+      "mrp": 699,
+      "offerPrice": 470
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/10/a0fb89c4-90e4-4efc-86f7-b14f93bb1fdc_693337_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Cow Milk Packet",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "TE0J7WUDFV",
+   "variations": [
+    {
+     "spinId": "OBGJCR0EN5",
+     "skuId": "W995J3XUS6",
+     "quantityDescription": "500 ml x 3",
+     "displayName": "Amul Cow Milk Packet",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 99,
+      "offerPrice": 99,
+      "unitLevelPrice": "6.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "99.7k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/585b40ab-8334-4ef9-949b-5b71bc46e56d_79MFAHY6ND_MN_16122025.png"
+    },
+    {
+     "spinId": "ITZE1RV87R",
+     "skuId": "KOTHD6XCFO",
+     "quantityDescription": "500 ml x 2",
+     "displayName": "Amul Cow Milk Packet",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 66,
+      "offerPrice": 66,
+      "unitLevelPrice": "6.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "99.7k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/585b40ab-8334-4ef9-949b-5b71bc46e56d_79MFAHY6ND_MN_16122025.png"
+    },
+    {
+     "spinId": "79MFAHY6ND",
+     "skuId": "Y83R03SA5T",
+     "quantityDescription": "500 ml",
+     "displayName": "Amul Cow Milk Packet",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 33,
+      "offerPrice": 33,
+      "unitLevelPrice": "6.6/100 ml"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "99.7k"
+     },
+     "maxQuantity": 20,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/585b40ab-8334-4ef9-949b-5b71bc46e56d_79MFAHY6ND_MN_16122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Modern Whole Wheat Bread (No trans fat)",
+   "brand": "Modern",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "WZ4F929UG1",
+   "variations": [
+    {
+     "spinId": "VQ68OBONTM",
+     "skuId": "DAXW5WYCSQ",
+     "quantityDescription": "400 g",
+     "displayName": "Modern Whole Wheat Bread (No trans fat)",
+     "brandName": "Modern",
+     "price": {
+      "mrp": 50,
+      "offerPrice": 50,
+      "unitLevelPrice": "12.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "145.8k"
+     },
+     "maxQuantity": 30,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/16/6668352f-1548-4080-b2bb-57d8059bad4f_BABFU7FWMXYCH8UF_0_MN_a34ab41e-2855-48b3-a7c6-bec3c361f971.jpg"
+    }
+   ]
+  },
+  {
+   "displayName": "Country Delight Homestyle Curd",
+   "brand": "Country Delight",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "JPLY0Y7EFK",
+   "variations": [
+    {
+     "spinId": "2UEXC1APNG",
+     "skuId": "15M1SO1ZGO",
+     "quantityDescription": "900 g",
+     "displayName": "Country Delight Homestyle Curd",
+     "brandName": "Country Delight",
+     "price": {
+      "mrp": 125,
+      "offerPrice": 119,
+      "unitLevelPrice": "13.2/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.2",
+      "count": "6.1k"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/18/3e4ce892-6e53-425e-8e7e-a2a4c2d80782_NPI-145326_1_20260616_184232.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Cookie Man Christmas Fruit and Nut Plum Cake Festive Special - ( with Egg )",
+   "brand": "Cookie Man",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "O3YFK4H6R7",
+   "variations": [
+    {
+     "spinId": "U4J849GSQQ",
+     "skuId": "PYF41DAXYD",
+     "quantityDescription": "200 g",
+     "displayName": "Cookie Man Christmas Fruit and Nut Plum Cake Festive Special - ( with Egg )",
+     "brandName": "Cookie Man",
+     "price": {
+      "mrp": 350,
+      "offerPrice": 239,
+      "unitLevelPrice": "119.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "3.8",
+      "count": "172"
+     },
+     "maxQuantity": 6,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/10/ee78bd46-1dba-4a29-8902-9737bca1706b_84726_1.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Masti Set Curd Tub",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "TRYAQOGNY9",
+   "variations": [
+    {
+     "spinId": "AKQF0HZQYY",
+     "skuId": "MLD0XVZCHU",
+     "quantityDescription": "1 kg",
+     "displayName": "Amul Masti Set Curd Tub",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 120,
+      "offerPrice": 120,
+      "unitLevelPrice": "12/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "30.2k"
+     },
+     "maxQuantity": 7,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/1477d1d7-b892-4c44-b2a8-e0e4f8400e29_AKQF0HZQYY_MN_16122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Diced Cheese Blend Mozzarella Cheddar",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "OFNF3HJ088",
+   "variations": [
+    {
+     "spinId": "FJ9EQ8DVI9",
+     "skuId": "K3WL4IAHCA",
+     "quantityDescription": "200 g x 3",
+     "displayName": "Amul Diced Cheese Blend Mozzarella Cheddar",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 375,
+      "offerPrice": 357,
+      "unitLevelPrice": "59.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "55k"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/fff18402-2c62-4b55-bb32-683d4b941567_G455OH4Q2V_MN_17122025.png"
+    },
+    {
+     "spinId": "H7ADS0K6CT",
+     "skuId": "F0MWD3FZFG",
+     "quantityDescription": "200 g x 2",
+     "displayName": "Amul Diced Cheese Blend Mozzarella Cheddar",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 250,
+      "offerPrice": 238,
+      "unitLevelPrice": "59.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "55k"
+     },
+     "maxQuantity": 3,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/fff18402-2c62-4b55-bb32-683d4b941567_G455OH4Q2V_MN_17122025.png"
+    },
+    {
+     "spinId": "G455OH4Q2V",
+     "skuId": "4D1W4CMYDT",
+     "quantityDescription": "200 g",
+     "displayName": "Amul Diced Cheese Blend Mozzarella Cheddar",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 125,
+      "offerPrice": 119,
+      "unitLevelPrice": "59.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "55k"
+     },
+     "maxQuantity": 15,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/fff18402-2c62-4b55-bb32-683d4b941567_G455OH4Q2V_MN_17122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Country Harvest Creamy Bun",
+   "brand": "Country Harvest",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "KDH4QPV0CE",
+   "variations": [
+    {
+     "spinId": "5A5R1781BV",
+     "skuId": "1IR268DK9U",
+     "quantityDescription": "70 g x 4",
+     "displayName": "Country Harvest Creamy Bun",
+     "brandName": "Country Harvest",
+     "price": {
+      "mrp": 40,
+      "offerPrice": 40,
+      "unitLevelPrice": "14.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "899"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/bc4bd1c3-e848-4dfa-ba10-0064a14a1b69_DUQC2M4P0M_MN_17122025.png"
+    },
+    {
+     "spinId": "USH353AI15",
+     "skuId": "ZZV4VOWNJ3",
+     "quantityDescription": "70 g x 3",
+     "displayName": "Country Harvest Creamy Bun",
+     "brandName": "Country Harvest",
+     "price": {
+      "mrp": 30,
+      "offerPrice": 30,
+      "unitLevelPrice": "14.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "899"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/bc4bd1c3-e848-4dfa-ba10-0064a14a1b69_DUQC2M4P0M_MN_17122025.png"
+    },
+    {
+     "spinId": "GSR15UKJLV",
+     "skuId": "SBUQLHP1XW",
+     "quantityDescription": "70 g x 2",
+     "displayName": "Country Harvest Creamy Bun",
+     "brandName": "Country Harvest",
+     "price": {
+      "mrp": 20,
+      "offerPrice": 20,
+      "unitLevelPrice": "14.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "899"
+     },
+     "maxQuantity": 2,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/bc4bd1c3-e848-4dfa-ba10-0064a14a1b69_DUQC2M4P0M_MN_17122025.png"
+    },
+    {
+     "spinId": "DUQC2M4P0M",
+     "skuId": "17BTWL4B07",
+     "quantityDescription": "70 g",
+     "displayName": "Country Harvest Creamy Bun",
+     "brandName": "Country Harvest",
+     "price": {
+      "mrp": 10,
+      "offerPrice": 10,
+      "unitLevelPrice": "14.3/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.4",
+      "count": "899"
+     },
+     "maxQuantity": 4,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/bc4bd1c3-e848-4dfa-ba10-0064a14a1b69_DUQC2M4P0M_MN_17122025.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Mother Dairy Classic Curd",
+   "brand": "Mother Dairy",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "4OCA3DFCH9",
+   "variations": [
+    {
+     "spinId": "1FKRVBCKOF",
+     "skuId": "AQN7YCK6J2",
+     "quantityDescription": "400 g x 4",
+     "displayName": "Mother Dairy Classic Curd",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 208,
+      "offerPrice": 208,
+      "unitLevelPrice": "13/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "24.8k"
+     },
+     "maxQuantity": 1,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/20/0e49873e-2beb-4c69-8432-3b75fba55733_62FSYC2LRN.png"
+    },
+    {
+     "spinId": "62FSYC2LRN",
+     "skuId": "1HATKZQQBC",
+     "quantityDescription": "400 g",
+     "displayName": "Mother Dairy Classic Curd",
+     "brandName": "Mother Dairy",
+     "price": {
+      "mrp": 52,
+      "offerPrice": 52,
+      "unitLevelPrice": "13/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "24.8k"
+     },
+     "maxQuantity": 12,
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/20/0e49873e-2beb-4c69-8432-3b75fba55733_62FSYC2LRN.png"
+    }
+   ]
+  },
+  {
+   "displayName": "Amul Masti Dahi",
+   "brand": "Amul",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "CJ4X9HBLWF",
+   "variations": [
+    {
+     "spinId": "MMVXM41W7I",
+     "skuId": "40WNU1JVUZ",
+     "quantityDescription": "1 kg",
+     "displayName": "Amul Masti Dahi",
+     "brandName": "Amul",
+     "price": {
+      "mrp": 85,
+      "offerPrice": 85,
+      "unitLevelPrice": "8.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.6",
+      "count": "142.8k"
+     },
+     "maxQuantity": 4
+    }
+   ]
+  },
+  {
+   "displayName": "The Baker's Dozen Plum Cake ( Contains Egg )",
+   "brand": "The Baker's Dozen",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "ZUSE1U3MZM",
+   "variations": [
+    {
+     "spinId": "W79YFAO4QY",
+     "skuId": "IYL2A1ONTK",
+     "quantityDescription": "400 g",
+     "displayName": "The Baker's Dozen Plum Cake ( Contains Egg )",
+     "brandName": "The Baker's Dozen",
+     "price": {
+      "mrp": 525,
+      "offerPrice": 414,
+      "unitLevelPrice": "103.5/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "maxQuantity": 19
+    }
+   ]
+  },
+  {
+   "displayName": "Elite Banana Pudding Cake ( Contains Egg )",
+   "brand": "Elite",
+   "inStock": true,
+   "isAvail": true,
+   "productId": "ZWT2HDCD4L",
+   "variations": [
+    {
+     "spinId": "QPNVG790P4",
+     "skuId": "7P5PB5SY50",
+     "quantityDescription": "250 g",
+     "displayName": "Elite Banana Pudding Cake ( Contains Egg )",
+     "brandName": "Elite",
+     "price": {
+      "mrp": 160,
+      "offerPrice": 144,
+      "unitLevelPrice": "57.6/100 g"
+     },
+     "isInStockAndAvailable": true,
+     "variantInStock": true,
+     "rating": {
+      "value": "4.5",
+      "count": "2.8k"
+     },
+     "maxQuantity": 6
+    }
+   ]
+  }
+ ]
+}

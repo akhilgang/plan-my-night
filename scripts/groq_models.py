@@ -18,7 +18,7 @@ from dotenv import load_dotenv  # noqa: E402
 
 load_dotenv()
 
-from core.llm import GroqClient  # noqa: E402
+from recipe_cart.llm import GroqClient  # noqa: E402
 
 NOT_CHAT = ("whisper", "orpheus", "prompt-guard", "safeguard", "tts", "distil")
 
