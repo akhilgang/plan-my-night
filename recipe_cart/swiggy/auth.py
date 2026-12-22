@@ -211,6 +211,63 @@ def start_authorization(redirect: str | None = None) -> str:
     return f"{meta['authorization_endpoint']}?{q}"
 
 
+def start_session_authorization(redirect: str) -> tuple[str, dict]:
+    """Start OAuth without writing PKCE state to disk; caller keeps pending in its session."""
+    with httpx.Client(timeout=20) as c:
+        meta = discover(c)
+        reg = register_client(c, meta, redirect)
+    verifier, challenge = make_pkce()
+    state = secrets.token_urlsafe(24)
+    pending = {"verifier": verifier, "state": state, "redirect": redirect,
+               "client_id": reg["client_id"], "token_endpoint": meta["token_endpoint"],
+               "created": time.time()}
+    q = urllib.parse.urlencode({"response_type": "code", "client_id": reg["client_id"],
+        "redirect_uri": redirect, "code_challenge": challenge, "code_challenge_method": "S256",
+        "state": state, "scope": SCOPE})
+    return f"{meta['authorization_endpoint']}?{q}", pending
+
+
+def finish_session_authorization(callback_url_or_query: str, pending: dict,
+                                 store: TokenStore) -> Tokens:
+    """Exchange a hosted callback using session-held PKCE state and token storage."""
+    parsed = urllib.parse.urlparse(callback_url_or_query)
+    params = urllib.parse.parse_qs(parsed.query or callback_url_or_query.lstrip("?"))
+    if "error" in params:
+        raise AuthError("Swiggy authorization was denied")
+    code = (params.get("code") or [None])[0]
+    state = (params.get("state") or [None])[0]
+    if not code:
+        raise AuthError("Swiggy callback did not include an authorization code")
+    if not pending or state != pending.get("state"):
+        raise AuthError("Login expired or state did not match; start login again")
+    with httpx.Client(timeout=20) as c:
+        r = c.post(pending["token_endpoint"], json={"grant_type": "authorization_code",
+            "code": code, "code_verifier": pending["verifier"],
+            "redirect_uri": pending["redirect"], "client_id": pending["client_id"]})
+    if r.status_code >= 400:
+        raise AuthError(f"Swiggy token exchange failed (HTTP {r.status_code})")
+    tokens = Tokens.from_response(r.json())
+    store.save(tokens)
+    return tokens
+
+
+class SessionTokenStore:
+    """TokenStore interface backed by the current Streamlit browser session."""
+    def __init__(self, session_state):
+        self.session_state = session_state
+        self.backend = "streamlit-session"
+
+    def load(self) -> Tokens | None:
+        raw = self.session_state.get("swiggy_tokens")
+        return Tokens(**raw) if raw else None
+
+    def save(self, tokens: Tokens) -> None:
+        self.session_state["swiggy_tokens"] = tokens.__dict__.copy()
+
+    def clear(self) -> None:
+        self.session_state.pop("swiggy_tokens", None)
+
+
 def finish_authorization(callback_url_or_query: str, store: TokenStore | None = None) -> Tokens:
     """Exchange the code from the redirect URL. The auth code lives only 120s and is single-use."""
     pending = _read_json(PENDING_FILE)

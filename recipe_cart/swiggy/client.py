@@ -74,7 +74,7 @@ class SwiggyMCP:
     """Async context manager holding a session per server."""
 
     def __init__(self, servers: tuple[str, ...] = ("instamart",), tracer: Tracer = NULL_TRACER,
-                 timeout_s: float = 30, cache_ttl_s: float = 300):
+                 timeout_s: float = 30, cache_ttl_s: float = 300, token_store=None):
         self.servers = servers
         self.tracer = tracer
         self.timeout_s = timeout_s
@@ -83,6 +83,7 @@ class SwiggyMCP:
         self.server_info: dict[str, Any] = {}
         self._stack = AsyncExitStack()
         self.rate_watch = RateLimitWatch()
+        self.token_store = token_store
 
     async def __aenter__(self) -> "SwiggyMCP":
         try:
@@ -98,7 +99,7 @@ class SwiggyMCP:
             raise limited from None
 
     async def _open(self) -> "SwiggyMCP":
-        auth = SwiggyAuth(TokenStore())
+        auth = SwiggyAuth(self.token_store or TokenStore())
         for s in self.servers:  # sequential on purpose (docs: rate-limits)
             http = await self._stack.enter_async_context(
                 httpx.AsyncClient(auth=auth, timeout=httpx.Timeout(self.timeout_s, read=60),

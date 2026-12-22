@@ -201,7 +201,6 @@ def _cart_actions(cart: CartActions, r, demo: bool) -> None:
 
 
 def render_page(run: Callable, demo: bool = False, cart: CartActions | None = None) -> None:
-    st.set_page_config(page_title="Recipe Cart", page_icon="🛒", layout="centered")
     st.markdown(f"<style>{_CSS}</style>", unsafe_allow_html=True)
     _hero(demo)
 

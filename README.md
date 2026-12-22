@@ -29,6 +29,14 @@ Nothing is added to your Swiggy cart unless you review and confirm it in the app
     uv run streamlit run app/streamlit_app.py
     RECIPE_CART_REPLAY=1 uv run streamlit run app/streamlit_app.py   # demo: recorded Instamart data, no login
     NODE_PATH=$(npm root -g) node tests/e2e/happy_flows.js            # 2 end-to-end UI flows (demo); LIVE=1 for live
+
+## Streamlit Community Cloud
+
+- Set the app secret `SWIGGY_OAUTH_REDIRECT = "https://recipe-to-cart.streamlit.app/"` (or use the default).
+- Optional: add `GROQ_API_KEY = "..."` to suggest ingredients for dishes outside the built-in recipe book.
+- Open the app and choose **Log in with Swiggy** in the sidebar, then finish login on Swiggy and return to the app.
+- Swiggy tokens and PKCE state are held in that browser's Streamlit session. Each browser/user must log in separately; a new session may need to log in again.
+- Do not paste Swiggy access or refresh tokens into Community Cloud Secrets. Refresh tokens rotate and are updated in session storage.
     uv run python scripts/run_cart_eval.py        # 10 dishes, stops at the first rate limit
 
 ![Architecture](docs/img/architecture.png)
